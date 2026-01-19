@@ -1,6 +1,5 @@
 export const dynamic = 'force-static';
 
-import { captureApiError } from "@/app/api/sentry-utils";
 import { NibrValidator } from "@/app/services/validators/nibrValidator";
 import { MbrisValidator } from "@/app/services/validators/mbrisValidator";
 import { NextRequest, NextResponse } from "next/server";
@@ -123,14 +122,7 @@ export async function POST(request: NextRequest) {
         
     } catch (error) {
         console.error("Korean search error:", error);
-        
-        // Sentry로 에러 전송
-        captureApiError(error, {
-            endpoint: '/api/korean-search',
-            method: 'POST',
-            body: { query, searchType }
-        });
-        
+
         return NextResponse.json({ 
             error: "검색 중 오류가 발생했습니다.",
             results: [],

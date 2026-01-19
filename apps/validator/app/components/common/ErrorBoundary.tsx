@@ -1,7 +1,6 @@
 'use client';
 
 import React, { Component, ErrorInfo, ReactNode } from 'react';
-import { captureException } from '@sentry/nextjs';
 
 interface ErrorBoundaryState {
   hasError: boolean;
@@ -29,15 +28,6 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
   }
 
   componentDidCatch(error: Error, errorInfo: ErrorInfo) {
-    // Sentry로 에러 전송
-    captureException(error, {
-      contexts: {
-        react: {
-          componentStack: errorInfo.componentStack,
-        },
-      },
-    });
-
     // 커스텀 에러 핸들러 호출
     this.props.onError?.(error, errorInfo);
 

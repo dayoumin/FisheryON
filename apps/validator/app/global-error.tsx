@@ -1,6 +1,5 @@
 'use client';
 
-import * as Sentry from "@sentry/nextjs";
 import { useEffect } from 'react';
 import { Button } from "@/components/ui/button";
 
@@ -12,13 +11,8 @@ export default function GlobalError({
   reset: () => void;
 }) {
   useEffect(() => {
-    // Sentry에 에러 전송
-    Sentry.captureException(error, {
-      tags: {
-        error_boundary: 'global',
-        digest: error.digest,
-      },
-    });
+    // TODO: Sentry 통합 예정
+    console.error('Global error:', error);
   }, [error]);
 
   return (

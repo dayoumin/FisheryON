@@ -1,18 +1,18 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import { Toaster } from '@/components/ui/toaster'
-import PlatformProvider from '@/app/components/PlatformProvider'
 import ErrorBoundary from '@/app/components/common/ErrorBoundary'
 import { SettingsProvider } from '@/app/hooks/useSettings'
+import { AppShell } from '@/app/components/layout'
 
 export const metadata: Metadata = {
-  title: 'NIFS 학명 검증 도우미',
-  description: '국립수산과학원(NIFS)에서 제공하는 학명 검증 도구. WoRMS, LPSN, CoL 데이터베이스를 통해 정확한 학명을 확인하세요.',
+  title: 'fisheryON - 수산과학 통합 플랫폼',
+  description: '수산과학 연구자를 위한 통합 플랫폼. 학명 검증, 최초기록, 문헌정보, 연구동향을 한곳에서.',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'NIFS 학명검증',
+    title: 'fisheryON',
   },
   icons: {
     icon: [
@@ -37,14 +37,14 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
+    <html lang="ko">
       <body>
         <ErrorBoundary>
           <SettingsProvider>
-            <PlatformProvider>
+            <AppShell>
               {children}
               <Toaster />
-            </PlatformProvider>
+            </AppShell>
           </SettingsProvider>
         </ErrorBoundary>
       </body>

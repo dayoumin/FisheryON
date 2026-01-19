@@ -1,0 +1,70 @@
+import { NextRequest, NextResponse } from 'next/server';
+import { extractSynonyms, generateSearchUrls } from '@/app/services/first-record';
+
+interface SearchOptions {
+  customKeywords?: string;
+  yearFrom?: number;
+  yearTo?: number;
+  includeKoreaKeywords?: boolean;
+}
+
+export async function POST(request: NextRequest) {
+  try {
+    const body = await request.json();
+    const { scientificName, options = {} } = body as {
+      scientificName: string;
+      options?: SearchOptions;
+    };
+
+    if (!scientificName || typeof scientificName !== 'string') {
+      return NextResponse.json(
+        { error: '학명을 입력해주세요.' },
+        { status: 400 }
+      );
+    }
+
+    // WoRMS에서 이명 추출
+    const result = await extractSynonyms(scientificName.trim());
+
+    if (!result.success) {
+      return NextResponse.json({
+        success: false,
+        inputName: scientificName,
+        error: result.error || 'WoRMS에서 해당 학명을 찾을 수 없습니다.'
+      });
+    }
+
+    // 검색 URL 생성
+    const searchUrls = generateSearchUrls(result, {
+      yearFrom: options.yearFrom,
+      yearTo: options.yearTo,
+      customKeywords: options.customKeywords,
+      includeKoreaKeywords: options.includeKoreaKeywords ?? true
+    });
+
+    return NextResponse.json({
+      success: true,
+      inputName: result.inputName,
+      acceptedName: result.acceptedName,
+      aphiaId: result.aphiaId,
+      synonyms: result.synonyms,
+      searchUrls
+    });
+
+  } catch (error) {
+    console.error('Search API error:', error);
+
+    // Rate limit 에러 처리
+    if (error instanceof Error && error.message.includes('429')) {
+      return NextResponse.json(
+        { error: '요청이 너무 많습니다. 잠시 후 다시 시도해주세요.' },
+        { status: 429 }
+      );
+    }
+
+    return NextResponse.json(
+      { error: '서버 오류가 발생했습니다.' },
+      { status: 500 }
+    );
+  }
+}

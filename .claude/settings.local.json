@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(1 --project /d/Projects/fisheryON/apps/validator)",
+      "Bash(pnpm type-check:*)",
+      "Bash(pnpm build:*)"
+    ]
+  }
+}

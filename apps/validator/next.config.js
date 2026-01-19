@@ -52,25 +52,8 @@ const nextConfig = {
       }
     }
 
-    // 프로덕션 빌드에서 console.log 제거
-    if (!dev && !isServer) {
-      const TerserPlugin = require('terser-webpack-plugin');
-
-      config.optimization = {
-        ...config.optimization,
-        minimizer: [
-          new TerserPlugin({
-            terserOptions: {
-              compress: {
-                drop_console: true,
-                drop_debugger: true,
-              },
-            },
-          }),
-          ...config.optimization.minimizer,
-        ],
-      };
-    }
+    // 프로덕션 빌드에서 console.log 제거 (Next.js 15에서는 기본 minimizer 사용)
+    // Terser는 Next.js 15와 호환성 문제가 있어 일시 비활성화
 
     return config;
   }

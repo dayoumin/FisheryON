@@ -8,7 +8,10 @@
 
 import { fetchWithRetry, delay } from '../utils/fetchWithRetry';
 import { InputValidator } from '../utils/inputValidator';
+import { getLogger } from '../utils/logger';
 import { WormsSynonym } from '../types';
+
+const logger = getLogger('WoRMS');
 
 const WORMS_BASE_URL = 'https://www.marinespecies.org/rest';
 
@@ -84,7 +87,7 @@ async function fetchWormsRecord(scientificName: string): Promise<WormsApiRecord 
 
     return exactMatch || records[0] || null;
   } catch (error) {
-    console.error('WoRMS record fetch error:', error);
+    logger.error('Record fetch error:', error);
     throw error;
   }
 }
@@ -112,7 +115,7 @@ async function fetchSynonyms(aphiaId: number): Promise<WormsSynonymApiRecord[]> 
     const data = JSON.parse(text);
     return Array.isArray(data) ? data : [];
   } catch (error) {
-    console.error('WoRMS synonyms fetch error:', error);
+    logger.error('Synonyms fetch error:', error);
     return [];
   }
 }
@@ -139,7 +142,7 @@ async function fetchRecordById(aphiaId: number): Promise<WormsApiRecord | null> 
 
     return JSON.parse(text) as WormsApiRecord;
   } catch (error) {
-    console.error('WoRMS record by ID fetch error:', error);
+    logger.error('Record by ID fetch error:', error);
     return null;
   }
 }
@@ -179,13 +182,13 @@ export async function extractSynonyms(scientificName: string): Promise<SynonymEx
 
   // 자동 수정이 있었으면 로그 출력
   if (validation.warnings.length > 0) {
-    console.log(`[WoRMS] Input corrected: ${scientificName} → ${searchName}`);
-    validation.warnings.forEach(w => console.log(`  - ${w}`));
+    logger.info(`Input corrected: ${scientificName} → ${searchName}`);
+    validation.warnings.forEach(w => logger.info(`  - ${w}`));
   }
 
   try {
     // 1. 학명으로 WoRMS 레코드 조회
-    console.log(`[WoRMS] Searching for: ${searchName}`);
+    logger.info(`Searching for: ${searchName}`);
     const record = await fetchWormsRecord(searchName);
 
     if (!record) {
@@ -211,7 +214,7 @@ export async function extractSynonyms(scientificName: string): Promise<SynonymEx
     result.acceptedName = validRecord.scientificname;
 
     // 3. 이명 목록 조회
-    console.log(`[WoRMS] Fetching synonyms for AphiaID: ${validAphiaId}`);
+    logger.info(`Fetching synonyms for AphiaID: ${validAphiaId}`);
     await delay(200);
     const synonymsData = await fetchSynonyms(validAphiaId);
 
@@ -238,13 +241,13 @@ export async function extractSynonyms(scientificName: string): Promise<SynonymEx
     }
 
     result.success = true;
-    console.log(`[WoRMS] Found ${result.synonyms.length} synonyms for ${scientificName}`);
+    logger.info(`Found ${result.synonyms.length} synonyms for ${scientificName}`);
 
     return result;
 
   } catch (error) {
     result.error = error instanceof Error ? error.message : 'Unknown error';
-    console.error('[WoRMS] Extraction error:', error);
+    logger.error('Extraction error:', error);
     return result;
   }
 }

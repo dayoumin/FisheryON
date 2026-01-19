@@ -11,7 +11,6 @@ import { validateWormsEnterprise } from "@/app/services/enterprise-verifier";
 import { fetchWithRetry } from "./fetchWithRetry";
 import { globalAPILimiter } from "@/lib/global-api-limiter";
 import { getCachedWormsResult, setCachedWormsResult } from "@/lib/worms-cache";
-import * as Sentry from "@sentry/nextjs";
 
 export class WoRMSValidator implements Validator {
   async validate(
@@ -73,21 +72,7 @@ export class WoRMSValidator implements Validator {
     } catch (error) {
       const appError = classifyError(error);
       const { message, suggestion } = getUserFriendlyErrorMessage(appError);
-      
-      // Sentry에 에러 전송
-      Sentry.captureException(error, {
-        tags: {
-          error_source: 'worms_validator',
-          scientific_name: scientificName,
-          error_type: appError.type
-        },
-        extra: {
-          original_error: error,
-          classified_error: appError,
-          user_message: message
-        }
-      });
-      
+
       if (process.env.NODE_ENV === 'development') {
         console.error("WoRMS API 호출 오류:", appError);
       }

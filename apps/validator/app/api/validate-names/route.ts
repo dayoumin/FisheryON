@@ -3,7 +3,6 @@ export const dynamic = 'force-static';
 import { type NextRequest, NextResponse } from "next/server"
 import { performValidation } from "@/app/services/validationService"
 import { MANUAL_INPUT_LIMIT } from "@/app/constants"
-import { captureApiError } from "@/app/api/sentry-utils"
 import { rateLimiter } from "@/lib/rate-limiter"
 // import { analyticsCollector } from "@/lib/analytics-collector" // 메모리 버전 (deprecated)
 import { analyticsDB } from "@/lib/analytics-db" // DB 버전
@@ -103,11 +102,6 @@ export async function POST(request: NextRequest) {
       }
     } catch (error) {
       console.error('Validation processing error:', error);
-      captureApiError(error, {
-        endpoint: '/api/validate-names',
-        method: 'POST',
-        stage: 'processing'
-      });
       throw error;
     } finally {
       // 요청 완료 후 동시 요청 수 감소
@@ -148,15 +142,7 @@ export async function POST(request: NextRequest) {
     return response
   } catch (error) {
     console.error("Direct validation error:", error);
-    captureApiError(error, {
-      endpoint: '/api/validate-names',
-      method: 'POST',
-      body: {
-        namesCount: Array.isArray(names) ? names.length : 0,
-        databases: databases || []
-      }
-    });
-    
+
     return NextResponse.json({ error: "직접 검증 중 오류가 발생했습니다." }, { status: 500 })
   }
 }

@@ -1,6 +1,5 @@
 'use client';
 
-import * as Sentry from "@sentry/nextjs";
 import { useEffect } from 'react';
 import { Button } from "@/components/ui/button";
 import { AlertCircle } from "lucide-react";
@@ -13,13 +12,8 @@ export default function Error({
   reset: () => void;
 }) {
   useEffect(() => {
-    // Sentry에 에러 전송
-    Sentry.captureException(error, {
-      tags: {
-        error_boundary: 'page',
-        digest: error.digest,
-      },
-    });
+    // TODO: Sentry 통합 예정
+    console.error('Page error:', error);
   }, [error]);
 
   return (

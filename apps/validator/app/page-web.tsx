@@ -10,7 +10,6 @@ import { useEffect, useRef, useState } from "react"
 
 // 플랫폼별 헤더 컴포넌트
 import { getApiEndpoint } from '@/app/lib/api-config'
-import { LAYOUT_HEIGHTS } from '@/app/lib/ui-constants'
 import DatabaseSelector from "./components/validator/DatabaseSelector"
 import FileInputForm from "./components/validator/FileInputForm"
 import KoreanNameSearchInput from "./components/validator/KoreanNameSearchInput"
@@ -889,9 +888,10 @@ function ValidatorPage() {
 
   return (
     <TooltipProvider>
-      <div className={`min-h-screen ocean-bg marine-decoration ${isDesktop ? '' : 'flex flex-col justify-center py-8'}`}>
-        {/* 데스크탑 앱용 고정 헤더 - 데스크탑에서만 표시 (DB 선택 제거) */}
-        {isDesktop && (
+      {/* AppShell 안에서 사용 - 깔끔한 배경 */}
+      <div className="min-h-full">
+        {/* 데스크탑 앱용 고정 헤더 - 현재 사용 안 함 */}
+        {false && isDesktop && (
           <div className="fixed top-0 left-0 right-0 z-50 bg-white/95 dark:bg-gray-900/95 backdrop-blur-sm border-b dark:border-gray-700 shadow-sm">
             <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[900px]">
               <div className="flex items-center justify-between h-14">
@@ -913,14 +913,13 @@ function ValidatorPage() {
           </div>
         )}
         
-        {/* 메인 콘텐츠 - 플랫폼에 따라 다른 여백 */}
-        <main className={`container mx-auto px-2 py-2 sm:px-6 sm:py-4 lg:px-8 max-w-5xl glass rounded-xl ${LAYOUT_HEIGHTS.mainContainer} ${
-          isDesktop ? 'mt-20' : 'my-2 sm:my-6'
-        }`}>
+        {/* 메인 콘텐츠 - AppShell 안에서 사용 */}
+        <main className="container mx-auto px-4 py-6 sm:px-6 lg:px-8 max-w-5xl">
 
           
-          {/* 웹 앱용 헤더 - 웹에서만 표시 */}
-          {isWeb && (
+          {/* 웹 앱용 헤더 - AppShell에서 헤더를 제공하므로 숨김 */}
+          {/* TODO: 나중에 테마 변경 기능을 AppShell 헤더로 이전 필요 */}
+          {false && isWeb && (
             <WebHeader
               onShowUserGuide={() => setShowUserGuide(true)}
               isMobile={isMobile}
@@ -1150,19 +1149,19 @@ function ValidatorPage() {
           />
         )}
         
-        {/* 고정된 저작권 안내 - 항상 표시 */}
-        <div className="fixed bottom-0 left-0 right-0 py-1.5 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm border-t border-gray-100 dark:border-gray-800">
-          <div className="flex items-center justify-center gap-2 text-[10px]">
-            <span className="text-gray-400 dark:text-gray-500">Data sources:</span>
-            <span className="text-gray-600 dark:text-gray-400 font-medium">WoRMS</span>
-            <span className="text-gray-300 dark:text-gray-600">•</span>
-            <span className="text-gray-600 dark:text-gray-400 font-medium">LPSN</span>
-            <span className="text-gray-300 dark:text-gray-600">•</span>
-            <span className="text-gray-600 dark:text-gray-400 font-medium">CoL</span>
-            <span className="text-gray-300 dark:text-gray-600">•</span>
-            <span className="text-gray-600 dark:text-gray-400 font-medium">MBRIS</span>
-            <span className="text-gray-300 dark:text-gray-600">•</span>
-            <span className="text-gray-600 dark:text-gray-400 font-medium">NIBR</span>
+        {/* 데이터 소스 안내 - 페이지 하단 */}
+        <div className="mt-8 pb-4 text-center">
+          <div className="flex items-center justify-center gap-2 text-[11px]">
+            <span className="text-muted-foreground">Data sources:</span>
+            <span className="text-foreground/70 font-medium">WoRMS</span>
+            <span className="text-muted-foreground/50">•</span>
+            <span className="text-foreground/70 font-medium">LPSN</span>
+            <span className="text-muted-foreground/50">•</span>
+            <span className="text-foreground/70 font-medium">CoL</span>
+            <span className="text-muted-foreground/50">•</span>
+            <span className="text-foreground/70 font-medium">MBRIS</span>
+            <span className="text-muted-foreground/50">•</span>
+            <span className="text-foreground/70 font-medium">NIBR</span>
           </div>
         </div>
       </div>
