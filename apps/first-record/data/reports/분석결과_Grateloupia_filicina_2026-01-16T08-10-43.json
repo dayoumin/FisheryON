@@ -1,0 +1,393 @@
+{
+  "scientificName": "Grateloupia filicina",
+  "totalSearched": 20,
+  "totalAnalyzed": 6,
+  "analyzedItems": [
+    {
+      "id": "cinii_1390282679417839872_0",
+      "source": "cinii",
+      "title": "山陰, 諸寄灣及び香住灣の海藻群落",
+      "authors": [
+        "谷口 森俊"
+      ],
+      "year": 1958,
+      "journal": "植物分類，地理",
+      "volume": "17",
+      "pages": "176-177",
+      "url": "https://cir.nii.ac.jp/crid/1390282679417839872",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 일본 산인 지방의 해조류 군락에 대한 연구로, 한국과의 관련성이 전혀 언급되지 않았습니다. 또한 직접 채집 기록이나 한국 지명도 확인되지 않아 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:17.857Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: 山陰, 諸寄灣及び香住灣の海藻群落\nAuthors: 谷口 森俊\nYear: 1958\nJournal: 植物分類，地理\nSource: cinii",
+          "inputLength": 81,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 일본 산인 지방의 해조류 군락에 대한 연구로, 한국과의 관련성이 전혀 언급되지 않았습니다. 또한 직접 채집 기록이나 한국 지명도 확인되지 않아 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: 山陰, 諸寄灣及び香住灣の海藻群落\nAuthors: 谷口 森俊\nYear: 1958\nJournal: 植物分類，地理\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenInfo\": \"string or null\",\n  \"collector\": \"string or null\",\n  \"relev"
+        }
+      },
+      "extractedText": "[81자]"
+    },
+    {
+      "id": "cinii_1390282679268763648_2",
+      "source": "cinii",
+      "title": "鹿児島市附近の海藻群落",
+      "authors": [
+        "谷口 森俊"
+      ],
+      "year": 1959,
+      "journal": "日本生態学会誌",
+      "volume": "9",
+      "pages": "63-64",
+      "url": "https://cir.nii.ac.jp/crid/1390282679268763648",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 일본 가고시마시 근처의 해조류 군락에 대한 연구로, 한국과의 관련성이 없습니다. 문헌 제목과 저널 정보, 저자 등에서 한국 지명이나 채집 기록이 언급되지 않았으며, Grateloupia filicina에 대한 한국 기록 여부를 판단할 수 있는 정보가 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:21.335Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: 鹿児島市附近の海藻群落\nAuthors: 谷口 森俊\nYear: 1959\nJournal: 日本生態学会誌\nSource: cinii",
+          "inputLength": 75,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 일본 가고시마시 근처의 해조류 군락에 대한 연구로, 한국과의 관련성이 없습니다. 문헌 제목과 저널 정보, 저자 등에서 한국 지명이나 채집 기록이 언급되지 않았으며, Grateloupia filicina에 대한 한국 기록 여부를 판단할 수 있는 정보가 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: 鹿児島市附近の海藻群落\nAuthors: 谷口 森俊\nYear: 1959\nJournal: 日本生態学会誌\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenInfo\": \"string or null\",\n  \"collector\": \"string or null\",\n  \"relevantQuo"
+        }
+      },
+      "extractedText": "[75자]"
+    },
+    {
+      "id": "cinii_1390001204292145664_4",
+      "source": "cinii",
+      "title": "相模湾沿岸の海藻群落学的研究",
+      "authors": [
+        "谷口 森俊"
+      ],
+      "year": 1960,
+      "journal": "日本生態学会誌",
+      "volume": "10",
+      "pages": "89-96",
+      "url": "https://cir.nii.ac.jp/crid/1390001204292145664",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 일본 사가미만 연안의 해조류 군락에 대한 연구로, 한국과의 관련성이 전혀 언급되지 않았습니다. 따라서 한국에서의 채집/서식 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:23.790Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: 相模湾沿岸の海藻群落学的研究\nAuthors: 谷口 森俊\nYear: 1960\nJournal: 日本生態学会誌\nSource: cinii",
+          "inputLength": 78,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 일본 사가미만 연안의 해조류 군락에 대한 연구로, 한국과의 관련성이 전혀 언급되지 않았습니다. 따라서 한국에서의 채집/서식 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: 相模湾沿岸の海藻群落学的研究\nAuthors: 谷口 森俊\nYear: 1960\nJournal: 日本生態学会誌\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenInfo\": \"string or null\",\n  \"collector\": \"string or null\",\n  \"relevant"
+        }
+      },
+      "extractedText": "[78자]"
+    },
+    {
+      "id": "cinii_1390282679269737600_1",
+      "source": "cinii",
+      "title": "COMMUNITY OF MARINE ALGAE IN TSURUGA BAY, FUKUI PREFECTURE",
+      "authors": [
+        "TANIGUTI Moritosi"
+      ],
+      "year": 1964,
+      "journal": "日本生態学会誌",
+      "volume": "14",
+      "pages": "1-4",
+      "url": "https://cir.nii.ac.jp/crid/1390282679269737600",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": false,
+        "confidence": 1,
+        "relevantQuotes": [],
+        "reasoning": "해당 문헌은 일본 후쿠이현 쓰루가만의 해조류 군집에 대한 연구로, 한국과 관련된 채집 또는 서식 기록이 없습니다. 문헌의 제목과 저널 정보, 저자 등 모든 내용이 일본 지역을 대상으로 하고 있습니다.",
+        "analyzedAt": "2026-01-16T08:10:35.139Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": false,
+        "llmDebug": {
+          "inputText": "Title: COMMUNITY OF MARINE ALGAE IN TSURUGA BAY, FUKUI PREFECTURE\nAuthors: TANIGUTI Moritosi\nYear: 1964\nJournal: 日本生態学会誌\nSource: cinii",
+          "inputLength": 134,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": false,\n  \"confidence\": 1.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"해당 문헌은 일본 후쿠이현 쓰루가만의 해조류 군집에 대한 연구로, 한국과 관련된 채집 또는 서식 기록이 없습니다. 문헌의 제목과 저널 정보, 저자 등 모든 내용이 일본 지역을 대상으로 하고 있습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: COMMUNITY OF MARINE ALGAE IN TSURUGA BAY, FUKUI PREFECTURE\nAuthors: TANIGUTI Moritosi\nYear: 1964\nJournal: 日本生態学会誌\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenInfo\": \"strin"
+        }
+      },
+      "extractedText": "[134자]"
+    },
+    {
+      "id": "cinii_1050587981440761728_3",
+      "source": "cinii",
+      "title": "アマノリ属数種の細胞学的研究：Ⅰ．ウツロムカデに着生するアマノリ属の1種について",
+      "authors": [
+        "鬼頭, 鈞"
+      ],
+      "year": 1966,
+      "journal": "北海道大學水産學部研究彙報",
+      "volume": "16",
+      "pages": "206-208",
+      "url": "https://cir.nii.ac.jp/crid/1050587981440761728",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 일본어로 작성되었으며, 제목과 저널 정보로 미루어 볼 때 일본에서 수행된 연구로 추정됩니다. 텍스트에 한국 관련 지명이나 채집 기록이 언급되지 않았으며, Grateloupia filicina에 대한 직접적인 채집 정보도 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:39.900Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: アマノリ属数種の細胞学的研究：Ⅰ．ウツロムカデに着生するアマノリ属の1種について\nAuthors: 鬼頭, 鈞\nYear: 1966\nJournal: 北海道大學水産學部研究彙報\nSource: cinii",
+          "inputLength": 110,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 일본어로 작성되었으며, 제목과 저널 정보로 미루어 볼 때 일본에서 수행된 연구로 추정됩니다. 텍스트에 한국 관련 지명이나 채집 기록이 언급되지 않았으며, Grateloupia filicina에 대한 직접적인 채집 정보도 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: アマノリ属数種の細胞学的研究：Ⅰ．ウツロムカデに着生するアマノリ属の1種について\nAuthors: 鬼頭, 鈞\nYear: 1966\nJournal: 北海道大學水産學部研究彙報\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenInfo\": \"string or null\",\n  \"collector"
+        }
+      },
+      "extractedText": "[110자]"
+    },
+    {
+      "id": "cinii_1873961342471351296_20",
+      "source": "cinii",
+      "title": "Isolations and structures of new ureido amino acids, lividine and grateloupine, from red algae Ograteloupia c. agardh genus",
+      "authors": [
+        "Tetsuo Shiba",
+        "K. Setogawa",
+        "Y. Kobayashi",
+        "Hidejiro Matsutani",
+        "T. Wrkamiya"
+      ],
+      "year": 1984,
+      "journal": "Tetrahedron",
+      "volume": "40",
+      "pages": "235-240",
+      "url": "https://cir.nii.ac.jp/crid/1873961342471351296",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집 또는 서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌은 Grateloupia 속의 새로운 화합물에 대한 연구를 다루고 있으며, 채집지나 표본 정보에 대한 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:43.217Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: Isolations and structures of new ureido amino acids, lividine and grateloupine, from red algae Ograteloupia c. agardh genus\nAuthors: Tetsuo Shiba, K. Setogawa, Y. Kobayashi, Hidejiro Matsutani, T. Wrkamiya\nYear: 1984\nJournal: Tetrahedron\nSource: cinii",
+          "inputLength": 258,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집 또는 서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌은 Grateloupia 속의 새로운 화합물에 대한 연구를 다루고 있으며, 채집지나 표본 정보에 대한 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Isolations and structures of new ureido amino acids, lividine and grateloupine, from red algae Ograteloupia c. agardh genus\nAuthors: Tetsuo Shiba, K. Setogawa, Y. Kobayashi, Hidejiro Matsutani, T. Wrkamiya\nYear: 1984\nJournal: Tetrahedron\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | n"
+        }
+      },
+      "extractedText": "[258자]"
+    }
+  ],
+  "itemsNeedingManualReview": [
+    {
+      "id": "cinii_1390282679417839872_0",
+      "source": "cinii",
+      "title": "山陰, 諸寄灣及び香住灣の海藻群落",
+      "authors": [
+        "谷口 森俊"
+      ],
+      "year": 1958,
+      "journal": "植物分類，地理",
+      "volume": "17",
+      "pages": "176-177",
+      "url": "https://cir.nii.ac.jp/crid/1390282679417839872",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 일본 산인 지방의 해조류 군락에 대한 연구로, 한국과의 관련성이 전혀 언급되지 않았습니다. 또한 직접 채집 기록이나 한국 지명도 확인되지 않아 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:17.857Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: 山陰, 諸寄灣及び香住灣の海藻群落\nAuthors: 谷口 森俊\nYear: 1958\nJournal: 植物分類，地理\nSource: cinii",
+          "inputLength": 81,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 일본 산인 지방의 해조류 군락에 대한 연구로, 한국과의 관련성이 전혀 언급되지 않았습니다. 또한 직접 채집 기록이나 한국 지명도 확인되지 않아 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: 山陰, 諸寄灣及び香住灣の海藻群落\nAuthors: 谷口 森俊\nYear: 1958\nJournal: 植物分類，地理\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenInfo\": \"string or null\",\n  \"collector\": \"string or null\",\n  \"relev"
+        }
+      },
+      "extractedText": "Title: 山陰, 諸寄灣及び香住灣の海藻群落\nAuthors: 谷口 森俊\nYear: 1958\nJournal: 植物分類，地理\nSource: cinii"
+    },
+    {
+      "id": "cinii_1390282679268763648_2",
+      "source": "cinii",
+      "title": "鹿児島市附近の海藻群落",
+      "authors": [
+        "谷口 森俊"
+      ],
+      "year": 1959,
+      "journal": "日本生態学会誌",
+      "volume": "9",
+      "pages": "63-64",
+      "url": "https://cir.nii.ac.jp/crid/1390282679268763648",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 일본 가고시마시 근처의 해조류 군락에 대한 연구로, 한국과의 관련성이 없습니다. 문헌 제목과 저널 정보, 저자 등에서 한국 지명이나 채집 기록이 언급되지 않았으며, Grateloupia filicina에 대한 한국 기록 여부를 판단할 수 있는 정보가 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:21.335Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: 鹿児島市附近の海藻群落\nAuthors: 谷口 森俊\nYear: 1959\nJournal: 日本生態学会誌\nSource: cinii",
+          "inputLength": 75,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 일본 가고시마시 근처의 해조류 군락에 대한 연구로, 한국과의 관련성이 없습니다. 문헌 제목과 저널 정보, 저자 등에서 한국 지명이나 채집 기록이 언급되지 않았으며, Grateloupia filicina에 대한 한국 기록 여부를 판단할 수 있는 정보가 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: 鹿児島市附近の海藻群落\nAuthors: 谷口 森俊\nYear: 1959\nJournal: 日本生態学会誌\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenInfo\": \"string or null\",\n  \"collector\": \"string or null\",\n  \"relevantQuo"
+        }
+      },
+      "extractedText": "Title: 鹿児島市附近の海藻群落\nAuthors: 谷口 森俊\nYear: 1959\nJournal: 日本生態学会誌\nSource: cinii"
+    },
+    {
+      "id": "cinii_1390001204292145664_4",
+      "source": "cinii",
+      "title": "相模湾沿岸の海藻群落学的研究",
+      "authors": [
+        "谷口 森俊"
+      ],
+      "year": 1960,
+      "journal": "日本生態学会誌",
+      "volume": "10",
+      "pages": "89-96",
+      "url": "https://cir.nii.ac.jp/crid/1390001204292145664",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 일본 사가미만 연안의 해조류 군락에 대한 연구로, 한국과의 관련성이 전혀 언급되지 않았습니다. 따라서 한국에서의 채집/서식 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:23.790Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: 相模湾沿岸の海藻群落学的研究\nAuthors: 谷口 森俊\nYear: 1960\nJournal: 日本生態学会誌\nSource: cinii",
+          "inputLength": 78,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 일본 사가미만 연안의 해조류 군락에 대한 연구로, 한국과의 관련성이 전혀 언급되지 않았습니다. 따라서 한국에서의 채집/서식 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: 相模湾沿岸の海藻群落学的研究\nAuthors: 谷口 森俊\nYear: 1960\nJournal: 日本生態学会誌\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenInfo\": \"string or null\",\n  \"collector\": \"string or null\",\n  \"relevant"
+        }
+      },
+      "extractedText": "Title: 相模湾沿岸の海藻群落学的研究\nAuthors: 谷口 森俊\nYear: 1960\nJournal: 日本生態学会誌\nSource: cinii"
+    },
+    {
+      "id": "cinii_1050587981440761728_3",
+      "source": "cinii",
+      "title": "アマノリ属数種の細胞学的研究：Ⅰ．ウツロムカデに着生するアマノリ属の1種について",
+      "authors": [
+        "鬼頭, 鈞"
+      ],
+      "year": 1966,
+      "journal": "北海道大學水産學部研究彙報",
+      "volume": "16",
+      "pages": "206-208",
+      "url": "https://cir.nii.ac.jp/crid/1050587981440761728",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 일본어로 작성되었으며, 제목과 저널 정보로 미루어 볼 때 일본에서 수행된 연구로 추정됩니다. 텍스트에 한국 관련 지명이나 채집 기록이 언급되지 않았으며, Grateloupia filicina에 대한 직접적인 채집 정보도 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:39.900Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: アマノリ属数種の細胞学的研究：Ⅰ．ウツロムカデに着生するアマノリ属の1種について\nAuthors: 鬼頭, 鈞\nYear: 1966\nJournal: 北海道大學水産學部研究彙報\nSource: cinii",
+          "inputLength": 110,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 일본어로 작성되었으며, 제목과 저널 정보로 미루어 볼 때 일본에서 수행된 연구로 추정됩니다. 텍스트에 한국 관련 지명이나 채집 기록이 언급되지 않았으며, Grateloupia filicina에 대한 직접적인 채집 정보도 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: アマノリ属数種の細胞学的研究：Ⅰ．ウツロムカデに着生するアマノリ属の1種について\nAuthors: 鬼頭, 鈞\nYear: 1966\nJournal: 北海道大學水産學部研究彙報\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenInfo\": \"string or null\",\n  \"collector"
+        }
+      },
+      "extractedText": "Title: アマノリ属数種の細胞学的研究：Ⅰ．ウツロムカデに着生するアマノリ属の1種について\nAuthors: 鬼頭, 鈞\nYear: 1966\nJournal: 北海道大學水産學部研究彙報\nSource: cinii"
+    },
+    {
+      "id": "cinii_1873961342471351296_20",
+      "source": "cinii",
+      "title": "Isolations and structures of new ureido amino acids, lividine and grateloupine, from red algae Ograteloupia c. agardh genus",
+      "authors": [
+        "Tetsuo Shiba",
+        "K. Setogawa",
+        "Y. Kobayashi",
+        "Hidejiro Matsutani",
+        "T. Wrkamiya"
+      ],
+      "year": 1984,
+      "journal": "Tetrahedron",
+      "volume": "40",
+      "pages": "235-240",
+      "url": "https://cir.nii.ac.jp/crid/1873961342471351296",
+      "searchedName": "Grateloupia filicina",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집 또는 서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌은 Grateloupia 속의 새로운 화합물에 대한 연구를 다루고 있으며, 채집지나 표본 정보에 대한 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:10:43.217Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: Isolations and structures of new ureido amino acids, lividine and grateloupine, from red algae Ograteloupia c. agardh genus\nAuthors: Tetsuo Shiba, K. Setogawa, Y. Kobayashi, Hidejiro Matsutani, T. Wrkamiya\nYear: 1984\nJournal: Tetrahedron\nSource: cinii",
+          "inputLength": 258,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집 또는 서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌은 Grateloupia 속의 새로운 화합물에 대한 연구를 다루고 있으며, 채집지나 표본 정보에 대한 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Grateloupia filicina\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Isolations and structures of new ureido amino acids, lividine and grateloupine, from red algae Ograteloupia c. agardh genus\nAuthors: Tetsuo Shiba, K. Setogawa, Y. Kobayashi, Hidejiro Matsutani, T. Wrkamiya\nYear: 1984\nJournal: Tetrahedron\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | n"
+        }
+      },
+      "extractedText": "Title: Isolations and structures of new ureido amino acids, lividine and grateloupine, from red algae Ograteloupia c. agardh genus\nAuthors: Tetsuo Shiba, K. Setogawa, Y. Kobayashi, Hidejiro Matsutani, T. Wrkamiya\nYear: 1984\nJournal: Tetrahedron\nSource: cinii"
+    }
+  ],
+  "errors": [],
+  "stoppedEarly": false
+}

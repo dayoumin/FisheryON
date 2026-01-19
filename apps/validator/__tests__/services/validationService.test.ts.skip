@@ -1,0 +1,47 @@
+import { parseLpsnHtml } from '@/app/services/validationService';
+import { ValidationResult } from '@/app/lib/types';
+import * as fs from 'fs';
+import * as path from 'path';
+
+describe('validationService - LPSN HTML Parsing', () => {
+  let htmlContent: string;
+
+  beforeAll(() => {
+    const filePath = path.join(__dirname, '..', '..', 'lpsn_lactobacillus.html');
+    htmlContent = fs.readFileSync(filePath, 'utf-8');
+  });
+
+  it('should correctly parse LPSN page for Lactobacillus acidophilus', () => {
+    const initialResult: ValidationResult = {
+      original: 'Lactobacillus acidophilus',
+      scientificName: 'Lactobacillus acidophilus',
+      isValid: false,
+      status: '미검증',
+    };
+
+    const result = parseLpsnHtml(htmlContent, initialResult);
+
+    // 1. 유효성 검사
+    expect(result.isValid).toBe(true);
+    expect(result.status).toBe('유효');
+    expect(result.acceptedName).toBe('Lactobacillus acidophilus');
+
+    // 2. 명명자 검사
+    expect(result.authority?.name).toBe('(Moro 1900) Hansen and Mocquot 1970');
+
+    // 3. 기준 균주 검사
+    expect(result.lpsn?.typeStrain?.strain).toContain('ATCC 4356');
+    expect(result.lpsn?.typeStrain?.link).toBe('https://www.atcc.org/products/4356');
+
+    // 4. 학명 상태 검사
+    expect(result.lpsn?.nomenclaturalStatus?.status).toContain('Approved Lists of Bacterial Names');
+
+    // 5. 업데이트 날짜 검사
+    expect(result.lastModified).not.toBe('-');
+    expect(result.lastModified).not.toBe('정보 없음');
+
+    // 6. 분류 체계 검사
+    expect(result.kingdom).toBe('Bacteria');
+    expect(result.phylum).toBe('Bacillota');
+  });
+});

@@ -1,0 +1,36 @@
+{
+  "request": {
+    "scientificName": "Paralichthys olivaceus",
+    "synonyms": [
+      "Hippoglossus olivaceus"
+    ],
+    "sources": [
+      "semantic"
+    ],
+    "maxResults": 20
+  },
+  "result": {
+    "scientificName": "Paralichthys olivaceus",
+    "totalFound": 0,
+    "items": [],
+    "errors": [
+      {
+        "source": "semantic",
+        "error": "Semantic Scholar API error: 429 - {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      },
+      {
+        "source": "semantic",
+        "error": "Semantic Scholar API error: 429 - {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      },
+      {
+        "source": "semantic",
+        "error": "Semantic Scholar API error: 429 - {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      },
+      {
+        "source": "semantic",
+        "error": "Semantic Scholar API error: 429 - {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      }
+    ]
+  },
+  "searchedAt": "2026-01-14T03:05:01.017Z"
+}

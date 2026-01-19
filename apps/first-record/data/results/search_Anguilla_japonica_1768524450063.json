@@ -1,0 +1,304 @@
+{
+  "request": {
+    "scientificName": "Anguilla japonica",
+    "synonyms": [],
+    "maxResults": 20,
+    "searchStrategy": "both"
+  },
+  "result": {
+    "scientificName": "Anguilla japonica",
+    "totalFound": 20,
+    "items": [
+      {
+        "id": "obis_e44e12ba-0704-4819-9b84-7cb317ddcb3f",
+        "source": "obis",
+        "title": "Anguilla japonica [USNM] 45223.5196786",
+        "authors": [
+          "P. Jouy"
+        ],
+        "year": "1885",
+        "journal": "USNM",
+        "volume": "Vertebrate Zoology; Fishes",
+        "pages": "45223.5196786",
+        "url": "https://obis.org/occurrence/e44e12ba-0704-4819-9b84-7cb317ddcb3f",
+        "searchedName": "Anguilla japonica",
+        "snippet": "PreservedSpecimen | Tsushima Id., Japan (34.30°N, 129.30°E) | 1885-05-22T12:00:00Z",
+        "relevanceScore": 0.8999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_eb477638-f5fa-4d24-b4cb-cd9f75dd9926",
+        "source": "obis",
+        "title": "Anguilla japonica [ANSP] 29696",
+        "authors": [
+          "D.S. Jordan & J.O. Snyder"
+        ],
+        "year": "1900",
+        "journal": "ANSP",
+        "volume": "FISH",
+        "pages": "29696",
+        "url": "https://obis.org/occurrence/eb477638-f5fa-4d24-b4cb-cd9f75dd9926",
+        "searchedName": "Anguilla japonica",
+        "snippet": "PreservedSpecimen | Japan (33.33°N, 130.53°E) | 1900",
+        "relevanceScore": 0.7999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1571135650000573312_14",
+        "source": "cinii",
+        "title": "Lernaea (Lernaeocera) elegans n. sp., a parasitic copepod of Anguilla japonica",
+        "authors": [
+          "LEIGH-SHARPE W. H."
+        ],
+        "year": 1925,
+        "journal": "Parasitology",
+        "volume": "17",
+        "pages": "245-251",
+        "url": "https://cir.nii.ac.jp/crid/1571135650000573312",
+        "searchedName": "Anguilla japonica",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1050570022165133184_48",
+        "source": "cinii",
+        "title": "蠑螈(Diemictylus pyrogaster Boie)並ニ鰻(Anguilla Japonica Tand S)ニ及ボス爆音ノ影響ニ就テ",
+        "authors": [
+          "佐藤, 厚一"
+        ],
+        "year": 1929,
+        "journal": "千葉醫學會雜誌",
+        "volume": "7",
+        "pages": "391-392",
+        "url": "https://cir.nii.ac.jp/crid/1050570022165133184",
+        "searchedName": "Anguilla japonica",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_21",
+        "source": "jstage",
+        "title": "Feeding Velocity of the Eel, Anguilla japonica T. &amp; S., in Relation to Water Temperature and Other Environmental Conditions\n      鰻の攝餌速度と水温及び他との關係に就て",
+        "authors": [],
+        "year": 1936,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/4/5/4_5_335/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/4/5/4_5_335/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_24",
+        "source": "jstage",
+        "title": "On the Digestive Ferments of Anguilla japonica (T. &amp; S.) I\n      鰻の消化酵素に就て(第一報)",
+        "authors": [],
+        "year": 1936,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/5/2/5_2_109/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/5/2/5_2_109/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282681394018944_37",
+        "source": "cinii",
+        "title": "鰻の攝餌速度と水温及び他との關係に就て",
+        "authors": [
+          "久保 伊津男"
+        ],
+        "year": 1936,
+        "journal": "日本水産学会誌",
+        "volume": "4",
+        "pages": "335-338",
+        "url": "https://cir.nii.ac.jp/crid/1390282681394018944",
+        "searchedName": "Anguilla japonica",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206417006720_42",
+        "source": "cinii",
+        "title": "鰻の消化酵素に就て(第一報)",
+        "authors": [
+          "高橋 豊雄",
+          "廣澤 裕"
+        ],
+        "year": 1936,
+        "journal": "日本水産学会誌",
+        "volume": "5",
+        "pages": "109-112",
+        "url": "https://cir.nii.ac.jp/crid/1390001206417006720",
+        "searchedName": "Anguilla japonica",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_1",
+        "source": "jstage",
+        "title": "Anatomical Studies on the Labyrinth of Anguilla japonica",
+        "authors": [],
+        "year": 1951,
+        "journal": "The Tohoku Journal of Experimental Medicine\n      The Tohoku Journal of Experimental Medicine",
+        "url": "https://www.jstage.jst.go.jp/article/tjem1920/54/2/54_2_141/_article\n      https://www.jstage.jst.go.jp/article/tjem1920/54/2/54_2_141/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_6",
+        "source": "jstage",
+        "title": "Effect of Various Sorts of Ion on the Sensoria of the Labyrinth of Eel (Anguilla japonica)",
+        "authors": [],
+        "year": 1951,
+        "journal": "The Tohoku Journal of Experimental Medicine\n      The Tohoku Journal of Experimental Medicine",
+        "url": "https://www.jstage.jst.go.jp/article/tjem1920/54/2/54_2_145/_article\n      https://www.jstage.jst.go.jp/article/tjem1920/54/2/54_2_145/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1523388079634199936_3",
+        "source": "cinii",
+        "title": "Effect of various sorts of ion on the sensoria of the labyrinth of eel(Anguilla japonica)-A summarized note-",
+        "authors": [
+          "Shozo Inamura"
+        ],
+        "year": 1951,
+        "journal": "Tohoku Journal of Experimental Medicine",
+        "volume": "54",
+        "pages": "145-150",
+        "url": "https://cir.nii.ac.jp/crid/1523388079634199936",
+        "searchedName": "Anguilla japonica",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1520009410503433984_4",
+        "source": "cinii",
+        "title": "On a new microsporidium,Plistophora anguillarum n. sp.,from the muscle of the eel,Anguilla japonica",
+        "authors": [
+          "Toshikazu Hoshina"
+        ],
+        "year": 1951,
+        "journal": "Journal of Tokyo University of Fisheries / 東京水産大学研究報告編集委員会 編",
+        "volume": "38",
+        "pages": "35-46",
+        "url": "https://cir.nii.ac.jp/crid/1520009410503433984",
+        "searchedName": "Anguilla japonica",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_0",
+        "source": "jstage",
+        "title": "ANATOMICAL STUDIES ON THE LABYRINTH OF JAPANESE EEL, ANGUILLA JAPONICA\n      日本産ウナギAnguilla japonicaの聽器迷路の研究",
+        "authors": [],
+        "year": 1952,
+        "journal": "Nippon Jibiinkoka Gakkai Kaiho\n      日本耳鼻咽喉科学会会報",
+        "url": "https://www.jstage.jst.go.jp/article/jibiinkoka1947/55/5/55_5_284/_article\n      https://www.jstage.jst.go.jp/article/jibiinkoka1947/55/5/55_5_284/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_19",
+        "source": "jstage",
+        "title": "EFFECT OF VARIOUS IONS ON THE SENSORIA OF THE LABYRINTH RESEARCH ON EEL, ANGUILLA JAPONICA\n      各種イオーネンの迷路感受部に及ぼす影響に就て",
+        "authors": [],
+        "year": 1952,
+        "journal": "Nippon Jibiinkoka Gakkai Kaiho\n      日本耳鼻咽喉科学会会報",
+        "url": "https://www.jstage.jst.go.jp/article/jibiinkoka1947/55/5/55_5_289/_article\n      https://www.jstage.jst.go.jp/article/jibiinkoka1947/55/5/55_5_289/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282679986078208_6",
+        "source": "cinii",
+        "title": "日本産ウナギAnguilla japonicaの聽器迷路の研究",
+        "authors": [
+          "稻村 正三"
+        ],
+        "year": 1952,
+        "journal": "日本耳鼻咽喉科学会会報",
+        "volume": "55",
+        "pages": "284-289",
+        "url": "https://cir.nii.ac.jp/crid/1390282679986078208",
+        "searchedName": "Anguilla japonica",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_7",
+        "source": "jstage",
+        "title": "STUDIES IN NEUROSECRETION",
+        "authors": [],
+        "year": 1954,
+        "journal": "Endocrinologia Japonica\n      Endocrinologia Japonica",
+        "url": "https://www.jstage.jst.go.jp/article/endocrj1954/1/2/1_2_133/_article\n      https://www.jstage.jst.go.jp/article/endocrj1954/1/2/1_2_133/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_9",
+        "source": "jstage",
+        "title": "STUDIES IN NEUROSECRETION III. NUCLEAR SECRETION IN THE CELLS OF THE PREOPTIC NUCLEUS IN THE EEL (ANGUILLA JAPONICA)",
+        "authors": [],
+        "year": 1955,
+        "journal": "Endocrinologia Japonica\n      Endocrinologia Japonica",
+        "url": "https://www.jstage.jst.go.jp/article/endocrj1954/2/1/2_1_33/_article\n      https://www.jstage.jst.go.jp/article/endocrj1954/2/1/2_1_33/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_18",
+        "source": "jstage",
+        "title": "The culture of the eel, Anguilla japonica, in the Laboratory\n      室内小水槽におけるシラスウナギの飼育",
+        "authors": [],
+        "year": 1957,
+        "journal": "Aquaculture Science\n      水産増殖",
+        "url": "https://www.jstage.jst.go.jp/article/aquaculturesci1953/5/1/5_1_12/_article\n      https://www.jstage.jst.go.jp/article/aquaculturesci1953/5/1/5_1_12/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_3",
+        "source": "jstage",
+        "title": "THE FINE STRUCTURE OF ERYTHROCYTE IN EEL (ANGUILLA JAPONICA) STUDIED WITH ELECTRON MICROSCOPE",
+        "authors": [],
+        "year": 1958,
+        "journal": "The Kurume Medical Journal\n      The Kurume Medical Journal",
+        "url": "https://www.jstage.jst.go.jp/article/kurumemedj1954/5/3/5_3_152/_article\n      https://www.jstage.jst.go.jp/article/kurumemedj1954/5/3/5_3_152/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_40",
+        "source": "jstage",
+        "title": "Erratum to :  The culture of the eel, Anguilla japonica, in the laboratory by closed-circulating system\n      正誤表",
+        "authors": [],
+        "year": 1958,
+        "journal": "Aquaculture Science\n      水産増殖",
+        "url": "https://www.jstage.jst.go.jp/article/aquaculturesci1953/6/1/6_1_e1e/_article\n      https://www.jstage.jst.go.jp/article/aquaculturesci1953/6/1/6_1_e1e/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-16T00:47:30.063Z"
+}

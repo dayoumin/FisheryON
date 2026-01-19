@@ -1,0 +1,21 @@
+# robots.txt for Scientific Name Validator
+# https://species-checker.vercel.app
+
+# Allow all bots
+User-agent: *
+Allow: /
+
+# API endpoints - rate limited
+User-agent: *
+Allow: /api/
+Crawl-delay: 10
+
+# Our crawler information (for transparency)
+# ScientificNameValidator-Bot crawls LPSN.dsmz.de
+# - Respects robots.txt
+# - 10 second delay between requests
+# - Only crawls during German business hours (14:00-17:00)
+# - Contact: automated-sync@example.com
+
+# Sitemap
+Sitemap: https://species-checker.vercel.app/sitemap.xml

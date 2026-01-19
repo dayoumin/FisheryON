@@ -1,0 +1,377 @@
+{
+  "request": {
+    "scientificName": "Grateloupia filicina",
+    "synonyms": [
+      "Grateloupia asiatica"
+    ],
+    "maxResults": 20,
+    "searchStrategy": "both"
+  },
+  "result": {
+    "scientificName": "Grateloupia filicina",
+    "totalFound": 20,
+    "items": [
+      {
+        "id": "cinii_1390282679417839872_0",
+        "source": "cinii",
+        "title": "山陰, 諸寄灣及び香住灣の海藻群落",
+        "authors": [
+          "谷口 森俊"
+        ],
+        "year": 1958,
+        "journal": "植物分類，地理",
+        "volume": "17",
+        "pages": "176-177",
+        "url": "https://cir.nii.ac.jp/crid/1390282679417839872",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282679268763648_2",
+        "source": "cinii",
+        "title": "鹿児島市附近の海藻群落",
+        "authors": [
+          "谷口 森俊"
+        ],
+        "year": 1959,
+        "journal": "日本生態学会誌",
+        "volume": "9",
+        "pages": "63-64",
+        "url": "https://cir.nii.ac.jp/crid/1390282679268763648",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001204292145664_4",
+        "source": "cinii",
+        "title": "相模湾沿岸の海藻群落学的研究",
+        "authors": [
+          "谷口 森俊"
+        ],
+        "year": 1960,
+        "journal": "日本生態学会誌",
+        "volume": "10",
+        "pages": "89-96",
+        "url": "https://cir.nii.ac.jp/crid/1390001204292145664",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282679269737600_1",
+        "source": "cinii",
+        "title": "COMMUNITY OF MARINE ALGAE IN TSURUGA BAY, FUKUI PREFECTURE",
+        "authors": [
+          "TANIGUTI Moritosi"
+        ],
+        "year": 1964,
+        "journal": "日本生態学会誌",
+        "volume": "14",
+        "pages": "1-4",
+        "url": "https://cir.nii.ac.jp/crid/1390282679269737600",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1050587981440761728_3",
+        "source": "cinii",
+        "title": "アマノリ属数種の細胞学的研究：Ⅰ．ウツロムカデに着生するアマノリ属の1種について",
+        "authors": [
+          "鬼頭, 鈞"
+        ],
+        "year": 1966,
+        "journal": "北海道大學水産學部研究彙報",
+        "volume": "16",
+        "pages": "206-208",
+        "url": "https://cir.nii.ac.jp/crid/1050587981440761728",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1873961342471351296_20",
+        "source": "cinii",
+        "title": "Isolations and structures of new ureido amino acids, lividine and grateloupine, from red algae Ograteloupia c. agardh genus",
+        "authors": [
+          "Tetsuo Shiba",
+          "K. Setogawa",
+          "Y. Kobayashi",
+          "Hidejiro Matsutani",
+          "T. Wrkamiya"
+        ],
+        "year": 1984,
+        "journal": "Tetrahedron",
+        "volume": "40",
+        "pages": "235-240",
+        "url": "https://cir.nii.ac.jp/crid/1873961342471351296",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_4",
+        "source": "jstage",
+        "title": "Isolations of Citrulline Peptides and (R)-3-Methylsulfinylpropylamine from Red Alga Grateloupia filicina\n      紅藻ムカデノリからシトルリンペプチドおよび(R)-3-メチルスルフィニルプロピルアミンの単離",
+        "authors": [],
+        "year": 1985,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/51/2/51_2_247/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/51/2/51_2_247/_article/-char/ja/",
+        "searchedName": "Grateloupia filicina",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282681388910080_31",
+        "source": "cinii",
+        "title": "紅藻ムカデノリからシトルリンペプチドおよび(<i>R</i>)-3-メチルスルフィニルプロピルアミンの単離",
+        "authors": [
+          "松谷 秀次郎",
+          "瀬戸川 城将",
+          "中元 秀剛",
+          "若宮 建昭",
+          "芝 哲夫"
+        ],
+        "year": 1985,
+        "journal": "日本水産学会誌",
+        "volume": "51",
+        "pages": "247-251",
+        "url": "https://cir.nii.ac.jp/crid/1390282681388910080",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_0",
+        "source": "jstage",
+        "title": "Two New Pyrogallols from the Marine Alga, Grateloupia filicina (Wulfen) J. Agardh",
+        "authors": [],
+        "year": 1988,
+        "journal": "Agricultural and Biological Chemistry\n      Agricultural and Biological Chemistry",
+        "url": "https://www.jstage.jst.go.jp/article/bbb1961/52/12/52_12_3229/_article\n      https://www.jstage.jst.go.jp/article/bbb1961/52/12/52_12_3229/_article/-char/ja/",
+        "searchedName": "Grateloupia filicina",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_2",
+        "source": "jstage",
+        "title": "Cultivation of Grateloupia filicina (Rhodophyta, Cryptonemiales) by Regeneration of Crusts\n      座の再生による紅藻ムカデノリの養殖",
+        "authors": [],
+        "year": 1988,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/54/11/54_11_1923/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/54/11/54_11_1923/_article/-char/ja/",
+        "searchedName": "Grateloupia filicina",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206467810048_24",
+        "source": "cinii",
+        "title": "Two new pyrogallols from the marine alga, Grateloupia filicina (Wulfen) J. Agardh.",
+        "authors": [
+          "NOZAKI Hiroshi",
+          "MINOHARA Ko",
+          "MIYAZAKI Ichiro",
+          "KONDO Hirokiyo",
+          "SHIRANE Fukue",
+          "NAKAYAMA Mitsuru"
+        ],
+        "year": 1988,
+        "journal": "Agricultural and Biological Chemistry",
+        "volume": "52",
+        "pages": "3229-3230",
+        "url": "https://cir.nii.ac.jp/crid/1390001206467810048",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206414761728_25",
+        "source": "cinii",
+        "title": "座の再生による紅藻ムカデノリの養殖",
+        "authors": [
+          "右田 清治"
+        ],
+        "year": 1988,
+        "journal": "日本水産学会誌",
+        "volume": "54",
+        "pages": "1923-1927",
+        "url": "https://cir.nii.ac.jp/crid/1390001206414761728",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_3",
+        "source": "jstage",
+        "title": "A New Diphenylmethane-type Oligopyrogallol from the Marine Alga Grateloupia filicina J. Agardh\n      紅藻ムカデノリの新規フェノール",
+        "authors": [],
+        "year": 1990,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/56/5/56_5_833/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/56/5/56_5_833/_article/-char/ja/",
+        "searchedName": "Grateloupia filicina",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1570009750575894656_7",
+        "source": "cinii",
+        "title": "A partially pyruvated carrageenan from Hawaiian Grateloupia filicina (Cryptonemiales Rhodophyta)",
+        "authors": [
+          "ZABLACKIS E"
+        ],
+        "year": 1990,
+        "journal": "Bot Mar",
+        "volume": "33",
+        "pages": "273-276",
+        "url": "https://cir.nii.ac.jp/crid/1570009750575894656",
+        "searchedName": "Grateloupia filicina",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_1",
+        "source": "jstage",
+        "title": "Absolute Structure of (-)-4, 5-trans- Dihydroxy-3-methyl-2-cyclopentenone Isolated from the Marine Alga, Grateloupia filicina (Wulfen) J. Agardh by the Synthesis of Both Enantiomers",
+        "authors": [],
+        "year": 1991,
+        "journal": "Agricultural and Biological Chemistry\n      Agricultural and Biological Chemistry",
+        "url": "https://www.jstage.jst.go.jp/article/bbb1961/55/9/55_9_2437/_article\n      https://www.jstage.jst.go.jp/article/bbb1961/55/9/55_9_2437/_article/-char/ja/",
+        "searchedName": "Grateloupia filicina",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W791290997",
+        "source": "openalex",
+        "title": "Marine Algal Community of Gyonggiman Islets on the West Sea of Korea",
+        "authors": [
+          "Wook‐Jae Lee",
+          "Hwan Su Yoon",
+          "Sung‐Min Boo"
+        ],
+        "year": 1997,
+        "journal": "ALGAE",
+        "volume": "12",
+        "pages": "139-144",
+        "url": "http://www.koreascience.or.kr/article/ArticleFullRecord.jsp?cn=JORHBK_1997_v12n2_139",
+        "pdfUrl": null,
+        "searchedName": "Grateloupia filicina",
+        "snippet": "Marine algal community of Gyonggiman islets on the West Sea of Korea was investigated at the eleven islets during August 1993 and February 1994. A total of 82 marine algal species (9 green,16 brown, and 55 red algae) was identified in these islets, islets, including two sea grasses. Laminaria japoni",
+        "relevanceScore": 0.51,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W2023623863",
+        "source": "openalex",
+        "title": "POTENTIAL ANTIOXIDANT ACTIVITY OF MARINE RED ALGA <i>GRATELOUPIA FILICINA</i> EXTRACTS",
+        "authors": [
+          "Yasantha Athukorala",
+          "Ki‐Wan Lee",
+          "Choon-Bok Song",
+          "C. Ahn",
+          "Tai‐Sun Shin",
+          "Yong‐Jun Cha",
+          "Fereidoon Shahidi",
+          "You‐Jin Jeon"
+        ],
+        "year": 2003,
+        "journal": "Journal of Food Lipids",
+        "volume": "10",
+        "pages": "251-265",
+        "doi": "10.1111/j.1745-4522.2003.tb00019.x",
+        "url": "https://doi.org/10.1111/j.1745-4522.2003.tb00019.x",
+        "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1745-4522.2003.tb00019.x",
+        "searchedName": "Grateloupia filicina",
+        "snippet": "ABSTRACT Grateloupia filicina is an important alga cultivated as a source of food in Korea and Japan. In order to examine its potential antioxidant activity, crude extracts of G. filicina were evaluated for their effect on scavenging of reactive oxygen species (DPPH, H, H 2 O 2 and O 2 ) and inhibit",
+        "relevanceScore": 0.9999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W2395501031",
+        "source": "openalex",
+        "title": "Evaluation of biomolecular interactions of sulfated polysaccharide isolated from Grateloupia filicina on blood coagulation factors.",
+        "authors": [
+          "Yasantha Athukorala",
+          "Won‐Kyo Jung",
+          "Pyo‐Jam Park",
+          "Young Jae Lee",
+          "Se‐Kwon Kim",
+          "Thava Vasanthan",
+          "Hong-Kyoon No",
+          "You‐Jin Jeon"
+        ],
+        "year": 2008,
+        "journal": "PubMed",
+        "volume": "18",
+        "pages": "503-11",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18388469",
+        "pdfUrl": null,
+        "searchedName": "Grateloupia filicina",
+        "snippet": "An edible marine red alga, Grateloupia filicina, collected from Jeju Island of Korea was hydrolyzed by cheap food-grade carbohydrases (Viscozyme, Celluclast, AMG, Termamyl, and Ultraflo) to investigate its anticoagulant activity. Among the tested enzymatic extracts of G. filicina, a Termamyl extract",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W2033900346",
+        "source": "openalex",
+        "title": "A Study on the Community Structure of Intertidal Benthic Marine Algae in Youngil Bay, Eastern Coast of Korea",
+        "authors": [
+          "Gyu-Jin Park",
+          "Chang-Geun Choi"
+        ],
+        "year": 2009,
+        "journal": "Korean Journal of Fisheries and Aquatic Sciences",
+        "volume": "42",
+        "pages": "664-673",
+        "doi": "10.5657/kfas.2009.42.6.664",
+        "url": "https://doi.org/10.5657/kfas.2009.42.6.664",
+        "pdfUrl": "http://society.kisti.re.kr/sv/SV_svpsbs03V.do?method=download&cn1=JAKO200912763358498",
+        "searchedName": "Grateloupia filicina",
+        "snippet": "An intertidal marine benthic algal vegetation and vertical distribution at Youngil Bay, the eastern coast of Korea was investigated to clarify the community structure and vertical distribution by quadrat method from February 2003 to January 2009. Marine algae identified from the area were 152 specie",
+        "relevanceScore": 0.84,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W2065518779",
+        "source": "openalex",
+        "title": "Antioxidants from macroalgae: potential applications in human health and nutrition",
+        "authors": [
+          "M. Lynn Cornish",
+          "David J. Garbary"
+        ],
+        "year": 2010,
+        "journal": "ALGAE",
+        "volume": "25",
+        "pages": "155-171",
+        "doi": "10.4490/algae.2010.25.4.155",
+        "url": "https://doi.org/10.4490/algae.2010.25.4.155",
+        "pdfUrl": "https://www.e-algae.org/upload/pdf/algae-2010-25-4-155.pdf",
+        "searchedName": "Grateloupia filicina",
+        "snippet": "The underlying physiology of algal antioxidant compounds is reviewed in the context of seaweed biology and utilization.The application of seaweed antioxidants in foods, food supplements, nutraceuticals and medicine is considered from the perspective of benefits to human health.We advocate that direc",
+        "relevanceScore": 0.9999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-16T08:10:15.050Z"
+}

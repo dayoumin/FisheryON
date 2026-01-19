@@ -1,0 +1,80 @@
+/* Dark Mode Background Fix - Maximum Priority */
+
+/* HTML and Body - Force dark background */
+html.dark {
+  background: #0f172a !important;
+  background-color: #0f172a !important;
+  min-height: 100vh !important;
+}
+
+html.dark body {
+  background: #0f172a !important;
+  background-color: #0f172a !important;
+  background-image: none !important;
+  min-height: 100vh !important;
+}
+
+/* Override all possible background sources */
+.dark,
+.dark body,
+.dark #__next,
+.dark #root,
+.dark main,
+.dark .main,
+.dark .container,
+.dark .app,
+.dark > div {
+  background: #0f172a !important;
+  background-color: #0f172a !important;
+  background-image: none !important;
+}
+
+/* Remove any gradient backgrounds */
+.dark [class*="bg-gradient"],
+html.dark [class*="bg-gradient"] {
+  background-image: none !important;
+  background: #0f172a !important;
+}
+
+/* Override Tailwind background utilities (components can opt out via data-allow-bg) */
+.dark .bg-white:not([data-allow-bg]),
+.dark .bg-gray-50:not([data-allow-bg]),
+.dark .bg-slate-50:not([data-allow-bg]),
+.dark .bg-background:not([data-allow-bg]) {
+  background-color: #0f172a !important;
+}
+
+/* Ensure no white backgrounds anywhere */
+.dark * {
+  background-image: none;
+}
+
+.dark *:not([data-allow-bg]):not(.card):not([class*="card"]):not(button):not(input):not(textarea):not(select) {
+  background-color: transparent;
+}
+
+/* Root level dark background */
+:root.dark {
+  background: #0f172a !important;
+}
+
+/* Force dark background on all top-level containers */
+.dark body > * {
+  background-color: transparent !important;
+}
+
+/* Specific Next.js container fix */
+.dark body > div#__next {
+  background: #0f172a !important;
+  min-height: 100vh !important;
+}
+
+/* Remove any inline styles that might override */
+.dark [style*="background: white"],
+.dark [style*="background-color: white"],
+.dark [style*="background: #fff"],
+.dark [style*="background-color: #fff"],
+.dark [style*="background: rgb(255"],
+.dark [style*="background-color: rgb(255"] {
+  background: #0f172a !important;
+}

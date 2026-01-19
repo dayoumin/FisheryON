@@ -1,0 +1,196 @@
+{
+  "request": {
+    "scientificName": "Nitzschia bizertensis",
+    "synonyms": [],
+    "maxResults": 20,
+    "searchStrategy": "both"
+  },
+  "result": {
+    "scientificName": "Nitzschia bizertensis",
+    "totalFound": 8,
+    "items": [
+      {
+        "id": "openalex_W4300578227",
+        "source": "openalex",
+        "title": "UNESCO Harmful Algae News NO.47",
+        "authors": [
+          "Tim Wyatt"
+        ],
+        "year": 2013,
+        "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+        "volume": null,
+        "pages": null,
+        "doi": "10.5281/zenodo.5159137",
+        "url": "https://doi.org/10.5281/zenodo.5159137",
+        "pdfUrl": "https://doi.org/10.5281/zenodo.5159137",
+        "searchedName": "Nitzschia bizertensis",
+        "snippet": "In the Land of Bibimbap, Kimchi, and Impeccable Hospitality, <em>Timothy Wyatt </em>........................................ 1 Some highlights from Gyeongnam, <em>Francisco Rodríguez-Hernández</em>.................. 6 Blooms of <em>Botryococcus braunii </em>in Nozha Reservoir, Alexandria (Egypt), <e",
+        "relevanceScore": 0.7999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1362262945112560512_0",
+        "source": "cinii",
+        "title": "Morphology and molecular phylogeny of Nitzschia bizertensis sp. nov.—A new domoic acid-producer",
+        "authors": [
+          "Donia Bouchouicha Smida",
+          "Nina Lundholm",
+          "Wiebe H.C.F. Kooistra",
+          "Inès Sahraoui",
+          "Maria Valeria Ruggiero",
+          "Yuichi Kotaki",
+          "Marianne Ellegaard",
+          "Christophe Lambert",
+          "Hassine Hadj Mabrouk",
+          "Asma Sakka Hlaili"
+        ],
+        "year": 2014,
+        "journal": "Harmful Algae",
+        "volume": "32",
+        "pages": "49-63",
+        "url": "https://cir.nii.ac.jp/crid/1362262945112560512",
+        "searchedName": "Nitzschia bizertensis",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1010000782164456448_1",
+        "source": "cinii",
+        "title": "Morphology and molecular phylogeny of Nitzschia bizertensis sp. nov. - a new domoic acid-producer",
+        "authors": [
+          "小瀧 裕一"
+        ],
+        "year": 2014,
+        "journal": "Harmful Algae",
+        "volume": "32",
+        "pages": "49-63",
+        "url": "https://cir.nii.ac.jp/crid/1010000782164456448",
+        "searchedName": "Nitzschia bizertensis",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W2584465062",
+        "source": "openalex",
+        "title": "Species occurrence of the potentially toxigenic diatom genus Pseudo-nitzschia and the associated neurotoxin domoic acid in the Argentine Sea",
+        "authors": [
+          "Gastón O. Almandoz",
+          "Elena Fabro",
+          "Martha E. Ferrario",
+          "Urban Tillmann",
+          "Allan Cembella",
+          "Bernd Krock"
+        ],
+        "year": 2017,
+        "journal": "Harmful Algae",
+        "volume": "63",
+        "pages": "45-55",
+        "doi": "10.1016/j.hal.2017.01.007",
+        "url": "https://doi.org/10.1016/j.hal.2017.01.007",
+        "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S156898831630316X",
+        "searchedName": "Nitzschia bizertensis",
+        "snippet": "",
+        "relevanceScore": 0.9999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W2779350332",
+        "source": "openalex",
+        "title": "Morphology and molecular phylogeny of the marine diatom &lt;i&gt;Nitzschia dentatum&lt;/i&gt; sp. nov. and &lt;i&gt;N. johorensis&lt;/i&gt; sp. nov. (Bacillariophyceae) from Malaysia",
+        "authors": [
+          "Suriyanti Su",
+          "Gires Usup"
+        ],
+        "year": 2017,
+        "journal": "Bangladesh Journal of Plant Taxonomy",
+        "volume": "24",
+        "pages": "183-196",
+        "doi": "10.3329/bjpt.v24i2.35114",
+        "url": "https://doi.org/10.3329/bjpt.v24i2.35114",
+        "pdfUrl": "https://www.banglajol.info/index.php/BJPT/article/download/35114/23699",
+        "searchedName": "Nitzschia bizertensis",
+        "snippet": "The marine diatom Nitzschia dentatum sp. nov. isolated from seawater samples of Kudat and N. johorensis sp. nov. isolated from beach sand samples of Sibu Island, Malaysia, have been described in this paper. Morphological identification, molecular phylogeny and toxin analyses were executed on the pur",
+        "relevanceScore": 0.82,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W2893958239",
+        "source": "openalex",
+        "title": "Pseudo-nitzschia sp. diversity and seasonality in the southern North Sea, domoic acid levels and associated phytoplankton communities",
+        "authors": [
+          "Alice Delegrange",
+          "Alain Lefebvre",
+          "Francis Gohin",
+          "Lucie Courcot",
+          "Dorothée Vincent"
+        ],
+        "year": 2018,
+        "journal": "Estuarine Coastal and Shelf Science",
+        "volume": "214",
+        "pages": "194-206",
+        "doi": "10.1016/j.ecss.2018.09.030",
+        "url": "https://doi.org/10.1016/j.ecss.2018.09.030",
+        "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S0272771418303135",
+        "searchedName": "Nitzschia bizertensis",
+        "snippet": "",
+        "relevanceScore": 0.9999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W4327593471",
+        "source": "openalex",
+        "title": "Metabolomics Approach to Reveal the Effects of Ocean Acidification on the Toxicity of Harmful Microalgae: A Review of the Literature",
+        "authors": [
+          "Tsz-Ki Tsui",
+          "Hang‐Kin Kong"
+        ],
+        "year": 2023,
+        "journal": "AppliedChem",
+        "volume": "3",
+        "pages": "169-195",
+        "doi": "10.3390/appliedchem3010012",
+        "url": "https://doi.org/10.3390/appliedchem3010012",
+        "pdfUrl": "https://www.mdpi.com/2673-9623/3/1/12/pdf?version=1678941106",
+        "searchedName": "Nitzschia bizertensis",
+        "snippet": "Climate change has been associated with intensified harmful algal blooms (HABs). Some harmful microalgae produce toxins that accumulate in food webs, adversely affecting the environment, public health and economy. Ocean acidification (OA) is a major consequence of high anthropogenic CO2 emissions. T",
+        "relevanceScore": 0.82,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W4392640082",
+        "source": "openalex",
+        "title": "Field study on natural phytoplankton throughout “Bizerte City” oil spill on the south-western coast of the Mediterranean Sea",
+        "authors": [
+          "Boutheïna Grami",
+          "Oumayma Chkili",
+          "Sondes Melliti Ben Garali",
+          "Kaouther Mejri Kousri",
+          "Marouan Meddeb",
+          "Lassaâd Chouba",
+          "Nathalie Niquil",
+          "Asma Sakka Hlaili"
+        ],
+        "year": 2024,
+        "volume": null,
+        "pages": null,
+        "doi": "10.21203/rs.3.rs-4019976/v1",
+        "url": "http://dx.doi.org/10.21203/rs.3.rs-4019976/v1",
+        "pdfUrl": "https://www.researchsquare.com/article/rs-4019976/latest.pdf",
+        "searchedName": "Nitzschia bizertensis",
+        "snippet": "<title>Abstract</title> Oil spills are recurrent worldwide. Assessing the response of phytoplankton – the basis of marine food webs – at the early stages of an oil spill and throughout its evolution is crucial to improve our understanding of the impact of oil spills on the marine environment. Field ",
+        "relevanceScore": 0.7999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-16T07:54:12.168Z"
+}

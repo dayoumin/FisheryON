@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "context-7": {
+      "command": "npx",
+      "args": ["-y", "@context7/mcp-server-context7"],
+      "env": {}
+    },
+    "ide": {
+      "command": "npx",
+      "args": ["-y", "@ide/mcp-server-vscode"],
+      "env": {}
+    },
+    "mcp-installer": {
+      "command": "npx",
+      "args": ["-y", "@marscode/mcp-installer"],
+      "env": {}
+    }
+  }
+}

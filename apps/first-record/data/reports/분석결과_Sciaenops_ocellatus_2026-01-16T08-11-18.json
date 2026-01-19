@@ -1,0 +1,349 @@
+{
+  "scientificName": "Sciaenops ocellatus",
+  "totalSearched": 20,
+  "totalAnalyzed": 6,
+  "analyzedItems": [
+    {
+      "id": "cinii_1571135650622401920_47",
+      "source": "cinii",
+      "title": "Effects of temperature and salinity on egg hatching and larval survival of red drum, Sciaenops ocellatus",
+      "authors": [
+        "HOLT G. J."
+      ],
+      "year": 1981,
+      "journal": "Fish. Bull.",
+      "volume": "79",
+      "pages": "569-573",
+      "url": "https://cir.nii.ac.jp/crid/1571135650622401920",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": false,
+        "confidence": 0.9,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 Sciaenops ocellatus의 알 부화와 유생 생존에 대한 온도와 염분의 영향을 다룬 연구로, 한국에서의 채집이나 서식 기록에 대한 언급이 없습니다. 또한, 문헌의 제목, 저자, 연도, 저널 등에서도 한국과 관련된 정보가 없으며, 관련 인용문도 없습니다. 따라서 한국 기록이 명확히 없는 것으로 판단됩니다.",
+        "analyzedAt": "2026-01-16T08:11:03.761Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": false,
+        "llmDebug": {
+          "inputText": "Title: Effects of temperature and salinity on egg hatching and larval survival of red drum, Sciaenops ocellatus\nAuthors: HOLT G. J.\nYear: 1981\nJournal: Fish. Bull.\nSource: cinii",
+          "inputLength": 177,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": false,\n  \"confidence\": 0.9,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 Sciaenops ocellatus의 알 부화와 유생 생존에 대한 온도와 염분의 영향을 다룬 연구로, 한국에서의 채집이나 서식 기록에 대한 언급이 없습니다. 또한, 문헌의 제목, 저자, 연도, 저널 등에서도 한국과 관련된 정보가 없으며, 관련 인용문도 없습니다. 따라서 한국 기록이 명확히 없는 것으로 판단됩니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Effects of temperature and salinity on egg hatching and larval survival of red drum, Sciaenops ocellatus\nAuthors: HOLT G. J.\nYear: 1981\nJournal: Fish. Bull.\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": "
+        }
+      },
+      "extractedText": "[177자]"
+    },
+    {
+      "id": "cinii_1572543024696545920_18",
+      "source": "cinii",
+      "title": "A Biological and Fisheries Profile of Red Drum, Sciaenops ocellatus",
+      "authors": [
+        "MERCER L."
+      ],
+      "year": 1984,
+      "journal": "Special Scientific Report",
+      "volume": "41",
+      "url": "https://cir.nii.ac.jp/crid/1572543024696545920",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.1,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집/서식 기록에 대한 구체적인 정보가 없습니다. 문헌 제목과 저자, 연도, 저널 정보만 제공되었을 뿐, 본문 내용이나 한국 관련 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:07.190Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: A Biological and Fisheries Profile of Red Drum, Sciaenops ocellatus\nAuthors: MERCER L.\nYear: 1984\nJournal: Special Scientific Report\nSource: cinii",
+          "inputLength": 153,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.1,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집/서식 기록에 대한 구체적인 정보가 없습니다. 문헌 제목과 저자, 연도, 저널 정보만 제공되었을 뿐, 본문 내용이나 한국 관련 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: A Biological and Fisheries Profile of Red Drum, Sciaenops ocellatus\nAuthors: MERCER L.\nYear: 1984\nJournal: Special Scientific Report\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"spe"
+        }
+      },
+      "extractedText": "[153자]"
+    },
+    {
+      "id": "cinii_1571980076108307968_6",
+      "source": "cinii",
+      "title": "Protein and energy requirements of juvenile red drum (Sciaenops ocellatus)",
+      "authors": [
+        "DANIELS WH"
+      ],
+      "year": 1986,
+      "journal": "Aquaculture",
+      "volume": "53",
+      "pages": "243-252",
+      "url": "https://cir.nii.ac.jp/crid/1571980076108307968",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 해양생물 채집/서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌의 제목과 저널 정보만 제공되었으며, 본문 내용이나 채집 관련 정보가 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:09.635Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: Protein and energy requirements of juvenile red drum (Sciaenops ocellatus)\nAuthors: DANIELS WH\nYear: 1986\nJournal: Aquaculture\nSource: cinii",
+          "inputLength": 147,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 해양생물 채집/서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌의 제목과 저널 정보만 제공되었으며, 본문 내용이나 채집 관련 정보가 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Protein and energy requirements of juvenile red drum (Sciaenops ocellatus)\nAuthors: DANIELS WH\nYear: 1986\nJournal: Aquaculture\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenI"
+        }
+      },
+      "extractedText": "[147자]"
+    },
+    {
+      "id": "cinii_1573105974093706880_44",
+      "source": "cinii",
+      "title": "Population structure of Sciaenops ocellatus and Cynoscion nebulosis (Pisces : Sciaenidae) : biochemical variation, genetic subdivision and dispersal",
+      "authors": [
+        "RAMSEY P. R."
+      ],
+      "year": 1987,
+      "journal": "Copeia",
+      "volume": "1987",
+      "pages": "682-695",
+      "url": "https://cir.nii.ac.jp/crid/1573105974093706880",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.1,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집이나 서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만 제공되었을 뿐, 본문 내용이나 채집지, 표본 정보 등이 언급되지 않았습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:12.920Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: Population structure of Sciaenops ocellatus and Cynoscion nebulosis (Pisces : Sciaenidae) : biochemical variation, genetic subdivision and dispersal\nAuthors: RAMSEY P. R.\nYear: 1987\nJournal: Copeia\nSource: cinii",
+          "inputLength": 218,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.1,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집이나 서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만 제공되었을 뿐, 본문 내용이나 채집지, 표본 정보 등이 언급되지 않았습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Population structure of Sciaenops ocellatus and Cynoscion nebulosis (Pisces : Sciaenidae) : biochemical variation, genetic subdivision and dispersal\nAuthors: RAMSEY P. R.\nYear: 1987\nJournal: Copeia\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality"
+        }
+      },
+      "extractedText": "[218자]"
+    },
+    {
+      "id": "cinii_1573668925414048000_12",
+      "source": "cinii",
+      "title": "The RNA-DNA ratio : measurement of nucleic acids in larval Sciaenops ocellatus",
+      "authors": [
+        "WESTERMAN M. E."
+      ],
+      "year": 1988,
+      "journal": "Contrib. Mar. Sci.",
+      "volume": "30",
+      "pages": "117-124",
+      "url": "https://cir.nii.ac.jp/crid/1573668925414048000",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.1,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집이나 서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌의 제목과 저널 정보만 제공되었으며, 본문 내용이나 채집 관련 정보가 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:15.557Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: The RNA-DNA ratio : measurement of nucleic acids in larval Sciaenops ocellatus\nAuthors: WESTERMAN M. E.\nYear: 1988\nJournal: Contrib. Mar. Sci.\nSource: cinii",
+          "inputLength": 163,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.1,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집이나 서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌의 제목과 저널 정보만 제공되었으며, 본문 내용이나 채집 관련 정보가 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: The RNA-DNA ratio : measurement of nucleic acids in larval Sciaenops ocellatus\nAuthors: WESTERMAN M. E.\nYear: 1988\nJournal: Contrib. Mar. Sci.\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or nul"
+        }
+      },
+      "extractedText": "[163자]"
+    },
+    {
+      "id": "cinii_1572543026061737728_28",
+      "source": "cinii",
+      "title": "Plasma cortisol and secondary stress responses of cultured red drum (Sciaenops ocellatus) to several transportation procedures",
+      "authors": [
+        "ROBERTSON L"
+      ],
+      "year": 1988,
+      "journal": "Aquaculture",
+      "volume": "68",
+      "pages": "115-130",
+      "url": "https://cir.nii.ac.jp/crid/1572543026061737728",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": false,
+        "confidence": 1,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 Sciaenops ocellatus의 운송 절차에 대한 스트레스 반응을 연구한 것으로, 한국에서의 채집이나 서식 기록에 대한 언급이 없습니다. 문헌의 제목, 저자, 연도, 저널 등에서도 한국과 관련된 정보가 없으며, 관련 인용문도 없습니다. 따라서 한국 기록 여부는 false로 판단합니다.",
+        "analyzedAt": "2026-01-16T08:11:18.612Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": false,
+        "llmDebug": {
+          "inputText": "Title: Plasma cortisol and secondary stress responses of cultured red drum (Sciaenops ocellatus) to several transportation procedures\nAuthors: ROBERTSON L\nYear: 1988\nJournal: Aquaculture\nSource: cinii",
+          "inputLength": 200,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": false,\n  \"confidence\": 1.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 Sciaenops ocellatus의 운송 절차에 대한 스트레스 반응을 연구한 것으로, 한국에서의 채집이나 서식 기록에 대한 언급이 없습니다. 문헌의 제목, 저자, 연도, 저널 등에서도 한국과 관련된 정보가 없으며, 관련 인용문도 없습니다. 따라서 한국 기록 여부는 false로 판단합니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Plasma cortisol and secondary stress responses of cultured red drum (Sciaenops ocellatus) to several transportation procedures\nAuthors: ROBERTSON L\nYear: 1988\nJournal: Aquaculture\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null"
+        }
+      },
+      "extractedText": "[200자]"
+    }
+  ],
+  "itemsNeedingManualReview": [
+    {
+      "id": "cinii_1572543024696545920_18",
+      "source": "cinii",
+      "title": "A Biological and Fisheries Profile of Red Drum, Sciaenops ocellatus",
+      "authors": [
+        "MERCER L."
+      ],
+      "year": 1984,
+      "journal": "Special Scientific Report",
+      "volume": "41",
+      "url": "https://cir.nii.ac.jp/crid/1572543024696545920",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.1,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집/서식 기록에 대한 구체적인 정보가 없습니다. 문헌 제목과 저자, 연도, 저널 정보만 제공되었을 뿐, 본문 내용이나 한국 관련 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:07.190Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: A Biological and Fisheries Profile of Red Drum, Sciaenops ocellatus\nAuthors: MERCER L.\nYear: 1984\nJournal: Special Scientific Report\nSource: cinii",
+          "inputLength": 153,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.1,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집/서식 기록에 대한 구체적인 정보가 없습니다. 문헌 제목과 저자, 연도, 저널 정보만 제공되었을 뿐, 본문 내용이나 한국 관련 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: A Biological and Fisheries Profile of Red Drum, Sciaenops ocellatus\nAuthors: MERCER L.\nYear: 1984\nJournal: Special Scientific Report\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"spe"
+        }
+      },
+      "extractedText": "Title: A Biological and Fisheries Profile of Red Drum, Sciaenops ocellatus\nAuthors: MERCER L.\nYear: 1984\nJournal: Special Scientific Report\nSource: cinii"
+    },
+    {
+      "id": "cinii_1571980076108307968_6",
+      "source": "cinii",
+      "title": "Protein and energy requirements of juvenile red drum (Sciaenops ocellatus)",
+      "authors": [
+        "DANIELS WH"
+      ],
+      "year": 1986,
+      "journal": "Aquaculture",
+      "volume": "53",
+      "pages": "243-252",
+      "url": "https://cir.nii.ac.jp/crid/1571980076108307968",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 해양생물 채집/서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌의 제목과 저널 정보만 제공되었으며, 본문 내용이나 채집 관련 정보가 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:09.635Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: Protein and energy requirements of juvenile red drum (Sciaenops ocellatus)\nAuthors: DANIELS WH\nYear: 1986\nJournal: Aquaculture\nSource: cinii",
+          "inputLength": 147,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 해양생물 채집/서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌의 제목과 저널 정보만 제공되었으며, 본문 내용이나 채집 관련 정보가 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Protein and energy requirements of juvenile red drum (Sciaenops ocellatus)\nAuthors: DANIELS WH\nYear: 1986\nJournal: Aquaculture\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or null\",\n  \"specimenI"
+        }
+      },
+      "extractedText": "Title: Protein and energy requirements of juvenile red drum (Sciaenops ocellatus)\nAuthors: DANIELS WH\nYear: 1986\nJournal: Aquaculture\nSource: cinii"
+    },
+    {
+      "id": "cinii_1573105974093706880_44",
+      "source": "cinii",
+      "title": "Population structure of Sciaenops ocellatus and Cynoscion nebulosis (Pisces : Sciaenidae) : biochemical variation, genetic subdivision and dispersal",
+      "authors": [
+        "RAMSEY P. R."
+      ],
+      "year": 1987,
+      "journal": "Copeia",
+      "volume": "1987",
+      "pages": "682-695",
+      "url": "https://cir.nii.ac.jp/crid/1573105974093706880",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.1,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집이나 서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만 제공되었을 뿐, 본문 내용이나 채집지, 표본 정보 등이 언급되지 않았습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:12.920Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: Population structure of Sciaenops ocellatus and Cynoscion nebulosis (Pisces : Sciaenidae) : biochemical variation, genetic subdivision and dispersal\nAuthors: RAMSEY P. R.\nYear: 1987\nJournal: Copeia\nSource: cinii",
+          "inputLength": 218,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.1,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집이나 서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만 제공되었을 뿐, 본문 내용이나 채집지, 표본 정보 등이 언급되지 않았습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Population structure of Sciaenops ocellatus and Cynoscion nebulosis (Pisces : Sciaenidae) : biochemical variation, genetic subdivision and dispersal\nAuthors: RAMSEY P. R.\nYear: 1987\nJournal: Copeia\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality"
+        }
+      },
+      "extractedText": "Title: Population structure of Sciaenops ocellatus and Cynoscion nebulosis (Pisces : Sciaenidae) : biochemical variation, genetic subdivision and dispersal\nAuthors: RAMSEY P. R.\nYear: 1987\nJournal: Copeia\nSource: cinii"
+    },
+    {
+      "id": "cinii_1573668925414048000_12",
+      "source": "cinii",
+      "title": "The RNA-DNA ratio : measurement of nucleic acids in larval Sciaenops ocellatus",
+      "authors": [
+        "WESTERMAN M. E."
+      ],
+      "year": 1988,
+      "journal": "Contrib. Mar. Sci.",
+      "volume": "30",
+      "pages": "117-124",
+      "url": "https://cir.nii.ac.jp/crid/1573668925414048000",
+      "searchedName": "Sciaenops ocellatus",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.1,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집이나 서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌의 제목과 저널 정보만 제공되었으며, 본문 내용이나 채집 관련 정보가 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:15.557Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: The RNA-DNA ratio : measurement of nucleic acids in larval Sciaenops ocellatus\nAuthors: WESTERMAN M. E.\nYear: 1988\nJournal: Contrib. Mar. Sci.\nSource: cinii",
+          "inputLength": 163,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.1,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집이나 서식 기록에 대한 어떠한 정보도 포함되어 있지 않습니다. 문헌의 제목과 저널 정보만 제공되었으며, 본문 내용이나 채집 관련 정보가 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sciaenops ocellatus\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: The RNA-DNA ratio : measurement of nucleic acids in larval Sciaenops ocellatus\nAuthors: WESTERMAN M. E.\nYear: 1988\nJournal: Contrib. Mar. Sci.\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate\": \"string or nul"
+        }
+      },
+      "extractedText": "Title: The RNA-DNA ratio : measurement of nucleic acids in larval Sciaenops ocellatus\nAuthors: WESTERMAN M. E.\nYear: 1988\nJournal: Contrib. Mar. Sci.\nSource: cinii"
+    }
+  ],
+  "errors": [],
+  "stoppedEarly": false
+}

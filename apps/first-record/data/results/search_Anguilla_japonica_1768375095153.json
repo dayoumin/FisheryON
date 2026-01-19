@@ -1,0 +1,111 @@
+{
+  "request": {
+    "scientificName": "Anguilla japonica",
+    "synonyms": [
+      "Anguilla japonica",
+      "Anguilla angustidens",
+      "Anguilla breviceps"
+    ],
+    "maxResults": 5,
+    "yearFrom": 1800,
+    "yearTo": 2025
+  },
+  "result": {
+    "scientificName": "Anguilla japonica",
+    "totalFound": 5,
+    "items": [
+      {
+        "id": "obis_e44e12ba-0704-4819-9b84-7cb317ddcb3f",
+        "source": "obis",
+        "title": "Anguilla japonica [USNM] 45223.5196786",
+        "authors": [
+          "P. Jouy"
+        ],
+        "year": "1885",
+        "journal": "USNM",
+        "volume": "Vertebrate Zoology; Fishes",
+        "pages": "45223.5196786",
+        "url": "https://obis.org/occurrence/e44e12ba-0704-4819-9b84-7cb317ddcb3f",
+        "searchedName": "Anguilla japonica",
+        "snippet": "PreservedSpecimen | Tsushima Id., Japan (34.30°N, 129.30°E) | 1885-05-22T12:00:00Z",
+        "relevanceScore": 0.8999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_1",
+        "source": "jstage",
+        "title": "Anatomical Studies on the Labyrinth of Anguilla japonica",
+        "authors": [],
+        "year": 1951,
+        "journal": "The Tohoku Journal of Experimental Medicine\n      The Tohoku Journal of Experimental Medicine",
+        "url": "https://www.jstage.jst.go.jp/article/tjem1920/54/2/54_2_141/_article\n      https://www.jstage.jst.go.jp/article/tjem1920/54/2/54_2_141/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1523388079634199936_13",
+        "source": "cinii",
+        "title": "Effect of various sorts of ion on the sensoria of the labyrinth of eel(Anguilla japonica)-A summarized note-",
+        "authors": [
+          "Shozo Inamura"
+        ],
+        "year": 1951,
+        "journal": "Tohoku Journal of Experimental Medicine",
+        "volume": "54",
+        "pages": "145-150",
+        "url": "https://cir.nii.ac.jp/crid/1523388079634199936",
+        "searchedName": "Anguilla japonica",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W4246419492",
+        "source": "openalex",
+        "title": "Carcharodon megalodon from the Upper Miocene of Denmark, with comments on elasmobranch tooth enameloid: coronoïn",
+        "authors": [
+          "S. E. Bendix Almgreen"
+        ],
+        "year": 1983,
+        "journal": "Bulletin of the Geological Society of Denmark",
+        "volume": "32",
+        "pages": "1-32",
+        "doi": "10.37570/bgsd-1983-32-01",
+        "url": "https://doi.org/10.37570/bgsd-1983-32-01",
+        "pdfUrl": "https://doi.org/10.37570/bgsd-1983-32-01",
+        "searchedName": "Anguilla angustidens",
+        "snippet": "C. megalodon, not previously known from deposits in Denmark, is recorded from a large, but imperfect tooth derived from the marine clay exposed at the type locality for the Upper Miocene Gram Formation. Detached, large vertebral centra from this locality, probably belonging to the same species, are ",
+        "relevanceScore": 0.9999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W2005195078",
+        "source": "openalex",
+        "title": "Hormonal induction of all stages of spermatogenesis in vitro in the male Japanese eel (Anguilla japonica).",
+        "authors": [
+          "Tetsuji Miura",
+          "Kazuyo Yamauchi",
+          "Hiroki Takahashi",
+          "Yoshitaka Nagahama"
+        ],
+        "year": 1991,
+        "journal": "Proceedings of the National Academy of Sciences",
+        "volume": "88",
+        "pages": "5774-5778",
+        "doi": "10.1073/pnas.88.13.5774",
+        "url": "https://doi.org/10.1073/pnas.88.13.5774",
+        "pdfUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/51960",
+        "searchedName": "Anguilla japonica",
+        "snippet": "The importance of gonadotropins and androgens for spermatogenesis is generally accepted in vertebrates, but the role played by specific hormones has not been clarified. Under cultivation conditions, male Japanese eels (Anguilla japonica) have immature testes containing only premitotic spermatogonia,",
+        "relevanceScore": 0.9999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-14T07:18:15.153Z"
+}

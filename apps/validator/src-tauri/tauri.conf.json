@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SpeciesChecker",
+  "version": "1.0.0",
+  "identifier": "com.species.checker",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "cross-env TAURI_BUILD=true npm run build",
+    "devUrl": "http://localhost:3000",
+    "frontendDist": "../out"
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "certificateThumbprint": null,
+      "digestAlgorithm": "sha256",
+      "timestampUrl": "",
+      "wix": {
+        "language": "ko-KR"
+      }
+    },
+    "shortDescription": "해양 생물 학명 검증 도구",
+    "longDescription": "NIFS 학명 검증 플랫폼 - 연구자를 위한 전문 학명 검증 도구"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "NIFS 학명검증 도구",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 800,
+        "minHeight": 600,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}

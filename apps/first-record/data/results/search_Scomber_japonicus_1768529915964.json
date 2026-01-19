@@ -1,0 +1,40 @@
+{
+  "request": {
+    "scientificName": "Scomber japonicus",
+    "synonyms": [],
+    "maxResults": 20,
+    "searchStrategy": "both"
+  },
+  "result": {
+    "scientificName": "Scomber japonicus",
+    "totalFound": 0,
+    "items": [],
+    "errors": [
+      {
+        "source": "bhl",
+        "error": "fetch failed"
+      },
+      {
+        "source": "openalex",
+        "error": "fetch failed"
+      },
+      {
+        "source": "jstage",
+        "error": "fetch failed"
+      },
+      {
+        "source": "cinii",
+        "error": "fetch failed"
+      },
+      {
+        "source": "gbif",
+        "error": "fetch failed"
+      },
+      {
+        "source": "obis",
+        "error": "fetch failed"
+      }
+    ]
+  },
+  "searchedAt": "2026-01-16T02:18:35.964Z"
+}

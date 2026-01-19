@@ -1,0 +1,1822 @@
+{
+  "metadata": {
+    "generatedAt": "2025-11-11T04:31:30.002Z",
+    "description": "NIBR 원본 데이터에서 발견된 중복 국명 분석",
+    "sourceFile": "scripts/nibr/data/nibr_species.json",
+    "totalRecords": 61230,
+    "uniqueKoreanNames": 42722
+  },
+  "statistics": {
+    "duplicateKoreanNames": 35,
+    "totalDuplicateEntries": 93,
+    "removedEntries": 58,
+    "byType": {
+      "subspecies": 17,
+      "crossTaxonomy": 13,
+      "placeholder": 2,
+      "sameGenus": 3,
+      "other": 0
+    }
+  },
+  "duplicatesByType": {
+    "subspecies": [
+      {
+        "koreanName": "큰기러기",
+        "entries": [
+          {
+            "scientificName": "Anser fabalis",
+            "class": "Aves",
+            "order": "Anseriformes",
+            "family": "Anatidae",
+            "genus": "Anser",
+            "species": "fabalis"
+          },
+          {
+            "scientificName": "Anser fabalis serrirostris",
+            "class": "Aves",
+            "order": "Anseriformes",
+            "family": "Anatidae",
+            "genus": "Anser",
+            "species": "fabalis"
+          }
+        ]
+      },
+      {
+        "koreanName": "큰뒷부리도요",
+        "entries": [
+          {
+            "scientificName": "Limosa lapponica",
+            "class": "Aves",
+            "order": "Charadriiformes",
+            "family": "Scolopacidae",
+            "genus": "Limosa",
+            "species": "lapponica"
+          },
+          {
+            "scientificName": "Limosa lapponica baueri",
+            "class": "Aves",
+            "order": "Charadriiformes",
+            "family": "Scolopacidae",
+            "genus": "Limosa",
+            "species": "lapponica"
+          }
+        ]
+      },
+      {
+        "koreanName": "중대백로",
+        "entries": [
+          {
+            "scientificName": "Ardea alba",
+            "class": "Aves",
+            "order": "Ciconiiformes",
+            "family": "Ardeidae",
+            "genus": "Ardea",
+            "species": "alba"
+          },
+          {
+            "scientificName": "Ardea alba modesta",
+            "class": "Aves",
+            "order": "Ciconiiformes",
+            "family": "Ardeidae",
+            "genus": "Ardea",
+            "species": "alba"
+          }
+        ]
+      },
+      {
+        "koreanName": "왜가리",
+        "entries": [
+          {
+            "scientificName": "Ardea cinerea",
+            "class": "Aves",
+            "order": "Ciconiiformes",
+            "family": "Ardeidae",
+            "genus": "Ardea",
+            "species": "cinerea"
+          },
+          {
+            "scientificName": "Ardea cinerea jouyi",
+            "class": "Aves",
+            "order": "Ciconiiformes",
+            "family": "Ardeidae",
+            "genus": "Ardea",
+            "species": "cinerea"
+          }
+        ]
+      },
+      {
+        "koreanName": "참매",
+        "entries": [
+          {
+            "scientificName": "Accipiter gentilis",
+            "class": "Aves",
+            "order": "Falconiformes",
+            "family": "Accipitridae",
+            "genus": "Accipiter",
+            "species": "gentilis"
+          },
+          {
+            "scientificName": "Accipiter gentilis schvedowi",
+            "class": "Aves",
+            "order": "Falconiformes",
+            "family": "Accipitridae",
+            "genus": "Accipiter",
+            "species": "gentilis"
+          }
+        ]
+      },
+      {
+        "koreanName": "매",
+        "entries": [
+          {
+            "scientificName": "Falco peregrinus",
+            "class": "Aves",
+            "order": "Falconiformes",
+            "family": "Falconidae",
+            "genus": "Falco",
+            "species": "peregrinus"
+          },
+          {
+            "scientificName": "Falco peregrinus japonensis",
+            "class": "Aves",
+            "order": "Falconiformes",
+            "family": "Falconidae",
+            "genus": "Falco",
+            "species": "peregrinus"
+          }
+        ]
+      },
+      {
+        "koreanName": "오목눈이",
+        "entries": [
+          {
+            "scientificName": "Aegithalos caudatus",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Aegithalidae",
+            "genus": "Aegithalos",
+            "species": "caudatus"
+          },
+          {
+            "scientificName": "Aegithalos caudatus magnus",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Aegithalidae",
+            "genus": "Aegithalos",
+            "species": "caudatus"
+          }
+        ]
+      },
+      {
+        "koreanName": "뿔종다리",
+        "entries": [
+          {
+            "scientificName": "Galerida cristata",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Alaudidae",
+            "genus": "Galerida",
+            "species": "cristata"
+          },
+          {
+            "scientificName": "Galerida cristata coreensis",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Alaudidae",
+            "genus": "Galerida",
+            "species": "cristata"
+          }
+        ]
+      },
+      {
+        "koreanName": "멋쟁이새",
+        "entries": [
+          {
+            "scientificName": "Pyrrhula pyrrhula",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Fringillidae",
+            "genus": "Pyrrhula",
+            "species": "pyrrhula"
+          },
+          {
+            "scientificName": "Pyrrhula pyrrhula rosacea",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Fringillidae",
+            "genus": "Pyrrhula",
+            "species": "pyrrhula"
+          }
+        ]
+      },
+      {
+        "koreanName": "노랑때까치",
+        "entries": [
+          {
+            "scientificName": "Lanius cristatus",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Laniidae",
+            "genus": "Lanius",
+            "species": "cristatus"
+          },
+          {
+            "scientificName": "Lanius cristatus lucionensis",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Laniidae",
+            "genus": "Lanius",
+            "species": "cristatus"
+          }
+        ]
+      },
+      {
+        "koreanName": "알락할미새",
+        "entries": [
+          {
+            "scientificName": "Motacilla alba",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Motacillidae",
+            "genus": "Motacilla",
+            "species": "alba"
+          },
+          {
+            "scientificName": "Motacilla alba leucopsis",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Motacillidae",
+            "genus": "Motacilla",
+            "species": "alba"
+          }
+        ]
+      },
+      {
+        "koreanName": "긴발톱할미새",
+        "entries": [
+          {
+            "scientificName": "Motacilla tschutschensis",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Motacillidae",
+            "genus": "Motacilla",
+            "species": "tschutschensis"
+          },
+          {
+            "scientificName": "Motacilla tschutschensis taivana",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Motacillidae",
+            "genus": "Motacilla",
+            "species": "tschutschensis"
+          }
+        ]
+      },
+      {
+        "koreanName": "바다직박구리",
+        "entries": [
+          {
+            "scientificName": "Monticola solitarius",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Muscicapidae",
+            "genus": "Monticola",
+            "species": "solitarius"
+          },
+          {
+            "scientificName": "Monticola solitarius philippensis",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Muscicapidae",
+            "genus": "Monticola",
+            "species": "solitarius"
+          }
+        ]
+      },
+      {
+        "koreanName": "쇠동고비",
+        "entries": [
+          {
+            "scientificName": "Sitta villosa",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Sittidae",
+            "genus": "Sitta",
+            "species": "villosa"
+          },
+          {
+            "scientificName": "Sitta villosa corea",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Sittidae",
+            "genus": "Sitta",
+            "species": "villosa"
+          }
+        ]
+      },
+      {
+        "koreanName": "휘파람새",
+        "entries": [
+          {
+            "scientificName": "Horornis canturians",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Sylviidae",
+            "genus": "Horornis",
+            "species": "canturians"
+          },
+          {
+            "scientificName": "Horornis canturians borealis",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Sylviidae",
+            "genus": "Horornis",
+            "species": "canturians"
+          }
+        ]
+      },
+      {
+        "koreanName": "동박새",
+        "entries": [
+          {
+            "scientificName": "Zosterops japonicus",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Zosteropidae",
+            "genus": "Zosterops",
+            "species": "japonicus"
+          },
+          {
+            "scientificName": "Zosterops japonicus japonicus",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Zosteropidae",
+            "genus": "Zosterops",
+            "species": "japonicus"
+          }
+        ]
+      },
+      {
+        "koreanName": "크낙새",
+        "entries": [
+          {
+            "scientificName": "Dryocopus javensis",
+            "class": "Aves",
+            "order": "Piciformes",
+            "family": "Picidae",
+            "genus": "Dryocopus",
+            "species": "javensis"
+          },
+          {
+            "scientificName": "Dryocopus javensis richardsi",
+            "class": "Aves",
+            "order": "Piciformes",
+            "family": "Picidae",
+            "genus": "Dryocopus",
+            "species": "javensis"
+          }
+        ]
+      }
+    ],
+    "crossTaxonomy": [
+      {
+        "koreanName": "뜸부기",
+        "entries": [
+          {
+            "scientificName": "Gallicrex cinerea",
+            "class": "Aves",
+            "order": "Gruiformes",
+            "family": "Rallidae",
+            "genus": "Gallicrex",
+            "species": "cinerea"
+          },
+          {
+            "scientificName": "Silvetia siliquosa",
+            "class": "Phaeophyceae",
+            "order": "Fucales",
+            "family": "Fucaceae",
+            "genus": "Silvetia",
+            "species": "siliquosa"
+          }
+        ],
+        "classes": [
+          "Aves",
+          "Phaeophyceae"
+        ]
+      },
+      {
+        "koreanName": "박새",
+        "entries": [
+          {
+            "scientificName": "Parus major",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Paridae",
+            "genus": "Parus",
+            "species": "major"
+          },
+          {
+            "scientificName": "Veratrum oxysepalum",
+            "class": "Liliopsida",
+            "order": "Liliales",
+            "family": "Liliaceae",
+            "genus": "Veratrum",
+            "species": "oxysepalum"
+          }
+        ],
+        "classes": [
+          "Aves",
+          "Liliopsida"
+        ]
+      },
+      {
+        "koreanName": "솔새",
+        "entries": [
+          {
+            "scientificName": "Phylloscopus xanthodryas",
+            "class": "Aves",
+            "order": "Passeriformes",
+            "family": "Sylviidae",
+            "genus": "Phylloscopus",
+            "species": "xanthodryas"
+          },
+          {
+            "scientificName": "Themeda triandra",
+            "class": "Liliopsida",
+            "order": "Cyperales",
+            "family": "Poaceae",
+            "genus": "Themeda",
+            "species": "triandra"
+          }
+        ],
+        "classes": [
+          "Aves",
+          "Liliopsida"
+        ]
+      },
+      {
+        "koreanName": "바다뱀",
+        "entries": [
+          {
+            "scientificName": "Ophisurus macrorhynchos",
+            "class": "Actinopterygii",
+            "order": "Anguilliformes",
+            "family": "Ophichthidae",
+            "genus": "Ophisurus",
+            "species": "macrorhynchos"
+          },
+          {
+            "scientificName": "Pelamis platura",
+            "class": "Reptilia",
+            "order": "Squamata",
+            "family": "Elaphidae",
+            "genus": "Pelamis",
+            "species": "platura"
+          }
+        ],
+        "classes": [
+          "Actinopterygii",
+          "Reptilia"
+        ]
+      },
+      {
+        "koreanName": "놀래기",
+        "entries": [
+          {
+            "scientificName": "Dermonema pulvinatum",
+            "class": "Florideophyceae",
+            "order": "Nemaliales",
+            "family": "Liagoraceae",
+            "genus": "Dermonema",
+            "species": "pulvinatum"
+          },
+          {
+            "scientificName": "Halichoeres tenuispinis",
+            "class": "Actinopterygii",
+            "order": "Perciformes",
+            "family": "Labridae",
+            "genus": "Halichoeres",
+            "species": "tenuispinis"
+          }
+        ],
+        "classes": [
+          "Florideophyceae",
+          "Actinopterygii"
+        ]
+      },
+      {
+        "koreanName": "바다선인장",
+        "entries": [
+          {
+            "scientificName": "Cavernularia obesa",
+            "class": "Anthozoa",
+            "order": "Pennatulacea",
+            "family": "Veretillidae",
+            "genus": "Cavernularia",
+            "species": "obesa"
+          },
+          {
+            "scientificName": "Cryptonemia tuniformis",
+            "class": "Florideophyceae",
+            "order": "Halymeniales",
+            "family": "Halymeniaceae",
+            "genus": "Cryptonemia",
+            "species": "tuniformis"
+          }
+        ],
+        "classes": [
+          "Anthozoa",
+          "Florideophyceae"
+        ]
+      },
+      {
+        "koreanName": "백합",
+        "entries": [
+          {
+            "scientificName": "Lilium longiflorum",
+            "class": "Liliopsida",
+            "order": "Liliales",
+            "family": "Liliaceae",
+            "genus": "Lilium",
+            "species": "longiflorum"
+          },
+          {
+            "scientificName": "Meretrix lusoria",
+            "class": "Bivalvia",
+            "order": "Veneroida",
+            "family": "Veneridae",
+            "genus": "Meretrix",
+            "species": "lusoria"
+          }
+        ],
+        "classes": [
+          "Liliopsida",
+          "Bivalvia"
+        ]
+      },
+      {
+        "koreanName": "물벌레",
+        "entries": [
+          {
+            "scientificName": "Asellus hilgendorfii",
+            "class": "Malacostraca",
+            "order": "Isopoda",
+            "family": "Asellidae",
+            "genus": "Asellus",
+            "species": "hilgendorfii"
+          },
+          {
+            "scientificName": "Hesperocorixa distanti",
+            "class": "Insecta",
+            "order": "Hemiptera",
+            "family": "Corixidae",
+            "genus": "Hesperocorixa",
+            "species": "distanti"
+          }
+        ],
+        "classes": [
+          "Malacostraca",
+          "Insecta"
+        ]
+      },
+      {
+        "koreanName": "개벼룩",
+        "entries": [
+          {
+            "scientificName": "Ctenocephalides canis",
+            "class": "Insecta",
+            "order": "Siphonaptera",
+            "family": "Pulicidae",
+            "genus": "Ctenocephalides",
+            "species": "canis"
+          },
+          {
+            "scientificName": "Moehringia lateriflora",
+            "class": "Magnoliopsida",
+            "order": "Caryophyllales",
+            "family": "Caryophyllaceae",
+            "genus": "Moehringia",
+            "species": "lateriflora"
+          }
+        ],
+        "classes": [
+          "Insecta",
+          "Magnoliopsida"
+        ]
+      },
+      {
+        "koreanName": "물잔디",
+        "entries": [
+          {
+            "scientificName": "Ceratodictyon variabile",
+            "class": "Florideophyceae",
+            "order": "Rhodymeniales",
+            "family": "Lomentariaceae",
+            "genus": "Ceratodictyon",
+            "species": "variabile"
+          },
+          {
+            "scientificName": "Pseudoraphis sordida",
+            "class": "Liliopsida",
+            "order": "Cyperales",
+            "family": "Poaceae",
+            "genus": "Pseudoraphis",
+            "species": "sordida"
+          }
+        ],
+        "classes": [
+          "Florideophyceae",
+          "Liliopsida"
+        ]
+      },
+      {
+        "koreanName": "비늘이끼",
+        "entries": [
+          {
+            "scientificName": "Heteroscyphus planus",
+            "class": "Jungermanniopsida",
+            "order": "Jungermanniales",
+            "family": "Lophocoleaceae",
+            "genus": "Heteroscyphus",
+            "species": "planus"
+          },
+          {
+            "scientificName": "Selaginella remotifolia",
+            "class": "Lycopodiopsida",
+            "order": "Selaginellales",
+            "family": "Selaginellaceae",
+            "genus": "Selaginella",
+            "species": "remotifolia"
+          }
+        ],
+        "classes": [
+          "Jungermanniopsida",
+          "Lycopodiopsida"
+        ]
+      },
+      {
+        "koreanName": "대황",
+        "entries": [
+          {
+            "scientificName": "Eisenia bicyclis",
+            "class": "Phaeophyceae",
+            "order": "Laminariales",
+            "family": "Lessoniaceae",
+            "genus": "Eisenia",
+            "species": "bicyclis"
+          },
+          {
+            "scientificName": "Rheum rhabarbarum",
+            "class": "Magnoliopsida",
+            "order": "Polygonales",
+            "family": "Polygonaceae",
+            "genus": "Rheum",
+            "species": "rhabarbarum"
+          }
+        ],
+        "classes": [
+          "Phaeophyceae",
+          "Magnoliopsida"
+        ]
+      },
+      {
+        "koreanName": "수염이끼",
+        "entries": [
+          {
+            "scientificName": "Fauriella tenuis",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Theliaceae",
+            "genus": "Fauriella",
+            "species": "tenuis"
+          },
+          {
+            "scientificName": "Hymenophyllum barbatum",
+            "class": "Polypodiopsida",
+            "order": "Hymenophyllales",
+            "family": "Hymenophyllaceae",
+            "genus": "Hymenophyllum",
+            "species": "barbatum"
+          }
+        ],
+        "classes": [
+          "Bryopsida",
+          "Polypodiopsida"
+        ]
+      }
+    ],
+    "placeholder": [
+      {
+        "koreanName": "[국명없음]",
+        "entries": [
+          {
+            "scientificName": "Acentrogobius caninus",
+            "class": "Actinopterygii",
+            "order": "Perciformes",
+            "family": "Gobiidae",
+            "genus": "Acentrogobius",
+            "species": "caninus"
+          },
+          {
+            "scientificName": "Bothrocara tanakae",
+            "class": "Actinopterygii",
+            "order": "Perciformes",
+            "family": "Zoarcidae",
+            "genus": "Bothrocara",
+            "species": "tanakae"
+          },
+          {
+            "scientificName": "Enchelycore lichenosa",
+            "class": "Actinopterygii",
+            "order": "Anguilliformes",
+            "family": "Muraenidae",
+            "genus": "Enchelycore",
+            "species": "lichenosa"
+          },
+          {
+            "scientificName": "Hippocampus kelloggi",
+            "class": "Actinopterygii",
+            "order": "Gasterosteiformes",
+            "family": "Syngnathidae",
+            "genus": "Hippocampus",
+            "species": "kelloggi"
+          },
+          {
+            "scientificName": "Nematalosa nasus",
+            "class": "Actinopterygii",
+            "order": "Clupeiformes",
+            "family": "Clupeidae",
+            "genus": "Nematalosa",
+            "species": "nasus"
+          },
+          {
+            "scientificName": "Priolepis farcimen",
+            "class": "Actinopterygii",
+            "order": "Perciformes",
+            "family": "Gobiidae",
+            "genus": "Priolepis",
+            "species": "farcimen"
+          },
+          {
+            "scientificName": "Scorpaena izensis",
+            "class": "Actinopterygii",
+            "order": "Scorpaeniformes",
+            "family": "Scorpaenidae",
+            "genus": "Scorpaena",
+            "species": "izensis"
+          },
+          {
+            "scientificName": "Scorpaenopsis gibbosa",
+            "class": "Actinopterygii",
+            "order": "Scorpaeniformes",
+            "family": "Scorpaenidae",
+            "genus": "Scorpaenopsis",
+            "species": "gibbosa"
+          }
+        ]
+      },
+      {
+        "koreanName": "국명미정",
+        "entries": [
+          {
+            "scientificName": "Brachythecium buchananii var. gracillimum",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Brachytheciaceae",
+            "genus": "Brachythecium",
+            "species": "buchananii"
+          },
+          {
+            "scientificName": "Campylopodium medium",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Dicranaceae",
+            "genus": "Campylopodium",
+            "species": "medium"
+          },
+          {
+            "scientificName": "Dicranella gonoi",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Dicranaceae",
+            "genus": "Dicranella",
+            "species": "gonoi"
+          },
+          {
+            "scientificName": "Diphyscium mucronifolium",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Buxbaumiaceae",
+            "genus": "Diphyscium",
+            "species": "mucronifolium"
+          },
+          {
+            "scientificName": "Ditrichum flexicaule",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Ditrichaceae",
+            "genus": "Ditrichum",
+            "species": "flexicaule"
+          },
+          {
+            "scientificName": "Fissidens geminiflorus",
+            "class": "Bryopsida",
+            "order": "Dicranales",
+            "family": "Fissidentaceae",
+            "genus": "Fissidens",
+            "species": "geminiflorus"
+          },
+          {
+            "scientificName": "Fissidens hyalinus",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Leucodontaceae",
+            "genus": "Fissidens",
+            "species": "hyalinus"
+          },
+          {
+            "scientificName": "Kindbergia arbuscula",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Brachytheciaceae",
+            "genus": "Kindbergia",
+            "species": "arbuscula"
+          },
+          {
+            "scientificName": "Mannia triandra",
+            "class": "Marchantiopsida",
+            "order": "Marchantiales",
+            "family": "Aytoniaceae",
+            "genus": "Mannia",
+            "species": "triandra"
+          },
+          {
+            "scientificName": "Oreoweisia laxifolia",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Dicranaceae",
+            "genus": "Oreoweisia",
+            "species": "laxifolia"
+          },
+          {
+            "scientificName": "Orthotrichum ibukiense",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Orthotrichaceae",
+            "genus": "Orthotrichum",
+            "species": "ibukiense"
+          },
+          {
+            "scientificName": "Osculatia coronata",
+            "class": "Bryopsida",
+            "order": "Bryales",
+            "family": "Bryaceae",
+            "genus": "Osculatia",
+            "species": "coronata"
+          },
+          {
+            "scientificName": "Philonotis hastata",
+            "class": "Bryopsida",
+            "order": "Bryales",
+            "family": "Bartramiaceae",
+            "genus": "Philonotis",
+            "species": "hastata"
+          },
+          {
+            "scientificName": "Platydictya subtilis",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Amblystegiaceae",
+            "genus": "Platydictya",
+            "species": "subtilis"
+          },
+          {
+            "scientificName": "Pseudotaxiphyllum densum",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Hypnaceae",
+            "genus": "Pseudotaxiphyllum",
+            "species": "densum"
+          },
+          {
+            "scientificName": "Rhynchostegium ovalifolium",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Brachytheciaceae",
+            "genus": "Rhynchostegium",
+            "species": "ovalifolium"
+          },
+          {
+            "scientificName": "Sphagnum subnitens var. nitidum",
+            "class": "Sphagnopsida",
+            "order": "Sphagnales",
+            "family": "Sphagnaceae",
+            "genus": "Sphagnum",
+            "species": "subnitens"
+          },
+          {
+            "scientificName": "Tetrodontium brownianum",
+            "class": "Tetraphidopsida",
+            "order": "Tetraphidales",
+            "family": "Tetraphidaceae",
+            "genus": "Tetrodontium",
+            "species": "brownianum"
+          },
+          {
+            "scientificName": "Tortella fragilis",
+            "class": "Bryopsida",
+            "order": null,
+            "family": "Pottiaceae",
+            "genus": "Tortella",
+            "species": "fragilis"
+          }
+        ]
+      }
+    ],
+    "sameGenus": [
+      {
+        "koreanName": "산유령거미",
+        "entries": [
+          {
+            "scientificName": "Pholcus crypticolens",
+            "class": "Arachnida",
+            "order": "Araneae",
+            "family": "Pholcidae",
+            "genus": "Pholcus",
+            "species": "crypticolens"
+          },
+          {
+            "scientificName": "Pholcus zichyi",
+            "class": "Arachnida",
+            "order": "Araneae",
+            "family": "Pholcidae",
+            "genus": "Pholcus",
+            "species": "zichyi"
+          }
+        ],
+        "genus": "Pholcus"
+      },
+      {
+        "koreanName": "가화깃깔따구",
+        "entries": [
+          {
+            "scientificName": "Orthocladius gawhaensis",
+            "class": "Insecta",
+            "order": "Diptera",
+            "family": "Chironomidae",
+            "genus": "Orthocladius",
+            "species": "gawhaensis"
+          },
+          {
+            "scientificName": "Orthocladius maius",
+            "class": "Insecta",
+            "order": "Diptera",
+            "family": "Chironomidae",
+            "genus": "Orthocladius",
+            "species": "maius"
+          }
+        ],
+        "genus": "Orthocladius"
+      },
+      {
+        "koreanName": "사가미헬멧유공충",
+        "entries": [
+          {
+            "scientificName": "Amphicoryna sagamiensis",
+            "class": "Nodosariata",
+            "order": "Vaginulinida",
+            "family": "Vaginulinidae",
+            "genus": "Amphicoryna",
+            "species": "sagamiensis"
+          },
+          {
+            "scientificName": "Amphicoryna scalaris sagamiensis",
+            "class": "Nodosariata",
+            "order": "Vaginulinida",
+            "family": "Vaginulinidae",
+            "genus": "Amphicoryna",
+            "species": "scalaris"
+          }
+        ],
+        "genus": "Amphicoryna"
+      }
+    ],
+    "other": []
+  },
+  "allDuplicates": {
+    "큰기러기": [
+      {
+        "scientificName": "Anser fabalis",
+        "class": "Aves",
+        "order": "Anseriformes",
+        "family": "Anatidae",
+        "genus": "Anser",
+        "species": "fabalis"
+      },
+      {
+        "scientificName": "Anser fabalis serrirostris",
+        "class": "Aves",
+        "order": "Anseriformes",
+        "family": "Anatidae",
+        "genus": "Anser",
+        "species": "fabalis"
+      }
+    ],
+    "큰뒷부리도요": [
+      {
+        "scientificName": "Limosa lapponica",
+        "class": "Aves",
+        "order": "Charadriiformes",
+        "family": "Scolopacidae",
+        "genus": "Limosa",
+        "species": "lapponica"
+      },
+      {
+        "scientificName": "Limosa lapponica baueri",
+        "class": "Aves",
+        "order": "Charadriiformes",
+        "family": "Scolopacidae",
+        "genus": "Limosa",
+        "species": "lapponica"
+      }
+    ],
+    "중대백로": [
+      {
+        "scientificName": "Ardea alba",
+        "class": "Aves",
+        "order": "Ciconiiformes",
+        "family": "Ardeidae",
+        "genus": "Ardea",
+        "species": "alba"
+      },
+      {
+        "scientificName": "Ardea alba modesta",
+        "class": "Aves",
+        "order": "Ciconiiformes",
+        "family": "Ardeidae",
+        "genus": "Ardea",
+        "species": "alba"
+      }
+    ],
+    "왜가리": [
+      {
+        "scientificName": "Ardea cinerea",
+        "class": "Aves",
+        "order": "Ciconiiformes",
+        "family": "Ardeidae",
+        "genus": "Ardea",
+        "species": "cinerea"
+      },
+      {
+        "scientificName": "Ardea cinerea jouyi",
+        "class": "Aves",
+        "order": "Ciconiiformes",
+        "family": "Ardeidae",
+        "genus": "Ardea",
+        "species": "cinerea"
+      }
+    ],
+    "참매": [
+      {
+        "scientificName": "Accipiter gentilis",
+        "class": "Aves",
+        "order": "Falconiformes",
+        "family": "Accipitridae",
+        "genus": "Accipiter",
+        "species": "gentilis"
+      },
+      {
+        "scientificName": "Accipiter gentilis schvedowi",
+        "class": "Aves",
+        "order": "Falconiformes",
+        "family": "Accipitridae",
+        "genus": "Accipiter",
+        "species": "gentilis"
+      }
+    ],
+    "매": [
+      {
+        "scientificName": "Falco peregrinus",
+        "class": "Aves",
+        "order": "Falconiformes",
+        "family": "Falconidae",
+        "genus": "Falco",
+        "species": "peregrinus"
+      },
+      {
+        "scientificName": "Falco peregrinus japonensis",
+        "class": "Aves",
+        "order": "Falconiformes",
+        "family": "Falconidae",
+        "genus": "Falco",
+        "species": "peregrinus"
+      }
+    ],
+    "뜸부기": [
+      {
+        "scientificName": "Gallicrex cinerea",
+        "class": "Aves",
+        "order": "Gruiformes",
+        "family": "Rallidae",
+        "genus": "Gallicrex",
+        "species": "cinerea"
+      },
+      {
+        "scientificName": "Silvetia siliquosa",
+        "class": "Phaeophyceae",
+        "order": "Fucales",
+        "family": "Fucaceae",
+        "genus": "Silvetia",
+        "species": "siliquosa"
+      }
+    ],
+    "오목눈이": [
+      {
+        "scientificName": "Aegithalos caudatus",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Aegithalidae",
+        "genus": "Aegithalos",
+        "species": "caudatus"
+      },
+      {
+        "scientificName": "Aegithalos caudatus magnus",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Aegithalidae",
+        "genus": "Aegithalos",
+        "species": "caudatus"
+      }
+    ],
+    "뿔종다리": [
+      {
+        "scientificName": "Galerida cristata",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Alaudidae",
+        "genus": "Galerida",
+        "species": "cristata"
+      },
+      {
+        "scientificName": "Galerida cristata coreensis",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Alaudidae",
+        "genus": "Galerida",
+        "species": "cristata"
+      }
+    ],
+    "멋쟁이새": [
+      {
+        "scientificName": "Pyrrhula pyrrhula",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Fringillidae",
+        "genus": "Pyrrhula",
+        "species": "pyrrhula"
+      },
+      {
+        "scientificName": "Pyrrhula pyrrhula rosacea",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Fringillidae",
+        "genus": "Pyrrhula",
+        "species": "pyrrhula"
+      }
+    ],
+    "노랑때까치": [
+      {
+        "scientificName": "Lanius cristatus",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Laniidae",
+        "genus": "Lanius",
+        "species": "cristatus"
+      },
+      {
+        "scientificName": "Lanius cristatus lucionensis",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Laniidae",
+        "genus": "Lanius",
+        "species": "cristatus"
+      }
+    ],
+    "알락할미새": [
+      {
+        "scientificName": "Motacilla alba",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Motacillidae",
+        "genus": "Motacilla",
+        "species": "alba"
+      },
+      {
+        "scientificName": "Motacilla alba leucopsis",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Motacillidae",
+        "genus": "Motacilla",
+        "species": "alba"
+      }
+    ],
+    "긴발톱할미새": [
+      {
+        "scientificName": "Motacilla tschutschensis",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Motacillidae",
+        "genus": "Motacilla",
+        "species": "tschutschensis"
+      },
+      {
+        "scientificName": "Motacilla tschutschensis taivana",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Motacillidae",
+        "genus": "Motacilla",
+        "species": "tschutschensis"
+      }
+    ],
+    "바다직박구리": [
+      {
+        "scientificName": "Monticola solitarius",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "genus": "Monticola",
+        "species": "solitarius"
+      },
+      {
+        "scientificName": "Monticola solitarius philippensis",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "genus": "Monticola",
+        "species": "solitarius"
+      }
+    ],
+    "박새": [
+      {
+        "scientificName": "Parus major",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Paridae",
+        "genus": "Parus",
+        "species": "major"
+      },
+      {
+        "scientificName": "Veratrum oxysepalum",
+        "class": "Liliopsida",
+        "order": "Liliales",
+        "family": "Liliaceae",
+        "genus": "Veratrum",
+        "species": "oxysepalum"
+      }
+    ],
+    "쇠동고비": [
+      {
+        "scientificName": "Sitta villosa",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Sittidae",
+        "genus": "Sitta",
+        "species": "villosa"
+      },
+      {
+        "scientificName": "Sitta villosa corea",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Sittidae",
+        "genus": "Sitta",
+        "species": "villosa"
+      }
+    ],
+    "휘파람새": [
+      {
+        "scientificName": "Horornis canturians",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Sylviidae",
+        "genus": "Horornis",
+        "species": "canturians"
+      },
+      {
+        "scientificName": "Horornis canturians borealis",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Sylviidae",
+        "genus": "Horornis",
+        "species": "canturians"
+      }
+    ],
+    "솔새": [
+      {
+        "scientificName": "Phylloscopus xanthodryas",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Sylviidae",
+        "genus": "Phylloscopus",
+        "species": "xanthodryas"
+      },
+      {
+        "scientificName": "Themeda triandra",
+        "class": "Liliopsida",
+        "order": "Cyperales",
+        "family": "Poaceae",
+        "genus": "Themeda",
+        "species": "triandra"
+      }
+    ],
+    "동박새": [
+      {
+        "scientificName": "Zosterops japonicus",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Zosteropidae",
+        "genus": "Zosterops",
+        "species": "japonicus"
+      },
+      {
+        "scientificName": "Zosterops japonicus japonicus",
+        "class": "Aves",
+        "order": "Passeriformes",
+        "family": "Zosteropidae",
+        "genus": "Zosterops",
+        "species": "japonicus"
+      }
+    ],
+    "크낙새": [
+      {
+        "scientificName": "Dryocopus javensis",
+        "class": "Aves",
+        "order": "Piciformes",
+        "family": "Picidae",
+        "genus": "Dryocopus",
+        "species": "javensis"
+      },
+      {
+        "scientificName": "Dryocopus javensis richardsi",
+        "class": "Aves",
+        "order": "Piciformes",
+        "family": "Picidae",
+        "genus": "Dryocopus",
+        "species": "javensis"
+      }
+    ],
+    "바다뱀": [
+      {
+        "scientificName": "Ophisurus macrorhynchos",
+        "class": "Actinopterygii",
+        "order": "Anguilliformes",
+        "family": "Ophichthidae",
+        "genus": "Ophisurus",
+        "species": "macrorhynchos"
+      },
+      {
+        "scientificName": "Pelamis platura",
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Elaphidae",
+        "genus": "Pelamis",
+        "species": "platura"
+      }
+    ],
+    "[국명없음]": [
+      {
+        "scientificName": "Acentrogobius caninus",
+        "class": "Actinopterygii",
+        "order": "Perciformes",
+        "family": "Gobiidae",
+        "genus": "Acentrogobius",
+        "species": "caninus"
+      },
+      {
+        "scientificName": "Bothrocara tanakae",
+        "class": "Actinopterygii",
+        "order": "Perciformes",
+        "family": "Zoarcidae",
+        "genus": "Bothrocara",
+        "species": "tanakae"
+      },
+      {
+        "scientificName": "Enchelycore lichenosa",
+        "class": "Actinopterygii",
+        "order": "Anguilliformes",
+        "family": "Muraenidae",
+        "genus": "Enchelycore",
+        "species": "lichenosa"
+      },
+      {
+        "scientificName": "Hippocampus kelloggi",
+        "class": "Actinopterygii",
+        "order": "Gasterosteiformes",
+        "family": "Syngnathidae",
+        "genus": "Hippocampus",
+        "species": "kelloggi"
+      },
+      {
+        "scientificName": "Nematalosa nasus",
+        "class": "Actinopterygii",
+        "order": "Clupeiformes",
+        "family": "Clupeidae",
+        "genus": "Nematalosa",
+        "species": "nasus"
+      },
+      {
+        "scientificName": "Priolepis farcimen",
+        "class": "Actinopterygii",
+        "order": "Perciformes",
+        "family": "Gobiidae",
+        "genus": "Priolepis",
+        "species": "farcimen"
+      },
+      {
+        "scientificName": "Scorpaena izensis",
+        "class": "Actinopterygii",
+        "order": "Scorpaeniformes",
+        "family": "Scorpaenidae",
+        "genus": "Scorpaena",
+        "species": "izensis"
+      },
+      {
+        "scientificName": "Scorpaenopsis gibbosa",
+        "class": "Actinopterygii",
+        "order": "Scorpaeniformes",
+        "family": "Scorpaenidae",
+        "genus": "Scorpaenopsis",
+        "species": "gibbosa"
+      }
+    ],
+    "놀래기": [
+      {
+        "scientificName": "Dermonema pulvinatum",
+        "class": "Florideophyceae",
+        "order": "Nemaliales",
+        "family": "Liagoraceae",
+        "genus": "Dermonema",
+        "species": "pulvinatum"
+      },
+      {
+        "scientificName": "Halichoeres tenuispinis",
+        "class": "Actinopterygii",
+        "order": "Perciformes",
+        "family": "Labridae",
+        "genus": "Halichoeres",
+        "species": "tenuispinis"
+      }
+    ],
+    "바다선인장": [
+      {
+        "scientificName": "Cavernularia obesa",
+        "class": "Anthozoa",
+        "order": "Pennatulacea",
+        "family": "Veretillidae",
+        "genus": "Cavernularia",
+        "species": "obesa"
+      },
+      {
+        "scientificName": "Cryptonemia tuniformis",
+        "class": "Florideophyceae",
+        "order": "Halymeniales",
+        "family": "Halymeniaceae",
+        "genus": "Cryptonemia",
+        "species": "tuniformis"
+      }
+    ],
+    "산유령거미": [
+      {
+        "scientificName": "Pholcus crypticolens",
+        "class": "Arachnida",
+        "order": "Araneae",
+        "family": "Pholcidae",
+        "genus": "Pholcus",
+        "species": "crypticolens"
+      },
+      {
+        "scientificName": "Pholcus zichyi",
+        "class": "Arachnida",
+        "order": "Araneae",
+        "family": "Pholcidae",
+        "genus": "Pholcus",
+        "species": "zichyi"
+      }
+    ],
+    "백합": [
+      {
+        "scientificName": "Lilium longiflorum",
+        "class": "Liliopsida",
+        "order": "Liliales",
+        "family": "Liliaceae",
+        "genus": "Lilium",
+        "species": "longiflorum"
+      },
+      {
+        "scientificName": "Meretrix lusoria",
+        "class": "Bivalvia",
+        "order": "Veneroida",
+        "family": "Veneridae",
+        "genus": "Meretrix",
+        "species": "lusoria"
+      }
+    ],
+    "물벌레": [
+      {
+        "scientificName": "Asellus hilgendorfii",
+        "class": "Malacostraca",
+        "order": "Isopoda",
+        "family": "Asellidae",
+        "genus": "Asellus",
+        "species": "hilgendorfii"
+      },
+      {
+        "scientificName": "Hesperocorixa distanti",
+        "class": "Insecta",
+        "order": "Hemiptera",
+        "family": "Corixidae",
+        "genus": "Hesperocorixa",
+        "species": "distanti"
+      }
+    ],
+    "가화깃깔따구": [
+      {
+        "scientificName": "Orthocladius gawhaensis",
+        "class": "Insecta",
+        "order": "Diptera",
+        "family": "Chironomidae",
+        "genus": "Orthocladius",
+        "species": "gawhaensis"
+      },
+      {
+        "scientificName": "Orthocladius maius",
+        "class": "Insecta",
+        "order": "Diptera",
+        "family": "Chironomidae",
+        "genus": "Orthocladius",
+        "species": "maius"
+      }
+    ],
+    "개벼룩": [
+      {
+        "scientificName": "Ctenocephalides canis",
+        "class": "Insecta",
+        "order": "Siphonaptera",
+        "family": "Pulicidae",
+        "genus": "Ctenocephalides",
+        "species": "canis"
+      },
+      {
+        "scientificName": "Moehringia lateriflora",
+        "class": "Magnoliopsida",
+        "order": "Caryophyllales",
+        "family": "Caryophyllaceae",
+        "genus": "Moehringia",
+        "species": "lateriflora"
+      }
+    ],
+    "물잔디": [
+      {
+        "scientificName": "Ceratodictyon variabile",
+        "class": "Florideophyceae",
+        "order": "Rhodymeniales",
+        "family": "Lomentariaceae",
+        "genus": "Ceratodictyon",
+        "species": "variabile"
+      },
+      {
+        "scientificName": "Pseudoraphis sordida",
+        "class": "Liliopsida",
+        "order": "Cyperales",
+        "family": "Poaceae",
+        "genus": "Pseudoraphis",
+        "species": "sordida"
+      }
+    ],
+    "비늘이끼": [
+      {
+        "scientificName": "Heteroscyphus planus",
+        "class": "Jungermanniopsida",
+        "order": "Jungermanniales",
+        "family": "Lophocoleaceae",
+        "genus": "Heteroscyphus",
+        "species": "planus"
+      },
+      {
+        "scientificName": "Selaginella remotifolia",
+        "class": "Lycopodiopsida",
+        "order": "Selaginellales",
+        "family": "Selaginellaceae",
+        "genus": "Selaginella",
+        "species": "remotifolia"
+      }
+    ],
+    "대황": [
+      {
+        "scientificName": "Eisenia bicyclis",
+        "class": "Phaeophyceae",
+        "order": "Laminariales",
+        "family": "Lessoniaceae",
+        "genus": "Eisenia",
+        "species": "bicyclis"
+      },
+      {
+        "scientificName": "Rheum rhabarbarum",
+        "class": "Magnoliopsida",
+        "order": "Polygonales",
+        "family": "Polygonaceae",
+        "genus": "Rheum",
+        "species": "rhabarbarum"
+      }
+    ],
+    "수염이끼": [
+      {
+        "scientificName": "Fauriella tenuis",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Theliaceae",
+        "genus": "Fauriella",
+        "species": "tenuis"
+      },
+      {
+        "scientificName": "Hymenophyllum barbatum",
+        "class": "Polypodiopsida",
+        "order": "Hymenophyllales",
+        "family": "Hymenophyllaceae",
+        "genus": "Hymenophyllum",
+        "species": "barbatum"
+      }
+    ],
+    "국명미정": [
+      {
+        "scientificName": "Brachythecium buchananii var. gracillimum",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Brachytheciaceae",
+        "genus": "Brachythecium",
+        "species": "buchananii"
+      },
+      {
+        "scientificName": "Campylopodium medium",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Dicranaceae",
+        "genus": "Campylopodium",
+        "species": "medium"
+      },
+      {
+        "scientificName": "Dicranella gonoi",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Dicranaceae",
+        "genus": "Dicranella",
+        "species": "gonoi"
+      },
+      {
+        "scientificName": "Diphyscium mucronifolium",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Buxbaumiaceae",
+        "genus": "Diphyscium",
+        "species": "mucronifolium"
+      },
+      {
+        "scientificName": "Ditrichum flexicaule",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Ditrichaceae",
+        "genus": "Ditrichum",
+        "species": "flexicaule"
+      },
+      {
+        "scientificName": "Fissidens geminiflorus",
+        "class": "Bryopsida",
+        "order": "Dicranales",
+        "family": "Fissidentaceae",
+        "genus": "Fissidens",
+        "species": "geminiflorus"
+      },
+      {
+        "scientificName": "Fissidens hyalinus",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Leucodontaceae",
+        "genus": "Fissidens",
+        "species": "hyalinus"
+      },
+      {
+        "scientificName": "Kindbergia arbuscula",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Brachytheciaceae",
+        "genus": "Kindbergia",
+        "species": "arbuscula"
+      },
+      {
+        "scientificName": "Mannia triandra",
+        "class": "Marchantiopsida",
+        "order": "Marchantiales",
+        "family": "Aytoniaceae",
+        "genus": "Mannia",
+        "species": "triandra"
+      },
+      {
+        "scientificName": "Oreoweisia laxifolia",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Dicranaceae",
+        "genus": "Oreoweisia",
+        "species": "laxifolia"
+      },
+      {
+        "scientificName": "Orthotrichum ibukiense",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Orthotrichaceae",
+        "genus": "Orthotrichum",
+        "species": "ibukiense"
+      },
+      {
+        "scientificName": "Osculatia coronata",
+        "class": "Bryopsida",
+        "order": "Bryales",
+        "family": "Bryaceae",
+        "genus": "Osculatia",
+        "species": "coronata"
+      },
+      {
+        "scientificName": "Philonotis hastata",
+        "class": "Bryopsida",
+        "order": "Bryales",
+        "family": "Bartramiaceae",
+        "genus": "Philonotis",
+        "species": "hastata"
+      },
+      {
+        "scientificName": "Platydictya subtilis",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Amblystegiaceae",
+        "genus": "Platydictya",
+        "species": "subtilis"
+      },
+      {
+        "scientificName": "Pseudotaxiphyllum densum",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Hypnaceae",
+        "genus": "Pseudotaxiphyllum",
+        "species": "densum"
+      },
+      {
+        "scientificName": "Rhynchostegium ovalifolium",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Brachytheciaceae",
+        "genus": "Rhynchostegium",
+        "species": "ovalifolium"
+      },
+      {
+        "scientificName": "Sphagnum subnitens var. nitidum",
+        "class": "Sphagnopsida",
+        "order": "Sphagnales",
+        "family": "Sphagnaceae",
+        "genus": "Sphagnum",
+        "species": "subnitens"
+      },
+      {
+        "scientificName": "Tetrodontium brownianum",
+        "class": "Tetraphidopsida",
+        "order": "Tetraphidales",
+        "family": "Tetraphidaceae",
+        "genus": "Tetrodontium",
+        "species": "brownianum"
+      },
+      {
+        "scientificName": "Tortella fragilis",
+        "class": "Bryopsida",
+        "order": null,
+        "family": "Pottiaceae",
+        "genus": "Tortella",
+        "species": "fragilis"
+      }
+    ],
+    "사가미헬멧유공충": [
+      {
+        "scientificName": "Amphicoryna sagamiensis",
+        "class": "Nodosariata",
+        "order": "Vaginulinida",
+        "family": "Vaginulinidae",
+        "genus": "Amphicoryna",
+        "species": "sagamiensis"
+      },
+      {
+        "scientificName": "Amphicoryna scalaris sagamiensis",
+        "class": "Nodosariata",
+        "order": "Vaginulinida",
+        "family": "Vaginulinidae",
+        "genus": "Amphicoryna",
+        "species": "scalaris"
+      }
+    ]
+  }
+}

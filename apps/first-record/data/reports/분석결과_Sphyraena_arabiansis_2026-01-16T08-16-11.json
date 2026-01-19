@@ -1,0 +1,517 @@
+{
+  "scientificName": "Sphyraena arabiansis",
+  "totalSearched": 6,
+  "totalAnalyzed": 6,
+  "analyzedItems": [
+    {
+      "id": "jstage_1_0",
+      "source": "jstage",
+      "title": "First Pacific records of Sphyraena arabiansis (Perciformes: Sphyraenidae), with a revised species diagnosis and morphological comparisons with S. barracuda\n      太平洋初記録のカマス科魚類Sphyraena arabiansisヤシャカマス（新称）と本種の標徴に関する新知見，およびS. barracudaオニカマスとの形態比較",
+      "authors": [],
+      "year": 2020,
+      "journal": "Japanese Journal of Ichthyology\n      魚類学雑誌",
+      "url": "https://www.jstage.jst.go.jp/article/jji/67/1/67_19-051/_article\n      https://www.jstage.jst.go.jp/article/jji/67/1/67_19-051/_article/-char/ja/",
+      "searchedName": "Sphyraena arabiansis",
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.3,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집/서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만 제공되었으며, 본문 내용이 없기 때문에 한국 기록 여부를 판단할 수 없습니다. 따라서 'null'로 표시하며, 신뢰도는 낮게 평가합니다.",
+        "analyzedAt": "2026-01-16T08:11:41.209Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: First Pacific records of Sphyraena arabiansis (Perciformes: Sphyraenidae), with a revised species diagnosis and morphological comparisons with S. barracuda\n      太平洋初記録のカマス科魚類Sphyraena arabiansisヤシャカマス（新称）と本種の標徴に関する新知見，およびS. barracudaオニカマスとの形態比較\nAuthors: Unknown\nYear: 2020\nJournal: Japanese Journal of Ichthyology\n      魚類学雑誌\nSource: jstage",
+          "inputLength": 348,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.3,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집/서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만 제공되었으며, 본문 내용이 없기 때문에 한국 기록 여부를 판단할 수 없습니다. 따라서 'null'로 표시하며, 신뢰도는 낮게 평가합니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: First Pacific records of Sphyraena arabiansis (Perciformes: Sphyraenidae), with a revised species diagnosis and morphological comparisons with S. barracuda\n      太平洋初記録のカマス科魚類Sphyraena arabiansisヤシャカマス（新称）と本種の標徴に関する新知見，およびS. barracudaオニカマスとの形態比較\nAuthors: Unknown\nYear: 2020\nJournal: Japanese Journal of Ichthyology\n      魚類学雑誌\nSource: jstage\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju,"
+        }
+      },
+      "extractedText": "[348자]"
+    },
+    {
+      "id": "cinii_1522262180181538816_0",
+      "source": "cinii",
+      "title": "Morphological comparisons of Sphyraena qenie with S. putnamae, with a revised key to Indo-Pacific species of Sphyraena lacking gill rakers (Sphyraenidae)",
+      "authors": [
+        "Satoshi Morishita",
+        "Ryohei Miki",
+        "Hidetoshi Wada",
+        "Masahide Itou",
+        "Hiroyuki Motomura"
+      ],
+      "year": 2020,
+      "journal": "Ichthyological research : an official journal of the Ichthyological Society of Japan / The Ichthyological Society of Japan",
+      "volume": "67",
+      "pages": "456-463",
+      "url": "https://cir.nii.ac.jp/crid/1522262180181538816",
+      "searchedName": "Sphyraena arabiansis",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.3,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 해양생물 채집/서식 기록에 대한 구체적인 정보가 없습니다. 문헌 제목과 저자, 저널 정보만 제공되었을 뿐, 본문 내용이나 채집 기록에 대한 구체적인 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:45.055Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: Morphological comparisons of Sphyraena qenie with S. putnamae, with a revised key to Indo-Pacific species of Sphyraena lacking gill rakers (Sphyraenidae)\nAuthors: Satoshi Morishita, Ryohei Miki, Hidetoshi Wada, Masahide Itou, Hiroyuki Motomura\nYear: 2020\nJournal: Ichthyological research : an official journal of the Ichthyological Society of Japan / The Ichthyological Society of Japan\nSource: cinii",
+          "inputLength": 407,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.3,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 해양생물 채집/서식 기록에 대한 구체적인 정보가 없습니다. 문헌 제목과 저자, 저널 정보만 제공되었을 뿐, 본문 내용이나 채집 기록에 대한 구체적인 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Morphological comparisons of Sphyraena qenie with S. putnamae, with a revised key to Indo-Pacific species of Sphyraena lacking gill rakers (Sphyraenidae)\nAuthors: Satoshi Morishita, Ryohei Miki, Hidetoshi Wada, Masahide Itou, Hiroyuki Motomura\nYear: 2020\nJournal: Ichthyological research : an official journal of the Ichthyological Society of Japan / The Ichthyological Society of Japan\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언"
+        }
+      },
+      "extractedText": "[407자]"
+    },
+    {
+      "id": "cinii_1390566775132717056_1",
+      "source": "cinii",
+      "title": "太平洋初記録のカマス科魚類<i>Sphyraena arabiansis</i>ヤシャカマス（新称）と本種の標徴に関する新知見，および<i>S. barracuda</i>オニカマスとの形態比較",
+      "authors": [
+        "森下 悟至",
+        "三木 涼平",
+        "瀬能 宏",
+        "本村 浩之"
+      ],
+      "year": 2020,
+      "journal": "魚類学雑誌",
+      "volume": "67",
+      "pages": "73-83",
+      "url": "https://cir.nii.ac.jp/crid/1390566775132717056",
+      "searchedName": "Sphyraena arabiansis",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.3,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집 또는 서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만으로는 한국 기록 여부를 판단할 수 없으며, 본문 내용이 제공되지 않아 관련 문장을 인용할 수 없습니다. 따라서 불확실(null)로 판단합니다.",
+        "analyzedAt": "2026-01-16T08:11:48.150Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: 太平洋初記録のカマス科魚類<i>Sphyraena arabiansis</i>ヤシャカマス（新称）と本種の標徴に関する新知見，および<i>S. barracuda</i>オニカマスとの形態比較\nAuthors: 森下 悟至, 三木 涼平, 瀬能 宏, 本村 浩之\nYear: 2020\nJournal: 魚類学雑誌\nSource: cinii",
+          "inputLength": 179,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.3,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집 또는 서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만으로는 한국 기록 여부를 판단할 수 없으며, 본문 내용이 제공되지 않아 관련 문장을 인용할 수 없습니다. 따라서 불확실(null)로 판단합니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: 太平洋初記録のカマス科魚類<i>Sphyraena arabiansis</i>ヤシャカマス（新称）と本種の標徴に関する新知見，および<i>S. barracuda</i>オニカマスとの形態比較\nAuthors: 森下 悟至, 三木 涼平, 瀬能 宏, 本村 浩之\nYear: 2020\nJournal: 魚類学雑誌\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate"
+        }
+      },
+      "extractedText": "[179자]"
+    },
+    {
+      "id": "openalex_W4375852211",
+      "source": "openalex",
+      "title": "A Systems-thinking Approach to Assess the Efficacy of Local Fisheries Management towards Sustainability",
+      "authors": [
+        "Isaac Lukambagire",
+        "Avigdor Abelson",
+        "Rao R. Bhavani",
+        "S. N. Remya"
+      ],
+      "year": 2023,
+      "journal": "Research Square (Research Square)",
+      "volume": null,
+      "pages": null,
+      "doi": "10.21203/rs.3.rs-2898660/v1",
+      "url": "http://dx.doi.org/10.21203/rs.3.rs-2898660/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-2898660/latest.pdf",
+      "searchedName": "Sphyraena arabiansis",
+      "snippet": "Abstract Unsustainable fishing practices, contribute to a continuous decline in marine fisheries ecosystem resources. However, a lack of understanding on how local systems can be used in fisheries management is evident in literature. This study used a systems-thinking approach to show how local fish",
+      "relevanceScore": 0.8099999999999999,
+      "pdfDownloaded": true,
+      "analyzed": false,
+      "pdfPath": "D:\\Projects\\first-record-finder\\data\\pdfs\\openalex_2023_A_Systems-thinking_Approach_to_Assess_the_Efficacy_of_Local_Fisheries_Management_towards_Sustainabil.pdf",
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 한국에서의 해양생물 채집/서식 기록에 대한 구체적인 정보가 없습니다. Abstract만 제공되었으며, 한국 관련 지명이나 채집 정보가 언급되지 않았습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:14:14.720Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "abstract_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: A Systems-thinking Approach to Assess the Efficacy of Local Fisheries Management towards Sustainability\nAuthors: Isaac Lukambagire, Avigdor Abelson, Rao R. Bhavani, S. N. Remya\nYear: 2023\nJournal: Research Square (Research Square)\n\nAbstract:\nAbstract Unsustainable fishing practices, contribute to a continuous decline in marine fisheries ecosystem resources. However, a lack of understanding on how local systems can be used in fisheries management is evident in literature. This study used a",
+          "inputLength": 549,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 한국에서의 해양생물 채집/서식 기록에 대한 구체적인 정보가 없습니다. Abstract만 제공되었으며, 한국 관련 지명이나 채집 정보가 언급되지 않았습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: A Systems-thinking Approach to Assess the Efficacy of Local Fisheries Management towards Sustainability\nAuthors: Isaac Lukambagire, Avigdor Abelson, Rao R. Bhavani, S. N. Remya\nYear: 2023\nJournal: Research Square (Research Square)\n\nAbstract:\nAbstract Unsustainable fishing practices, contribute to a continuous decline in marine fisheries ecosystem resources. However, a lack of understanding on how local systems can be used in fisheries management is evident in literature. This study used a systems-thinking approach to show how local fish\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes"
+        }
+      },
+      "extractedText": "[549자]"
+    },
+    {
+      "id": "openalex_W7106849671",
+      "source": "openalex",
+      "title": "First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters",
+      "authors": [
+        "Maeng Jin Kim",
+        "Yu Min Chae",
+        "Gi Chang Seong",
+        "Choon Bok Song"
+      ],
+      "year": 2025,
+      "journal": "Fishes",
+      "volume": "10",
+      "pages": "608-608",
+      "doi": "10.3390/fishes10120608",
+      "url": "https://doi.org/10.3390/fishes10120608",
+      "pdfUrl": "https://doi.org/10.3390/fishes10120608",
+      "searchedName": "Sphyraena arabiansis",
+      "snippet": "This study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior end of t",
+      "relevanceScore": 0.7999999999999999,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": true,
+        "confidence": 1,
+        "locality": "Yeosu and Jeju Island, Korea",
+        "collectionDate": "31 July 2025 and 24 October 2025",
+        "specimenInfo": "Two specimens (1164 mm TL and 1187 mm TL)",
+        "relevantQuotes": [
+          "This study reports the first records of Sphyraena arabiansis in the Korean waters.",
+          "The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively."
+        ],
+        "reasoning": "The abstract explicitly states that two specimens of Sphyraena arabiansis were collected from Yeosu and Jeju Island in Korea, with specific dates and specimen sizes provided. This constitutes direct evidence of collection records in Korean waters.",
+        "analyzedAt": "2026-01-16T08:14:18.634Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "abstract_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters\nAuthors: Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\nYear: 2025\nJournal: Fishes\n\nAbstract:\nThis study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior en",
+          "inputLength": 506,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": true,\n  \"confidence\": 1.0,\n  \"locality\": \"Yeosu and Jeju Island, Korea\",\n  \"collectionDate\": \"31 July 2025 and 24 October 2025\",\n  \"specimenInfo\": \"Two specimens (1164 mm TL and 1187 mm TL)\",\n  \"collector\": \"Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\",\n  \"relevantQuotes\": [\n    \"This study reports the first records of Sphyraena arabiansis in the Korean waters.\",\n    \"The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively.\"\n  ],\n  \"reasoning\": \"The abstract explicitly states that two specimens of Sphyraena arabiansis were collected from Yeosu and Jeju Island in Korea, with specific dates and specimen sizes provided. This constitutes direct evidence of collection records in Korean waters.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters\nAuthors: Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\nYear: 2025\nJournal: Fishes\n\nAbstract:\nThis study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior end of t\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n##"
+        }
+      },
+      "extractedText": "[506자]"
+    },
+    {
+      "id": "openalex_W4412637432",
+      "source": "openalex",
+      "title": "First Integrative Taxonomic Insights into the Genus Hemiramphus (Family: Hemiramphidae) from the Indian Coast",
+      "authors": [
+        "Toji Thomas",
+        "E M Abdussamad",
+        "Badarul Sijad"
+      ],
+      "year": 2025,
+      "volume": null,
+      "pages": null,
+      "doi": "10.21203/rs.3.rs-7178444/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-7178444/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-7178444/latest.pdf",
+      "searchedName": "Sphyraena arabiansis",
+      "snippet": "<title>Abstract</title> The taxonomic status of <italic>Hemiramphus</italic> Cuvier, 1816 species along the Indian coast has been subject to frequent misidentifications, complicating ecological and fisheries research. This study provides a comprehensive assessment of the morphometric, meristic, and ",
+      "relevanceScore": 0.7999999999999999,
+      "pdfDownloaded": true,
+      "analyzed": false,
+      "pdfPath": "D:\\Projects\\first-record-finder\\data\\pdfs\\openalex_2025_First_Integrative_Taxonomic_Insights_into_the_Genus_Hemiramphus_(Family__Hemiramphidae)_from_the_Ind.pdf",
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 인도 연안의 Hemiramphus 속에 대한 연구로, 한국과의 관련성이 전혀 없습니다. 또한 대상 학명인 Sphyraena arabiansis에 대한 언급도 없습니다. 따라서 한국에서의 채집/서식 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:16:11.716Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "abstract_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: First Integrative Taxonomic Insights into the Genus Hemiramphus (Family: Hemiramphidae) from the Indian Coast\nAuthors: Toji Thomas, E M Abdussamad, Badarul Sijad\nYear: 2025\nJournal: Unknown\n\nAbstract:\n<title>Abstract</title> The taxonomic status of <italic>Hemiramphus</italic> Cuvier, 1816 species along the Indian coast has been subject to frequent misidentifications, complicating ecological and fisheries research. This study provides a comprehensive assessment of the morphometric, merist",
+          "inputLength": 508,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 인도 연안의 Hemiramphus 속에 대한 연구로, 한국과의 관련성이 전혀 없습니다. 또한 대상 학명인 Sphyraena arabiansis에 대한 언급도 없습니다. 따라서 한국에서의 채집/서식 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: First Integrative Taxonomic Insights into the Genus Hemiramphus (Family: Hemiramphidae) from the Indian Coast\nAuthors: Toji Thomas, E M Abdussamad, Badarul Sijad\nYear: 2025\nJournal: Unknown\n\nAbstract:\n<title>Abstract</title> The taxonomic status of <italic>Hemiramphus</italic> Cuvier, 1816 species along the Indian coast has been subject to frequent misidentifications, complicating ecological and fisheries research. This study provides a comprehensive assessment of the morphometric, meristic, and \n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n"
+        }
+      },
+      "extractedText": "[508자]"
+    }
+  ],
+  "firstKoreaRecord": {
+    "id": "openalex_W7106849671",
+    "source": "openalex",
+    "title": "First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters",
+    "authors": [
+      "Maeng Jin Kim",
+      "Yu Min Chae",
+      "Gi Chang Seong",
+      "Choon Bok Song"
+    ],
+    "year": 2025,
+    "journal": "Fishes",
+    "volume": "10",
+    "pages": "608-608",
+    "doi": "10.3390/fishes10120608",
+    "url": "https://doi.org/10.3390/fishes10120608",
+    "pdfUrl": "https://doi.org/10.3390/fishes10120608",
+    "searchedName": "Sphyraena arabiansis",
+    "snippet": "This study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior end of t",
+    "relevanceScore": 0.7999999999999999,
+    "pdfDownloaded": false,
+    "analyzed": false,
+    "analysis": {
+      "hasKoreaRecord": true,
+      "confidence": 1,
+      "locality": "Yeosu and Jeju Island, Korea",
+      "collectionDate": "31 July 2025 and 24 October 2025",
+      "specimenInfo": "Two specimens (1164 mm TL and 1187 mm TL)",
+      "relevantQuotes": [
+        "This study reports the first records of Sphyraena arabiansis in the Korean waters.",
+        "The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively."
+      ],
+      "reasoning": "The abstract explicitly states that two specimens of Sphyraena arabiansis were collected from Yeosu and Jeju Island in Korea, with specific dates and specimen sizes provided. This constitutes direct evidence of collection records in Korean waters.",
+      "analyzedAt": "2026-01-16T08:14:18.634Z",
+      "modelUsed": "openrouter/mistralai/devstral-2512:free",
+      "analysisSource": "abstract_only",
+      "needsManualReview": true,
+      "llmDebug": {
+        "inputText": "Title: First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters\nAuthors: Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\nYear: 2025\nJournal: Fishes\n\nAbstract:\nThis study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior en",
+        "inputLength": 506,
+        "rawResponse": "```json\n{\n  \"hasKoreaRecord\": true,\n  \"confidence\": 1.0,\n  \"locality\": \"Yeosu and Jeju Island, Korea\",\n  \"collectionDate\": \"31 July 2025 and 24 October 2025\",\n  \"specimenInfo\": \"Two specimens (1164 mm TL and 1187 mm TL)\",\n  \"collector\": \"Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\",\n  \"relevantQuotes\": [\n    \"This study reports the first records of Sphyraena arabiansis in the Korean waters.\",\n    \"The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively.\"\n  ],\n  \"reasoning\": \"The abstract explicitly states that two specimens of Sphyraena arabiansis were collected from Yeosu and Jeju Island in Korea, with specific dates and specimen sizes provided. This constitutes direct evidence of collection records in Korean waters.\"\n}\n```",
+        "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters\nAuthors: Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\nYear: 2025\nJournal: Fishes\n\nAbstract:\nThis study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior end of t\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n##"
+      }
+    },
+    "extractedText": "Title: First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters\nAuthors: Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\nYear: 2025\nJournal: Fishes\n\nAbstract:\nThis study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior end of t"
+  },
+  "itemsNeedingManualReview": [
+    {
+      "id": "jstage_1_0",
+      "source": "jstage",
+      "title": "First Pacific records of Sphyraena arabiansis (Perciformes: Sphyraenidae), with a revised species diagnosis and morphological comparisons with S. barracuda\n      太平洋初記録のカマス科魚類Sphyraena arabiansisヤシャカマス（新称）と本種の標徴に関する新知見，およびS. barracudaオニカマスとの形態比較",
+      "authors": [],
+      "year": 2020,
+      "journal": "Japanese Journal of Ichthyology\n      魚類学雑誌",
+      "url": "https://www.jstage.jst.go.jp/article/jji/67/1/67_19-051/_article\n      https://www.jstage.jst.go.jp/article/jji/67/1/67_19-051/_article/-char/ja/",
+      "searchedName": "Sphyraena arabiansis",
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.3,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집/서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만 제공되었으며, 본문 내용이 없기 때문에 한국 기록 여부를 판단할 수 없습니다. 따라서 'null'로 표시하며, 신뢰도는 낮게 평가합니다.",
+        "analyzedAt": "2026-01-16T08:11:41.209Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: First Pacific records of Sphyraena arabiansis (Perciformes: Sphyraenidae), with a revised species diagnosis and morphological comparisons with S. barracuda\n      太平洋初記録のカマス科魚類Sphyraena arabiansisヤシャカマス（新称）と本種の標徴に関する新知見，およびS. barracudaオニカマスとの形態比較\nAuthors: Unknown\nYear: 2020\nJournal: Japanese Journal of Ichthyology\n      魚類学雑誌\nSource: jstage",
+          "inputLength": 348,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.3,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집/서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만 제공되었으며, 본문 내용이 없기 때문에 한국 기록 여부를 판단할 수 없습니다. 따라서 'null'로 표시하며, 신뢰도는 낮게 평가합니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: First Pacific records of Sphyraena arabiansis (Perciformes: Sphyraenidae), with a revised species diagnosis and morphological comparisons with S. barracuda\n      太平洋初記録のカマス科魚類Sphyraena arabiansisヤシャカマス（新称）と本種の標徴に関する新知見，およびS. barracudaオニカマスとの形態比較\nAuthors: Unknown\nYear: 2020\nJournal: Japanese Journal of Ichthyology\n      魚類学雑誌\nSource: jstage\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju,"
+        }
+      },
+      "extractedText": "Title: First Pacific records of Sphyraena arabiansis (Perciformes: Sphyraenidae), with a revised species diagnosis and morphological comparisons with S. barracuda\n      太平洋初記録のカマス科魚類Sphyraena arabiansisヤシャカマス（新称）と本種の標徴に関する新知見，およびS. barracudaオニカマスとの形態比較\nAuthors: Unknown\nYear: 2020\nJournal: Japanese Journal of Ichthyology\n      魚類学雑誌\nSource: jstage"
+    },
+    {
+      "id": "cinii_1522262180181538816_0",
+      "source": "cinii",
+      "title": "Morphological comparisons of Sphyraena qenie with S. putnamae, with a revised key to Indo-Pacific species of Sphyraena lacking gill rakers (Sphyraenidae)",
+      "authors": [
+        "Satoshi Morishita",
+        "Ryohei Miki",
+        "Hidetoshi Wada",
+        "Masahide Itou",
+        "Hiroyuki Motomura"
+      ],
+      "year": 2020,
+      "journal": "Ichthyological research : an official journal of the Ichthyological Society of Japan / The Ichthyological Society of Japan",
+      "volume": "67",
+      "pages": "456-463",
+      "url": "https://cir.nii.ac.jp/crid/1522262180181538816",
+      "searchedName": "Sphyraena arabiansis",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.3,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 해양생물 채집/서식 기록에 대한 구체적인 정보가 없습니다. 문헌 제목과 저자, 저널 정보만 제공되었을 뿐, 본문 내용이나 채집 기록에 대한 구체적인 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:11:45.055Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: Morphological comparisons of Sphyraena qenie with S. putnamae, with a revised key to Indo-Pacific species of Sphyraena lacking gill rakers (Sphyraenidae)\nAuthors: Satoshi Morishita, Ryohei Miki, Hidetoshi Wada, Masahide Itou, Hiroyuki Motomura\nYear: 2020\nJournal: Ichthyological research : an official journal of the Ichthyological Society of Japan / The Ichthyological Society of Japan\nSource: cinii",
+          "inputLength": 407,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.3,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 해양생물 채집/서식 기록에 대한 구체적인 정보가 없습니다. 문헌 제목과 저자, 저널 정보만 제공되었을 뿐, 본문 내용이나 채집 기록에 대한 구체적인 언급이 없습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: Morphological comparisons of Sphyraena qenie with S. putnamae, with a revised key to Indo-Pacific species of Sphyraena lacking gill rakers (Sphyraenidae)\nAuthors: Satoshi Morishita, Ryohei Miki, Hidetoshi Wada, Masahide Itou, Hiroyuki Motomura\nYear: 2020\nJournal: Ichthyological research : an official journal of the Ichthyological Society of Japan / The Ichthyological Society of Japan\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언"
+        }
+      },
+      "extractedText": "Title: Morphological comparisons of Sphyraena qenie with S. putnamae, with a revised key to Indo-Pacific species of Sphyraena lacking gill rakers (Sphyraenidae)\nAuthors: Satoshi Morishita, Ryohei Miki, Hidetoshi Wada, Masahide Itou, Hiroyuki Motomura\nYear: 2020\nJournal: Ichthyological research : an official journal of the Ichthyological Society of Japan / The Ichthyological Society of Japan\nSource: cinii"
+    },
+    {
+      "id": "cinii_1390566775132717056_1",
+      "source": "cinii",
+      "title": "太平洋初記録のカマス科魚類<i>Sphyraena arabiansis</i>ヤシャカマス（新称）と本種の標徴に関する新知見，および<i>S. barracuda</i>オニカマスとの形態比較",
+      "authors": [
+        "森下 悟至",
+        "三木 涼平",
+        "瀬能 宏",
+        "本村 浩之"
+      ],
+      "year": 2020,
+      "journal": "魚類学雑誌",
+      "volume": "67",
+      "pages": "73-83",
+      "url": "https://cir.nii.ac.jp/crid/1390566775132717056",
+      "searchedName": "Sphyraena arabiansis",
+      "relevanceScore": 0.7,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0.3,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트에는 한국에서의 채집 또는 서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만으로는 한국 기록 여부를 판단할 수 없으며, 본문 내용이 제공되지 않아 관련 문장을 인용할 수 없습니다. 따라서 불확실(null)로 판단합니다.",
+        "analyzedAt": "2026-01-16T08:11:48.150Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "metadata_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: 太平洋初記録のカマス科魚類<i>Sphyraena arabiansis</i>ヤシャカマス（新称）と本種の標徴に関する新知見，および<i>S. barracuda</i>オニカマスとの形態比較\nAuthors: 森下 悟至, 三木 涼平, 瀬能 宏, 本村 浩之\nYear: 2020\nJournal: 魚類学雑誌\nSource: cinii",
+          "inputLength": 179,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.3,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트에는 한국에서의 채집 또는 서식 기록에 대한 구체적인 정보가 없습니다. 제목과 저널 정보만으로는 한국 기록 여부를 판단할 수 없으며, 본문 내용이 제공되지 않아 관련 문장을 인용할 수 없습니다. 따라서 불확실(null)로 판단합니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: 太平洋初記録のカマス科魚類<i>Sphyraena arabiansis</i>ヤシャカマス（新称）と本種の標徴に関する新知見，および<i>S. barracuda</i>オニカマスとの形態比較\nAuthors: 森下 悟至, 三木 涼平, 瀬能 宏, 本村 浩之\nYear: 2020\nJournal: 魚類学雑誌\nSource: cinii\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n## 주의사항\n- 단순히 \"분포: 한국\" 같은 목록은 직접 채집 기록이 아닙니다.\n- 실제 채집 정보(장소, 날짜, 표본)가 있는 경우만 true로 판단하세요.\n- 인용/참고문헌 언급은 직접 기록이 아닙니다.\n- 한국 지명: Korea, Corea, 한국, 조선, Busan, Jeju, Dokdo 등\n\n## 응답 형식\n반드시 아래 JSON 형식으로만 응답하세요:\n```json\n{\n  \"hasKoreaRecord\": true | false | null,\n  \"confidence\": 0.0-1.0,\n  \"locality\": \"string or null\",\n  \"collectionDate"
+        }
+      },
+      "extractedText": "Title: 太平洋初記録のカマス科魚類<i>Sphyraena arabiansis</i>ヤシャカマス（新称）と本種の標徴に関する新知見，および<i>S. barracuda</i>オニカマスとの形態比較\nAuthors: 森下 悟至, 三木 涼平, 瀬能 宏, 本村 浩之\nYear: 2020\nJournal: 魚類学雑誌\nSource: cinii"
+    },
+    {
+      "id": "openalex_W4375852211",
+      "source": "openalex",
+      "title": "A Systems-thinking Approach to Assess the Efficacy of Local Fisheries Management towards Sustainability",
+      "authors": [
+        "Isaac Lukambagire",
+        "Avigdor Abelson",
+        "Rao R. Bhavani",
+        "S. N. Remya"
+      ],
+      "year": 2023,
+      "journal": "Research Square (Research Square)",
+      "volume": null,
+      "pages": null,
+      "doi": "10.21203/rs.3.rs-2898660/v1",
+      "url": "http://dx.doi.org/10.21203/rs.3.rs-2898660/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-2898660/latest.pdf",
+      "searchedName": "Sphyraena arabiansis",
+      "snippet": "Abstract Unsustainable fishing practices, contribute to a continuous decline in marine fisheries ecosystem resources. However, a lack of understanding on how local systems can be used in fisheries management is evident in literature. This study used a systems-thinking approach to show how local fish",
+      "relevanceScore": 0.8099999999999999,
+      "pdfDownloaded": true,
+      "analyzed": false,
+      "pdfPath": "D:\\Projects\\first-record-finder\\data\\pdfs\\openalex_2023_A_Systems-thinking_Approach_to_Assess_the_Efficacy_of_Local_Fisheries_Management_towards_Sustainabil.pdf",
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 한국에서의 해양생물 채집/서식 기록에 대한 구체적인 정보가 없습니다. Abstract만 제공되었으며, 한국 관련 지명이나 채집 정보가 언급되지 않았습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:14:14.720Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "abstract_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: A Systems-thinking Approach to Assess the Efficacy of Local Fisheries Management towards Sustainability\nAuthors: Isaac Lukambagire, Avigdor Abelson, Rao R. Bhavani, S. N. Remya\nYear: 2023\nJournal: Research Square (Research Square)\n\nAbstract:\nAbstract Unsustainable fishing practices, contribute to a continuous decline in marine fisheries ecosystem resources. However, a lack of understanding on how local systems can be used in fisheries management is evident in literature. This study used a",
+          "inputLength": 549,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 한국에서의 해양생물 채집/서식 기록에 대한 구체적인 정보가 없습니다. Abstract만 제공되었으며, 한국 관련 지명이나 채집 정보가 언급되지 않았습니다. 따라서 한국 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: A Systems-thinking Approach to Assess the Efficacy of Local Fisheries Management towards Sustainability\nAuthors: Isaac Lukambagire, Avigdor Abelson, Rao R. Bhavani, S. N. Remya\nYear: 2023\nJournal: Research Square (Research Square)\n\nAbstract:\nAbstract Unsustainable fishing practices, contribute to a continuous decline in marine fisheries ecosystem resources. However, a lack of understanding on how local systems can be used in fisheries management is evident in literature. This study used a systems-thinking approach to show how local fish\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes"
+        }
+      },
+      "extractedText": "Title: A Systems-thinking Approach to Assess the Efficacy of Local Fisheries Management towards Sustainability\nAuthors: Isaac Lukambagire, Avigdor Abelson, Rao R. Bhavani, S. N. Remya\nYear: 2023\nJournal: Research Square (Research Square)\n\nAbstract:\nAbstract Unsustainable fishing practices, contribute to a continuous decline in marine fisheries ecosystem resources. However, a lack of understanding on how local systems can be used in fisheries management is evident in literature. This study used a systems-thinking approach to show how local fish"
+    },
+    {
+      "id": "openalex_W7106849671",
+      "source": "openalex",
+      "title": "First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters",
+      "authors": [
+        "Maeng Jin Kim",
+        "Yu Min Chae",
+        "Gi Chang Seong",
+        "Choon Bok Song"
+      ],
+      "year": 2025,
+      "journal": "Fishes",
+      "volume": "10",
+      "pages": "608-608",
+      "doi": "10.3390/fishes10120608",
+      "url": "https://doi.org/10.3390/fishes10120608",
+      "pdfUrl": "https://doi.org/10.3390/fishes10120608",
+      "searchedName": "Sphyraena arabiansis",
+      "snippet": "This study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior end of t",
+      "relevanceScore": 0.7999999999999999,
+      "pdfDownloaded": false,
+      "analyzed": false,
+      "analysis": {
+        "hasKoreaRecord": true,
+        "confidence": 1,
+        "locality": "Yeosu and Jeju Island, Korea",
+        "collectionDate": "31 July 2025 and 24 October 2025",
+        "specimenInfo": "Two specimens (1164 mm TL and 1187 mm TL)",
+        "relevantQuotes": [
+          "This study reports the first records of Sphyraena arabiansis in the Korean waters.",
+          "The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively."
+        ],
+        "reasoning": "The abstract explicitly states that two specimens of Sphyraena arabiansis were collected from Yeosu and Jeju Island in Korea, with specific dates and specimen sizes provided. This constitutes direct evidence of collection records in Korean waters.",
+        "analyzedAt": "2026-01-16T08:14:18.634Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "abstract_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters\nAuthors: Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\nYear: 2025\nJournal: Fishes\n\nAbstract:\nThis study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior en",
+          "inputLength": 506,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": true,\n  \"confidence\": 1.0,\n  \"locality\": \"Yeosu and Jeju Island, Korea\",\n  \"collectionDate\": \"31 July 2025 and 24 October 2025\",\n  \"specimenInfo\": \"Two specimens (1164 mm TL and 1187 mm TL)\",\n  \"collector\": \"Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\",\n  \"relevantQuotes\": [\n    \"This study reports the first records of Sphyraena arabiansis in the Korean waters.\",\n    \"The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively.\"\n  ],\n  \"reasoning\": \"The abstract explicitly states that two specimens of Sphyraena arabiansis were collected from Yeosu and Jeju Island in Korea, with specific dates and specimen sizes provided. This constitutes direct evidence of collection records in Korean waters.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters\nAuthors: Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\nYear: 2025\nJournal: Fishes\n\nAbstract:\nThis study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior end of t\n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n##"
+        }
+      },
+      "extractedText": "Title: First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters\nAuthors: Maeng Jin Kim, Yu Min Chae, Gi Chang Seong, Choon Bok Song\nYear: 2025\nJournal: Fishes\n\nAbstract:\nThis study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior end of t"
+    },
+    {
+      "id": "openalex_W4412637432",
+      "source": "openalex",
+      "title": "First Integrative Taxonomic Insights into the Genus Hemiramphus (Family: Hemiramphidae) from the Indian Coast",
+      "authors": [
+        "Toji Thomas",
+        "E M Abdussamad",
+        "Badarul Sijad"
+      ],
+      "year": 2025,
+      "volume": null,
+      "pages": null,
+      "doi": "10.21203/rs.3.rs-7178444/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-7178444/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-7178444/latest.pdf",
+      "searchedName": "Sphyraena arabiansis",
+      "snippet": "<title>Abstract</title> The taxonomic status of <italic>Hemiramphus</italic> Cuvier, 1816 species along the Indian coast has been subject to frequent misidentifications, complicating ecological and fisheries research. This study provides a comprehensive assessment of the morphometric, meristic, and ",
+      "relevanceScore": 0.7999999999999999,
+      "pdfDownloaded": true,
+      "analyzed": false,
+      "pdfPath": "D:\\Projects\\first-record-finder\\data\\pdfs\\openalex_2025_First_Integrative_Taxonomic_Insights_into_the_Genus_Hemiramphus_(Family__Hemiramphidae)_from_the_Ind.pdf",
+      "analysis": {
+        "hasKoreaRecord": null,
+        "confidence": 0,
+        "relevantQuotes": [],
+        "reasoning": "제공된 문헌 텍스트는 인도 연안의 Hemiramphus 속에 대한 연구로, 한국과의 관련성이 전혀 없습니다. 또한 대상 학명인 Sphyraena arabiansis에 대한 언급도 없습니다. 따라서 한국에서의 채집/서식 기록 여부를 판단할 수 없습니다.",
+        "analyzedAt": "2026-01-16T08:16:11.716Z",
+        "modelUsed": "openrouter/mistralai/devstral-2512:free",
+        "analysisSource": "abstract_only",
+        "needsManualReview": true,
+        "llmDebug": {
+          "inputText": "Title: First Integrative Taxonomic Insights into the Genus Hemiramphus (Family: Hemiramphidae) from the Indian Coast\nAuthors: Toji Thomas, E M Abdussamad, Badarul Sijad\nYear: 2025\nJournal: Unknown\n\nAbstract:\n<title>Abstract</title> The taxonomic status of <italic>Hemiramphus</italic> Cuvier, 1816 species along the Indian coast has been subject to frequent misidentifications, complicating ecological and fisheries research. This study provides a comprehensive assessment of the morphometric, merist",
+          "inputLength": 508,
+          "rawResponse": "```json\n{\n  \"hasKoreaRecord\": null,\n  \"confidence\": 0.0,\n  \"locality\": null,\n  \"collectionDate\": null,\n  \"specimenInfo\": null,\n  \"collector\": null,\n  \"relevantQuotes\": [],\n  \"reasoning\": \"제공된 문헌 텍스트는 인도 연안의 Hemiramphus 속에 대한 연구로, 한국과의 관련성이 전혀 없습니다. 또한 대상 학명인 Sphyraena arabiansis에 대한 언급도 없습니다. 따라서 한국에서의 채집/서식 기록 여부를 판단할 수 없습니다.\"\n}\n```",
+          "promptUsed": "다음 학술 문헌 텍스트를 분석하여 한국에서의 해양생물 채집/서식 기록이 있는지 판단해주세요.\n\n## 대상 학명\n- 현재 유효명: Sphyraena arabiansis\n- 이명(동의어): 없음\n\n## 문헌 텍스트\nTitle: First Integrative Taxonomic Insights into the Genus Hemiramphus (Family: Hemiramphidae) from the Indian Coast\nAuthors: Toji Thomas, E M Abdussamad, Badarul Sijad\nYear: 2025\nJournal: Unknown\n\nAbstract:\n<title>Abstract</title> The taxonomic status of <italic>Hemiramphus</italic> Cuvier, 1816 species along the Indian coast has been subject to frequent misidentifications, complicating ecological and fisheries research. This study provides a comprehensive assessment of the morphometric, meristic, and \n\n## 분석 요청\n다음 정보를 JSON 형식으로 추출해주세요:\n\n1. hasKoreaRecord: 한국 기록 여부 (true/false/null)\n   - true: 한국에서 직접 채집/관찰된 기록이 있음\n   - false: 한국 기록이 명확히 없음\n   - null: 불확실함\n\n2. confidence: 판단 신뢰도 (0.0 ~ 1.0)\n\n3. locality: 채집지 정보 (있는 경우)\n\n4. collectionDate: 채집 날짜 (있는 경우)\n\n5. specimenInfo: 표본 정보 (있는 경우)\n\n6. collector: 채집자 (있는 경우)\n\n7. relevantQuotes: 관련 문장 인용 (배열)\n\n8. reasoning: 판단 근거 설명\n\n"
+        }
+      },
+      "extractedText": "Title: First Integrative Taxonomic Insights into the Genus Hemiramphus (Family: Hemiramphidae) from the Indian Coast\nAuthors: Toji Thomas, E M Abdussamad, Badarul Sijad\nYear: 2025\nJournal: Unknown\n\nAbstract:\n<title>Abstract</title> The taxonomic status of <italic>Hemiramphus</italic> Cuvier, 1816 species along the Indian coast has been subject to frequent misidentifications, complicating ecological and fisheries research. This study provides a comprehensive assessment of the morphometric, meristic, and "
+    }
+  ],
+  "errors": [],
+  "stoppedEarly": true
+}

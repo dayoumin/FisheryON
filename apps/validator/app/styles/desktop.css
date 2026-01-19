@@ -1,0 +1,287 @@
+/* Desktop App Styles - CSS-only differentiation */
+
+/* HTML과 Body 전체에 적용 */
+html.desktop-mode,
+html.desktop-mode body,
+.desktop-mode {
+  /* 배경 완전 제거 - 흰색으로 통일 */
+  background: white !important;
+  background-color: white !important;
+  background-image: none !important;
+  min-height: 100vh;
+  height: 100%;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow-x: hidden;
+}
+
+/* 전체 화면 활용 - 여백 제거 */
+.desktop-mode .container,
+.desktop-mode .mx-auto {
+  max-width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin: 0 !important;
+}
+
+/* 메인 컨테이너 - 고정 헤더 아래 배치 */
+.desktop-mode main {
+  position: relative !important;
+  margin-top: 56px !important; /* 헤더 높이만큼 여백 */
+  padding: 1.5rem !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  height: calc(100vh - 56px) !important; /* 헤더 높이 제외 */
+  background: white !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  scrollbar-width: none !important; /* Firefox */
+  -ms-overflow-style: none !important; /* IE and Edge */
+}
+
+/* Chrome, Safari, Opera 스크롤바 숨기기 */
+.desktop-mode main::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* 메인 컨텐츠 컨테이너 높이 조정 */
+.desktop-mode .flex-1 {
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+/* 모든 그라데이션 배경 제거 */
+.desktop-mode [class*="bg-gradient"],
+.desktop-mode [class*="from-"],
+.desktop-mode [class*="to-"],
+.desktop-mode [class*="via-"] {
+  background: white !important;
+  background-image: none !important;
+}
+
+/* 물고기 배경 이미지 제거 */
+.desktop-mode::before,
+.desktop-mode::after,
+.desktop-mode *::before,
+.desktop-mode *::after {
+  background-image: none !important;
+  content: none !important;
+}
+
+/* 물고기 패턴 및 해양 배경 클래스 무효화 */
+.desktop-mode .fish-pattern,
+.desktop-mode [class*="fish"],
+.desktop-mode [class*="pattern"],
+.desktop-mode .ocean-bg,
+.desktop-mode [class*="ocean"],
+.desktop-mode [class*="marine"],
+.desktop-mode .marine-decoration {
+  background-image: none !important;
+  background: transparent !important;
+}
+
+/* 해양 장식 요소 제거 */
+.desktop-mode .marine-decoration::before,
+.desktop-mode .marine-decoration::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* 카드 스타일 단순화 - 글라스모피즘 제거 */
+.desktop-mode .bg-white\/95,
+.desktop-mode .backdrop-blur-lg,
+.desktop-mode [class*="backdrop-blur"] {
+  backdrop-filter: none !important;
+  background: white !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* 상단 패딩 제거 */
+.desktop-mode .pt-8,
+.desktop-mode .pt-6,
+.desktop-mode .py-8,
+.desktop-mode .py-6 {
+  padding-top: 1rem !important;
+}
+
+/* 좌우 패딩 제거 */
+.desktop-mode .px-4,
+.desktop-mode .px-6,
+.desktop-mode .px-8 {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important;
+}
+
+/* 탭과 카드 여백 조정 */
+.desktop-mode .space-y-6 {
+  gap: 1rem !important;
+}
+
+/* 헤더 고정 스타일 - 데스크탑 앱 느낌 */
+.desktop-mode header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  height: 56px !important;
+  padding: 0 1.5rem !important;
+  background: #f8f9fa !important;
+  border-bottom: 1px solid #dee2e6 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+  z-index: 1000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+
+/* 헤더 타이틀 스타일 */
+.desktop-mode header h1 {
+  font-size: 1.125rem !important;
+  font-weight: 600 !important;
+  margin: 0 !important;
+  color: #212529 !important;
+  letter-spacing: -0.025em !important;
+}
+
+/* 헤더 내부 요소 정렬 */
+.desktop-mode header .flex.items-center {
+  height: 100% !important;
+  gap: 1rem !important;
+}
+
+/* 데이터베이스 선택 영역 - 헤더에 통합 */
+.desktop-mode header fieldset {
+  border: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.75rem !important;
+}
+
+.desktop-mode header legend {
+  display: none !important;
+}
+
+/* 라디오 버튼 레이블 컴팩트 스타일 */
+.desktop-mode header label {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.375rem !important;
+  padding: 0.25rem 0.75rem !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  transition: background-color 0.15s ease !important;
+  white-space: nowrap !important;
+}
+
+.desktop-mode header label:hover {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}
+
+/* 선택된 데이터베이스 강조 */
+.desktop-mode header input[type="radio"]:checked + label,
+.desktop-mode header label:has(input[type="radio"]:checked) {
+  background-color: #007bff !important;
+  color: white !important;
+}
+
+/* 라디오 버튼 아이콘 크기 조정 */
+.desktop-mode header label img,
+.desktop-mode header label svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* 푸터 완전 제거 - 저작권 표시 숨김 */
+.desktop-mode footer {
+  display: none !important;
+}
+
+/* 버튼 가시성 보장 및 호버 효과 제거 */
+.desktop-mode button {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: none !important;
+  transform: none !important;
+}
+
+.desktop-mode button:hover {
+  transform: none !important;
+  scale: none !important;
+  transition: none !important;
+}
+
+/* 모든 호버 효과 제거 */
+.desktop-mode * {
+  transition: none !important;
+  animation: none !important;
+}
+
+.desktop-mode *:hover {
+  transform: none !important;
+  transition: none !important;
+  scale: 1 !important;
+}
+
+/* 카드 호버 효과 제거 */
+.desktop-mode .group:hover,
+.desktop-mode [class*="hover:"]:hover,
+.desktop-mode [class*="transition"],
+.desktop-mode [class*="duration-"],
+.desktop-mode [class*="ease-"] {
+  transform: none !important;
+  scale: 1 !important;
+  box-shadow: none !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+/* 입력 필드 스타일 조정 */
+.desktop-mode input,
+.desktop-mode textarea,
+.desktop-mode select {
+  border: 1px solid #d1d5db !important;
+  background: white !important;
+}
+
+/* 테이블 전체 너비 활용 */
+.desktop-mode table {
+  width: 100% !important;
+}
+
+/* 모달/다이얼로그는 중앙 정렬 유지 */
+.desktop-mode [role="dialog"] {
+  margin: auto !important;
+}
+
+/* 스크롤바 스타일 */
+.desktop-mode {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e0 #f7fafc;
+}
+
+.desktop-mode::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.desktop-mode::-webkit-scrollbar-track {
+  background: #f7fafc;
+}
+
+.desktop-mode::-webkit-scrollbar-thumb {
+  background-color: #cbd5e0;
+  border-radius: 4px;
+}
+
+.desktop-mode::-webkit-scrollbar-thumb:hover {
+  background-color: #a0aec0;
+}

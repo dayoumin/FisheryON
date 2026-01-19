@@ -1,0 +1,28 @@
+{
+  "request": {
+    "scientificName": "Sebastes schlegelii",
+    "synonyms": [
+      "Sebastes schlegeli"
+    ],
+    "sources": [
+      "semantic"
+    ],
+    "maxResults": 5
+  },
+  "result": {
+    "scientificName": "Sebastes schlegelii",
+    "totalFound": 0,
+    "items": [],
+    "errors": [
+      {
+        "source": "semantic",
+        "error": "Semantic Scholar API error: 429 - {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      },
+      {
+        "source": "semantic",
+        "error": "Semantic Scholar API error: 429 - {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      }
+    ]
+  },
+  "searchedAt": "2026-01-14T02:17:11.448Z"
+}

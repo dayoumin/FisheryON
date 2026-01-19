@@ -1,0 +1,6165 @@
+[
+  {
+    "koreanName": "여을멸과(Albulidae)"
+  },
+  {
+    "number": 1,
+    "koreanName": "황줄뺨여을멸",
+    "scientificName": "Albula koreana"
+  },
+  {
+    "number": 2,
+    "koreanName": "여을멸",
+    "scientificName": "Albula argentea"
+  },
+  {
+    "koreanName": "바다뱀장어과(Ophichthidae)"
+  },
+  {
+    "number": 3,
+    "koreanName": "둥근바다뱀뱀장어",
+    "scientificName": "Ophichthus rotundus"
+  },
+  {
+    "number": 4,
+    "koreanName": "상주바다뱀장어",
+    "scientificName": "Ophichthus sangjuensis"
+  },
+  {
+    "number": 5,
+    "koreanName": "까치바다뱀장어",
+    "scientificName": "Ophichthus lithinus"
+  },
+  {
+    "number": 6,
+    "koreanName": "돛바다뱀장어",
+    "scientificName": "Ophichthus altipennis"
+  },
+  {
+    "number": 7,
+    "koreanName": "제주바다뱀장어",
+    "scientificName": "Ophichthus asakusae"
+  },
+  {
+    "number": 8,
+    "koreanName": "갈바다뱀장어",
+    "scientificName": "Ophichthus urolophus"
+  },
+  {
+    "number": 9,
+    "koreanName": "돌기바다뱀장어",
+    "scientificName": "Pisodonophis cancrivorus"
+  },
+  {
+    "koreanName": "실고기과(Syngnathidae)"
+  },
+  {
+    "number": 10,
+    "koreanName": "부채꼬리실고기",
+    "scientificName": "Doryrhamphus japonicus"
+  },
+  {
+    "number": 11,
+    "koreanName": "띠거물가시치",
+    "scientificName": "Halicampus boothae"
+  },
+  {
+    "number": 12,
+    "koreanName": "별실고기",
+    "scientificName": "Halicampus punctatus"
+  },
+  {
+    "number": 13,
+    "koreanName": "실고기",
+    "scientificName": "Syngnathus schlegeli"
+  },
+  {
+    "koreanName": "바다빙어과(Osmeridae)"
+  },
+  {
+    "number": 14,
+    "koreanName": "날빙어",
+    "scientificName": "Hypomesus japonicus"
+  },
+  {
+    "number": 15,
+    "koreanName": "젓뱅어",
+    "scientificName": "Neosalanx jordani"
+  },
+  {
+    "koreanName": "뱅어과(Salangidae)"
+  },
+  {
+    "number": 16,
+    "koreanName": "벚꽃뱅어",
+    "scientificName": "Salanx prognathus"
+  },
+  {
+    "number": 17,
+    "koreanName": "국수뱅어",
+    "scientificName": "Salanx ariakensis"
+  },
+  {
+    "koreanName": "반딧불게르치과(Acropomatidae)"
+  },
+  {
+    "number": 18,
+    "koreanName": "돗돔",
+    "scientificName": "Stereolepis doederleini"
+  },
+  {
+    "koreanName": "돛양태과(Callionymidae)"
+  },
+  {
+    "number": 19,
+    "koreanName": "참돛양태",
+    "scientificName": "Repomucenus koreanus"
+  },
+  {
+    "number": 20,
+    "koreanName": "흰점양태",
+    "scientificName": "Repomucenus leucopoecilus"
+  },
+  {
+    "number": 21,
+    "koreanName": "강주걱양태",
+    "scientificName": "Repomucenus olidus"
+  },
+  {
+    "koreanName": "줄가시치과(Eulophiidae)"
+  },
+  {
+    "number": 22,
+    "koreanName": "줄가시치",
+    "scientificName": "Eulophias koreanus"
+  },
+  {
+    "koreanName": "망둑어과(Gobiidae)"
+  },
+  {
+    "number": 23,
+    "koreanName": "점줄망둑",
+    "scientificName": "Acentrogobius pellidebilis"
+  },
+  {
+    "number": 24,
+    "koreanName": "날망둑",
+    "scientificName": "Gymnogobius breunigii"
+  },
+  {
+    "number": 25,
+    "koreanName": "사백어",
+    "scientificName": "Leucopsarion petersii"
+  },
+  {
+    "number": 26,
+    "koreanName": "제주모치망둑",
+    "scientificName": "Mugilogobius notospilus"
+  },
+  {
+    "number": 27,
+    "koreanName": "큰볏말뚝망둥어",
+    "scientificName": "Periophthalmus magnuspinnatus"
+  },
+  {
+    "number": 28,
+    "koreanName": "말뚝망둥어",
+    "scientificName": "Periophthalmus modestus"
+  },
+  {
+    "koreanName": "실꼬리돔과(Nemipteridae)"
+  },
+  {
+    "number": 29,
+    "koreanName": "황줄실꼬리돔",
+    "scientificName": "Nemipterus japonicus"
+  },
+  {
+    "koreanName": "축해면과(Axinellidae)"
+  },
+  {
+    "number": 1,
+    "koreanName": "축해면",
+    "scientificName": "Axinella copiosa"
+  },
+  {
+    "number": 2,
+    "koreanName": "맵시해면",
+    "scientificName": "Phakellia elegans"
+  },
+  {
+    "koreanName": "털해면과(Raspailiidae)"
+  },
+  {
+    "number": 3,
+    "koreanName": "곤봉뿔해면",
+    "scientificName": "Ceratopsion clavatum"
+  },
+  {
+    "number": 4,
+    "koreanName": "잎사귀해면",
+    "scientificName": "Raspailia folium"
+  },
+  {
+    "number": 5,
+    "koreanName": "털많은가지해면",
+    "scientificName": "Raspailia hirsuta"
+  },
+  {
+    "number": 5,
+    "koreanName": "가시해면과(Dictyonellidae)"
+  },
+  {
+    "number": 6,
+    "koreanName": "뿔가지가시해면",
+    "scientificName": "Acanthella branchia"
+  },
+  {
+    "number": 6,
+    "koreanName": "호박해면과(Clionaidae)"
+  },
+  {
+    "number": 7,
+    "koreanName": "호박해면",
+    "scientificName": "Cliona celata"
+  },
+  {
+    "number": 7,
+    "koreanName": "나선별해면과(Spirastrellidae)"
+  },
+  {
+    "number": 8,
+    "koreanName": "가는나선별해면",
+    "scientificName": "Spirastrella abata"
+  },
+  {
+    "number": 9,
+    "koreanName": "굵은나선별해면",
+    "scientificName": "Spirastrella insignis"
+  },
+  {
+    "number": 9,
+    "koreanName": "침곤봉해면과(Stylocordylidae)"
+  },
+  {
+    "number": 10,
+    "koreanName": "한국침곤봉해면",
+    "scientificName": "Stylocordyla koreana"
+  },
+  {
+    "number": 10,
+    "koreanName": "다윈해면과(Darwinellidae)"
+  },
+  {
+    "number": 11,
+    "koreanName": "섭지모래망해면",
+    "scientificName": "Chelonaplysilla supjiensis"
+  },
+  {
+    "number": 11,
+    "koreanName": "가는실해면과(Irciniidae)"
+  },
+  {
+    "number": 12,
+    "koreanName": "가거모래해면",
+    "scientificName": "Psammocinia gageoensis"
+  },
+  {
+    "number": 13,
+    "koreanName": "제주모래해면",
+    "scientificName": "Psammocinia jejuensis"
+  },
+  {
+    "number": 14,
+    "koreanName": "잎모래해면",
+    "scientificName": "Psammocinia lobatus"
+  },
+  {
+    "number": 15,
+    "koreanName": "유두모래해면",
+    "scientificName": "Psammocinia mammiformis"
+  },
+  {
+    "number": 16,
+    "koreanName": "모슬모래해면",
+    "scientificName": "Psammocinia mosulpia"
+  },
+  {
+    "number": 17,
+    "koreanName": "빨강모래해면",
+    "scientificName": "Psammocinia rubra"
+  },
+  {
+    "number": 18,
+    "koreanName": "삼양모래해면",
+    "scientificName": "Psammocinia samyangensis"
+  },
+  {
+    "number": 19,
+    "koreanName": "완도모래해면",
+    "scientificName": "Psammocinia wandoensis"
+  },
+  {
+    "number": 20,
+    "koreanName": "가파육질실해면",
+    "scientificName": "Sarcotragus gapaensis"
+  },
+  {
+    "number": 21,
+    "koreanName": "마라육질실해면",
+    "scientificName": "Sarcotragus maraensis"
+  },
+  {
+    "koreanName": "쏘렉티드해면과(Thorectidae)"
+  },
+  {
+    "number": 22,
+    "koreanName": "한국스미노해면",
+    "scientificName": "Smenospongia coreana"
+  },
+  {
+    "number": 22,
+    "koreanName": "해변해면과(Halichondridae)"
+  },
+  {
+    "number": 23,
+    "koreanName": "사수숨은축해면",
+    "scientificName": "Ciocalypta sasuensis"
+  },
+  {
+    "number": 24,
+    "koreanName": "보어밴키해변해면",
+    "scientificName": "Halichondria bowerbanki"
+  },
+  {
+    "number": 25,
+    "koreanName": "가거해변해면",
+    "scientificName": "Halichondria gageoenesis"
+  },
+  {
+    "number": 27,
+    "koreanName": "마라해변해면",
+    "scientificName": "Halichondria maraensis"
+  },
+  {
+    "number": 29,
+    "koreanName": "검정해변해면",
+    "scientificName": "Halichondria okadai"
+  },
+  {
+    "number": 30,
+    "koreanName": "회색해변해면",
+    "scientificName": "Halichondria panicea"
+  },
+  {
+    "number": 31,
+    "koreanName": "시티엔스해면",
+    "scientificName": "Halichondria sitiens"
+  },
+  {
+    "number": 32,
+    "koreanName": "울릉해변해면",
+    "scientificName": "Halichondria ulleungensis"
+  },
+  {
+    "number": 33,
+    "koreanName": "노랑해변해면",
+    "scientificName": "Hymeniacidon flavia"
+  },
+  {
+    "number": 34,
+    "koreanName": "주황해변해면",
+    "scientificName": "Hymeniacidon sinapium"
+  },
+  {
+    "number": 35,
+    "koreanName": "진주별해면",
+    "scientificName": "Topsentia salomonensis"
+  },
+  {
+    "koreanName": "깃해면과(Mycalidae)"
+  },
+  {
+    "number": 72,
+    "koreanName": "깃해면"
+  },
+  {
+    "number": 73,
+    "koreanName": "추자깃해면"
+  },
+  {
+    "number": 74,
+    "koreanName": "거제바늘뼈해면"
+  },
+  {
+    "number": 75,
+    "koreanName": "죽도깃해면"
+  },
+  {
+    "number": 76,
+    "koreanName": "한국간상바늘뼈해면"
+  },
+  {
+    "number": 77,
+    "koreanName": "능걸바늘뼈해면"
+  },
+  {
+    "number": 78,
+    "koreanName": "울릉깃바늘뼈해면"
+  },
+  {
+    "koreanName": "끈적해면과(Myxillidae)"
+  },
+  {
+    "number": 79,
+    "koreanName": "긴끈적해면"
+  },
+  {
+    "number": 80,
+    "koreanName": "넓적끈적해면"
+  },
+  {
+    "number": 81,
+    "koreanName": "덜렁끈적해면"
+  },
+  {
+    "koreanName": "코르크해면과(Suberitidae)"
+  },
+  {
+    "number": 82,
+    "koreanName": "조개코르크해면"
+  },
+  {
+    "number": 83,
+    "koreanName": "코르크해면"
+  },
+  {
+    "number": 84,
+    "koreanName": "무우코르크해면"
+  },
+  {
+    "koreanName": "딸기해면과(Tethyidae)"
+  },
+  {
+    "number": 85,
+    "koreanName": "오렌지둥글해면"
+  },
+  {
+    "number": 86,
+    "koreanName": "바다둥글해면"
+  },
+  {
+    "koreanName": "시루해면과(Pachastrellidae)"
+  },
+  {
+    "number": 87,
+    "koreanName": "체시루해면"
+  },
+  {
+    "koreanName": "유두해면과(Tetillidae)"
+  },
+  {
+    "number": 88,
+    "koreanName": "화순유두해면"
+  },
+  {
+    "koreanName": "꼬는해면과(Theonellidae)"
+  },
+  {
+    "number": 89,
+    "koreanName": "컵가죽해면"
+  },
+  {
+    "number": 90,
+    "koreanName": "판가죽해면"
+  },
+  {
+    "koreanName": "불시루해면과(Vulcanellidae)"
+  },
+  {
+    "number": 91,
+    "koreanName": "시루해면"
+  },
+  {
+    "koreanName": "해변말미잘과(Actiniidae)"
+  },
+  {
+    "number": 1,
+    "koreanName": "해변말미잘",
+    "scientificName": "Actinia equina"
+  },
+  {
+    "number": 2,
+    "koreanName": "갈색꽃해변말미잘",
+    "scientificName": "Anthopleura japonica"
+  },
+  {
+    "number": 3,
+    "koreanName": "검정꽃해변말미잘",
+    "scientificName": "Anthopleura kurogane"
+  },
+  {
+    "number": 4,
+    "koreanName": "풀색꽃해변말미잘",
+    "scientificName": "Anthopleura fuscoviridis"
+  },
+  {
+    "number": 5,
+    "koreanName": "태평양꽃해변말미잘",
+    "scientificName": "Anthopleura pacifica"
+  },
+  {
+    "number": 9,
+    "koreanName": "진홍혹해변말미잘",
+    "scientificName": "Aulactinia coccinea"
+  },
+  {
+    "number": 7,
+    "koreanName": "모래해변말미잘",
+    "scientificName": "Dofleinia armata"
+  },
+  {
+    "number": 8,
+    "koreanName": "큰산호말미잘",
+    "scientificName": "Entacmaea quadricolor"
+  },
+  {
+    "number": 9,
+    "koreanName": "방사해변말미잘",
+    "scientificName": "Epiactis japonica"
+  },
+  {
+    "number": 10,
+    "koreanName": "측해변말미잘",
+    "scientificName": "Paracondylactis hertwigi"
+  },
+  {
+    "number": 11,
+    "koreanName": "가죽해변말미잘",
+    "scientificName": "Urticina coriacea"
+  },
+  {
+    "number": 12,
+    "koreanName": "민가죽해변말미잘",
+    "scientificName": "Urticina crassicornis"
+  },
+  {
+    "koreanName": "빛말미잘과(Actinostolidae)"
+  },
+  {
+    "number": 13,
+    "koreanName": "빛말미잘",
+    "scientificName": "Actinostola carlgreni"
+  },
+  {
+    "number": 14,
+    "koreanName": "풍선말미잘",
+    "scientificName": "Stomphia coccinea"
+  },
+  {
+    "koreanName": "별란말미잘과(Halcuriidae)"
+  },
+  {
+    "number": 15,
+    "koreanName": "별란말미잘",
+    "scientificName": "Halcurias carlgreni"
+  },
+  {
+    "koreanName": "유사벌레붙이말미잘과(Andvakiidae)"
+  },
+  {
+    "number": 16,
+    "koreanName": "꽃골풀말미잘",
+    "scientificName": "Flosmaris mutsuensis"
+  },
+  {
+    "koreanName": "벌레붙이말미잘과(Edwardsiidae)"
+  },
+  {
+    "number": 17,
+    "koreanName": "벌레붙이말미잘",
+    "scientificName": "Edwardsia japonica"
+  },
+  {
+    "number": 18,
+    "koreanName": "호리병말미잘",
+    "scientificName": "Exocoelactis actinostoloides"
+  },
+  {
+    "koreanName": "끈말미잘과(Hormathiidae)"
+  },
+  {
+    "number": 19,
+    "koreanName": "집게말미잘",
+    "scientificName": "Calliactis japonica"
+  },
+  {
+    "number": 20,
+    "koreanName": "폴립집게말미잘",
+    "scientificName": "Calliactis polypus"
+  },
+  {
+    "koreanName": "섬유세닐말미잘과(Metridiidae)"
+  },
+  {
+    "number": 21,
+    "koreanName": "섬유세닐말미잘",
+    "scientificName": "Metridium senile"
+  },
+  {
+    "koreanName": "담홍말미잘과(Nemanthidae)"
+  },
+  {
+    "number": 22,
+    "koreanName": "담홍말미잘",
+    "scientificName": "Nemanthus nitidus"
+  },
+  {
+    "koreanName": "가시산호과(Acanthogorgiidae)"
+  },
+  {
+    "number": 23,
+    "koreanName": "가는가시산호",
+    "scientificName": "Acanthogorgia gracillima"
+  },
+  {
+    "number": 24,
+    "koreanName": "큰민가시산호",
+    "scientificName": "Acanthogorgia grandiflora"
+  },
+  {
+    "number": 25,
+    "koreanName": "민가시산호",
+    "scientificName": "Acanthogorgia inermis"
+  },
+  {
+    "number": 26,
+    "koreanName": "가는민가시산호",
+    "scientificName": "Acanthogorgia irregularis"
+  },
+  {
+    "number": 27,
+    "koreanName": "다가시산호",
+    "scientificName": "Acanthogorgia multispina"
+  },
+  {
+    "number": 28,
+    "koreanName": "방사민가시산호",
+    "scientificName": "Acanthogorgia radians"
+  },
+  {
+    "number": 29,
+    "koreanName": "숲가시산호",
+    "scientificName": "Acanthogorgia spissa"
+  },
+  {
+    "number": 30,
+    "koreanName": "둥근컵산호",
+    "scientificName": "Calicogorgia granulosa"
+  },
+  {
+    "number": 31,
+    "koreanName": "큰뾰족산호",
+    "scientificName": "Muricella abnormalis"
+  },
+  {
+    "koreanName": "바다맨드라미과(Alcyoniidae)"
+  },
+  {
+    "number": 32,
+    "koreanName": "곤봉바다딸기",
+    "scientificName": "Eleutherobia rigida"
+  },
+  {
+    "number": 33,
+    "koreanName": "바다딸기",
+    "scientificName": "Eleutherobia rubra"
+  },
+  {
+    "number": 34,
+    "koreanName": "빨강바다딸기",
+    "scientificName": "Eleutherobia unicolor"
+  },
+  {
+    "koreanName": "곤봉산호과(Clavulariidae)"
+  },
+  {
+    "number": 35,
+    "koreanName": "송이곤봉산호",
+    "scientificName": "Clavularia racemosa"
+  },
+  {
+    "number": 36,
+    "koreanName": "의소지산호",
+    "scientificName": "Pseudocladochonus hicksoni"
+  },
+  {
+    "koreanName": "꽃이끼과(Cornulariidae)"
+  },
+  {
+    "number": 37,
+    "koreanName": "꽃이끼산호",
+    "scientificName": "Cervera komaii"
+  },
+  {
+    "koreanName": "회초리산호과(Ellisellidae)"
+  },
+  {
+    "number": 38,
+    "koreanName": "회초리산호",
+    "scientificName": "Ellisella limbaughi"
+  },
+  {
+    "number": 39,
+    "koreanName": "점회초리산호",
+    "scientificName": "Ellisella maculata"
+  },
+  {
+    "number": 40,
+    "koreanName": "붉은회초리산호",
+    "scientificName": "Ellisella rubra"
+  },
+  {
+    "number": 41,
+    "koreanName": "혹가시산호",
+    "scientificName": "Verrucella umbraculum"
+  },
+  {
+    "koreanName": "뿔산호과(Melithaeidae)"
+  },
+  {
+    "number": 42,
+    "koreanName": "양색바늘산호",
+    "scientificName": "Melithaea bicolor"
+  },
+  {
+    "number": 43,
+    "koreanName": "빽빽뿔산호",
+    "scientificName": "Melithaea densa"
+  },
+  {
+    "number": 44,
+    "koreanName": "부채뿔산호",
+    "scientificName": "Melithaea flabellifera flabellifera"
+  },
+  {
+    "number": 45,
+    "koreanName": "바늘산호",
+    "scientificName": "Melithaea harbereri"
+  },
+  {
+    "number": 46,
+    "koreanName": "가는바늘산호",
+    "scientificName": "Melithaea tenuis"
+  },
+  {
+    "number": 47,
+    "koreanName": "물결바늘산호",
+    "scientificName": "Melithaea undulata"
+  },
+  {
+    "koreanName": "바다조름과(Pennatulidae)"
+  },
+  {
+    "number": 81,
+    "koreanName": "가시조름",
+    "scientificName": "Pteroeides sparmanni"
+  },
+  {
+    "number": 82,
+    "koreanName": "긴가시조름",
+    "scientificName": "Pteroeides tenerum"
+  },
+  {
+    "number": 83,
+    "koreanName": "바다조름",
+    "scientificName": "Pennatula fimbriata"
+  },
+  {
+    "koreanName": "바다선인장과(Veretillidae)"
+  },
+  {
+    "number": 84,
+    "koreanName": "바다선인장",
+    "scientificName": "Cavernularia obesa"
+  },
+  {
+    "koreanName": "버들조름과(Virgulariidae)"
+  },
+  {
+    "number": 85,
+    "koreanName": "뱀버들조름",
+    "scientificName": "Scytalium splendens"
+  },
+  {
+    "number": 86,
+    "koreanName": "버들조름",
+    "scientificName": "Virgularia gustaviana"
+  },
+  {
+    "number": 87,
+    "koreanName": "바다버들조름",
+    "scientificName": "Virgularia halisceptrum"
+  },
+  {
+    "number": 88,
+    "koreanName": "골풀버들조름",
+    "scientificName": "Virgularia juncea"
+  },
+  {
+    "koreanName": "꽃말미잘과(Cerianthidae)"
+  },
+  {
+    "number": 89,
+    "koreanName": "실꽃말미잘",
+    "scientificName": "Cerianthus filiformis"
+  },
+  {
+    "koreanName": "곤봉히드라과(Corynidae)"
+  },
+  {
+    "number": 90,
+    "koreanName": "곤봉히드라",
+    "scientificName": "Coryne pusilla"
+  },
+  {
+    "koreanName": "산호붙이히드라과(Solanderiidae)"
+  },
+  {
+    "number": 91,
+    "koreanName": "큰산호붙이히드라",
+    "scientificName": "Solanderia misakinensis"
+  },
+  {
+    "number": 92,
+    "koreanName": "산호붙이히드라",
+    "scientificName": "Solanderia secunda"
+  },
+  {
+    "number": 93,
+    "koreanName": "가시산호붙이히드라",
+    "scientificName": "Solanderia spinosa"
+  },
+  {
+    "koreanName": "Aglaopheniidae"
+  },
+  {
+    "number": 94,
+    "koreanName": "솜털깃히드라",
+    "scientificName": "Aglaophenia pluma"
+  },
+  {
+    "number": 95,
+    "koreanName": "주발깃히드라",
+    "scientificName": "Aglaophenia suensonii"
+  },
+  {
+    "number": 96,
+    "koreanName": "흰깃히드라",
+    "scientificName": "Aglaophenia whiteleggei"
+  },
+  {
+    "number": 97,
+    "koreanName": "민숭이깃히드라",
+    "scientificName": "Gymnangium hians"
+  },
+  {
+    "number": 98,
+    "koreanName": "자색깃히드라",
+    "scientificName": "Macrorhynchia phoenicea"
+  },
+  {
+    "number": 99,
+    "koreanName": "검정깃히드라",
+    "scientificName": "Thecocarpus niger"
+  },
+  {
+    "koreanName": "Halopterididae"
+  },
+  {
+    "number": 100,
+    "koreanName": "둥글깃히드라",
+    "scientificName": "Antennella integerrima"
+  },
+  {
+    "koreanName": "깃히드라과(Plumulariidae)"
+  },
+  {
+    "number": 101,
+    "koreanName": "촉각깃히드라",
+    "scientificName": "Nemertesia antennina"
+  },
+  {
+    "koreanName": "테히드라과(Sertulariidae)"
+  },
+  {
+    "number": 102,
+    "koreanName": "가로테히드라",
+    "scientificName": "Sertularella miurensis"
+  },
+  {
+    "koreanName": "쌍컵히드라과(Syntheciidae)"
+  },
+  {
+    "number": 103,
+    "koreanName": "나팔쌍컵히드라",
+    "scientificName": "Synthecium tubithecum"
+  },
+  {
+    "koreanName": "꽃모자해파리과(Olindiidae)"
+  },
+  {
+    "number": 104,
+    "koreanName": "꽃모자해파리",
+    "scientificName": "Olindias formosus"
+  },
+  {
+    "number": 38,
+    "koreanName": "둥근고리꽃잎조개",
+    "scientificName": "Lucinoma soliditesta"
+  },
+  {
+    "number": 73,
+    "koreanName": "진주조개",
+    "scientificName": "Pinctada imbricata"
+  },
+  {
+    "number": 74,
+    "koreanName": "줄무늬진주조개",
+    "scientificName": "Pterelectroma physoides"
+  },
+  {
+    "number": 75,
+    "koreanName": "부푼산호살이조개",
+    "scientificName": "Pteria gregata"
+  },
+  {
+    "number": 76,
+    "koreanName": "산호살이조개",
+    "scientificName": "Pteria heteroptera"
+  },
+  {
+    "number": 77,
+    "koreanName": "새날개진주조개",
+    "scientificName": "Pteria maura"
+  },
+  {
+    "number": 113,
+    "koreanName": "농조개",
+    "scientificName": "Paratapes undulatus"
+  },
+  {
+    "number": 114,
+    "koreanName": "포목무늬돌살이조개",
+    "scientificName": "Petricola aequistriata"
+  },
+  {
+    "number": 115,
+    "koreanName": "돌속살이조개",
+    "scientificName": "Petricola lapicida"
+  },
+  {
+    "number": 116,
+    "koreanName": "흰등줄조개",
+    "scientificName": "Placamen lamellatum"
+  },
+  {
+    "number": 117,
+    "koreanName": "비단백합",
+    "scientificName": "Sunetta menstrualis"
+  },
+  {
+    "number": 118,
+    "koreanName": "등뿔조개",
+    "scientificName": "Timoclea marica"
+  },
+  {
+    "number": 119,
+    "koreanName": "아기바지락",
+    "scientificName": "Ruditapes bruguieri"
+  },
+  {
+    "number": 120,
+    "koreanName": "솜털백합",
+    "scientificName": "Venus cassinaeformis"
+  },
+  {
+    "number": 121,
+    "koreanName": "무명조개",
+    "scientificName": "Meretrix meretrix"
+  },
+  {
+    "koreanName": "국자조개과(Cuspidariidae)",
+    "scientificName": "국자조개과(Cuspidariidae)",
+    "notes": "국자조개과(Cuspidariidae)"
+  },
+  {
+    "number": 122,
+    "koreanName": "잔줄꼬마국자조개",
+    "scientificName": "Cardiomya kashimana"
+  },
+  {
+    "number": 123,
+    "koreanName": "등주름국자조개",
+    "scientificName": "Cuspidaria hindsiana"
+  },
+  {
+    "number": 124,
+    "koreanName": "긴자루국자조개",
+    "scientificName": "Cuspidaria macrorhynchus"
+  },
+  {
+    "number": 125,
+    "koreanName": "짧은자루국자조개",
+    "scientificName": "Cuspidaria obtusirostris"
+  },
+  {
+    "koreanName": "안쪽인대조개과(Lyonsiidae)",
+    "scientificName": "안쪽인대조개과(Lyonsiidae)",
+    "notes": "안쪽인대조개과(Lyonsiidae)"
+  },
+  {
+    "number": 126,
+    "koreanName": "안쪽인대조개",
+    "scientificName": "Entodesma navicula"
+  },
+  {
+    "koreanName": "갑오징어과(Sepiidae)",
+    "scientificName": "갑오징어과(Sepiidae)",
+    "notes": "갑오징어과(Sepiidae)"
+  },
+  {
+    "number": 127,
+    "koreanName": "갈색갑오징어",
+    "scientificName": "Sepia andreana"
+  },
+  {
+    "number": 128,
+    "koreanName": "꼬마갑오징어",
+    "scientificName": "Sepia appelloefi"
+  },
+  {
+    "number": 129,
+    "koreanName": "애기갑오징어",
+    "scientificName": "Sepia kobiensis"
+  },
+  {
+    "number": 130,
+    "koreanName": "긴다리갑오징어",
+    "scientificName": "Sepia longipes"
+  },
+  {
+    "number": 131,
+    "koreanName": "입술무늬갑오징어",
+    "scientificName": "Sepia lycidas"
+  },
+  {
+    "number": 132,
+    "koreanName": "바늘갑오징어",
+    "scientificName": "Sepia madokai"
+  },
+  {
+    "number": 133,
+    "koreanName": "표범갑오징어",
+    "scientificName": "Sepia pardex"
+  },
+  {
+    "number": 134,
+    "koreanName": "납작갑오징어",
+    "scientificName": "Sepia peterseni"
+  },
+  {
+    "koreanName": "지느러미오징어과(Thysanoteuthidae)",
+    "scientificName": "지느러미오징어과(Thysanoteuthidae)",
+    "notes": "지느러미오징어과(Thysanoteuthidae)"
+  },
+  {
+    "number": 135,
+    "koreanName": "지느러미오징어",
+    "scientificName": "Thysanoteuthis rhombus"
+  },
+  {
+    "koreanName": "꼴뚜기과(Loliginidae)",
+    "scientificName": "꼴뚜기과(Loliginidae)",
+    "notes": "꼴뚜기과(Loliginidae)"
+  },
+  {
+    "number": 136,
+    "koreanName": "꼬마꼴뚜기",
+    "scientificName": "Loliolus (Nipponololigo) sumatrensis"
+  },
+  {
+    "koreanName": "문어과(Octopodidae)",
+    "scientificName": "문어과(Octopodidae)",
+    "notes": "문어과(Octopodidae)"
+  },
+  {
+    "number": 137,
+    "koreanName": "눈큰낙지",
+    "scientificName": "Octopus hongkongensis"
+  },
+  {
+    "number": 138,
+    "koreanName": "엔도문어",
+    "scientificName": "Octopus yendoi"
+  },
+  {
+    "koreanName": "긴팔오징어과(Chiroteuthidae)",
+    "scientificName": "긴팔오징어과(Chiroteuthidae)",
+    "notes": "긴팔오징어과(Chiroteuthidae)"
+  },
+  {
+    "number": 139,
+    "koreanName": "긴팔오징어",
+    "scientificName": "Chiroteuthis picteti"
+  },
+  {
+    "koreanName": "납작조개과(Pandoridae)",
+    "scientificName": "납작조개과(Pandoridae)",
+    "notes": "납작조개과(Pandoridae)"
+  },
+  {
+    "number": 140,
+    "koreanName": "납작조개",
+    "scientificName": "Pandora wardiana"
+  },
+  {
+    "koreanName": "가시벌레조개과(Chaetodermatidae)",
+    "scientificName": "가시벌레조개과(Chaetodermatidae)",
+    "notes": "가시벌레조개과(Chaetodermatidae)"
+  },
+  {
+    "number": 141,
+    "koreanName": "참가시벌레조개",
+    "scientificName": "Chaetoderma japonicum"
+  },
+  {
+    "koreanName": "군소과(Aplysiidae)",
+    "scientificName": "군소과(Aplysiidae)",
+    "notes": "군소과(Aplysiidae)"
+  },
+  {
+    "number": 142,
+    "koreanName": "말군소",
+    "scientificName": "Aplysia juliana"
+  },
+  {
+    "number": 143,
+    "koreanName": "군소",
+    "scientificName": "Aplysia kurodai"
+  },
+  {
+    "number": 144,
+    "koreanName": "안경무늬군소",
+    "scientificName": "Aplysia oculifera"
+  },
+  {
+    "number": 145,
+    "koreanName": "검은테군소",
+    "scientificName": "Aplysia japonica"
+  },
+  {
+    "number": 146,
+    "koreanName": "모군소",
+    "scientificName": "Aplysia punctata"
+  },
+  {
+    "number": 147,
+    "koreanName": "큰입술갈고둥",
+    "scientificName": "Nerita albicilla"
+  },
+  {
+    "number": 183,
+    "koreanName": "흰점진보라개오지",
+    "scientificName": "Staphylaea staphylaea"
+  },
+  {
+    "number": 224,
+    "koreanName": "주홍토끼고둥",
+    "scientificName": "Sandalia triticea"
+  },
+  {
+    "number": 225,
+    "koreanName": "계란두루마리고둥",
+    "scientificName": "Volva habei"
+  },
+  {
+    "koreanName": "루소고둥과(Rissoidae)"
+  },
+  {
+    "number": 226,
+    "koreanName": "흰눈고둥",
+    "scientificName": "Rissoina costulata"
+  },
+  {
+    "koreanName": "수정고둥과(Strombidae)"
+  },
+  {
+    "number": 227,
+    "koreanName": "수정고둥",
+    "scientificName": "Doxander japonicus"
+  },
+  {
+    "koreanName": "갑옷고둥과(Vitrinellidae)"
+  },
+  {
+    "number": 228,
+    "koreanName": "굵은줄소용돌이고둥",
+    "scientificName": "Circulus duplicatus"
+  },
+  {
+    "koreanName": "흰구슬개오지과(Triviidae)"
+  },
+  {
+    "number": 229,
+    "koreanName": "흰구슬개오지",
+    "scientificName": "Trivirostra oryza"
+  },
+  {
+    "number": 230,
+    "koreanName": "가는줄흰구슬개오지",
+    "scientificName": "Trivirostra pellucidula"
+  },
+  {
+    "koreanName": "목주림고둥과(Truncatellidae)"
+  },
+  {
+    "number": 231,
+    "koreanName": "분홍목주림고둥",
+    "scientificName": "Truncatella pfeifferi"
+  },
+  {
+    "number": 232,
+    "koreanName": "목주림고둥",
+    "scientificName": "Truncatella guerinii"
+  },
+  {
+    "koreanName": "갑옷고둥과(Vitrinellidae)"
+  },
+  {
+    "number": 233,
+    "koreanName": "고리소용돌이고둥",
+    "scientificName": "Circulus choshiensis"
+  },
+  {
+    "koreanName": "비단무늬고둥과(Xenophoridae)"
+  },
+  {
+    "number": 234,
+    "koreanName": "비단무늬고둥",
+    "scientificName": "Onustus exutus"
+  },
+  {
+    "number": 235,
+    "koreanName": "지게꾼고둥",
+    "scientificName": "Xenophora japonica"
+  },
+  {
+    "koreanName": "Ancillariidae"
+  },
+  {
+    "number": 236,
+    "koreanName": "흰혹밤색줄고둥",
+    "scientificName": "Amalda albocallosa"
+  },
+  {
+    "koreanName": "Babyloniidae"
+  },
+  {
+    "number": 237,
+    "koreanName": "대만수랑",
+    "scientificName": "Babylonia formosae"
+  },
+  {
+    "koreanName": "옆줄언청이고둥과(Borsoniidae)"
+  },
+  {
+    "number": 238,
+    "koreanName": "굽은언청이고둥",
+    "scientificName": "Suavodrillia kennicotti"
+  },
+  {
+    "number": 239,
+    "koreanName": "옆줄언청이고둥",
+    "scientificName": "Tomopleura pouloensis"
+  },
+  {
+    "koreanName": "물레고둥과(Buccinidae)"
+  },
+  {
+    "number": 240,
+    "koreanName": "뾰족물레고둥",
+    "scientificName": "Buccinum acutispiratum"
+  },
+  {
+    "number": 241,
+    "koreanName": "고운띠물레고둥",
+    "scientificName": "Buccinum bayani"
+  },
+  {
+    "number": 242,
+    "koreanName": "굵은가시물레고둥",
+    "scientificName": "Buccinum koreana"
+  },
+  {
+    "number": 243,
+    "koreanName": "깊은골둥근물레고둥",
+    "scientificName": "Buccinum kushiroense"
+  },
+  {
+    "number": 244,
+    "koreanName": "갈색어깨띠물레고둥",
+    "scientificName": "Buccinum middendorffii"
+  },
+  {
+    "number": 245,
+    "koreanName": "주름물레고둥",
+    "scientificName": "Buccinum oedematum"
+  },
+  {
+    "number": 246,
+    "koreanName": "황색모시물레고둥",
+    "scientificName": "Buccinum osagawai"
+  },
+  {
+    "number": 247,
+    "koreanName": "굵은빗줄물레고둥",
+    "scientificName": "Buccinum plectrum"
+  },
+  {
+    "number": 248,
+    "koreanName": "러시아물레고둥",
+    "scientificName": "Buccinum rossicum"
+  },
+  {
+    "number": 249,
+    "koreanName": "큰물레고둥",
+    "scientificName": "Buccinum tenuissimum"
+  },
+  {
+    "number": 250,
+    "koreanName": "깊은골물레고둥",
+    "scientificName": "Buccinum tsubai"
+  },
+  {
+    "number": 251,
+    "koreanName": "군산물레고둥",
+    "scientificName": "Buccinum yokomaruae"
+  },
+  {
+    "number": 252,
+    "koreanName": "녹갈색매끈이고둥",
+    "scientificName": "Plicifusus minor"
+  },
+  {
+    "number": 253,
+    "koreanName": "또아리물레고둥",
+    "scientificName": "Japelion latus"
+  },
+  {
+    "number": 254,
+    "koreanName": "매끈이고둥",
+    "scientificName": "Kelletia lischkei"
+  },
+  {
+    "number": 255,
+    "koreanName": "명주실타래물레고둥",
+    "scientificName": "Lussivolutopsius emphaticus"
+  },
+  {
+    "number": 256,
+    "koreanName": "무명실타래물레고둥",
+    "scientificName": "Lussivolutopsius furukawai"
+  },
+  {
+    "number": 257,
+    "koreanName": "높은탑물레고둥",
+    "scientificName": "Lussivolutopsius ochotensis"
+  },
+  {
+    "number": 258,
+    "koreanName": "둥근명주매물고둥",
+    "scientificName": "Neptunea amianta"
+  },
+  {
+    "number": 259,
+    "koreanName": "굵은고리매물고둥",
+    "scientificName": "Neptunea elegantula"
+  },
+  {
+    "number": 260,
+    "koreanName": "작은북방매물고둥",
+    "scientificName": "Neptunea kuroshio"
+  },
+  {
+    "number": 261,
+    "koreanName": "북해도매물고둥",
+    "scientificName": "Neptunea lyrata"
+  },
+  {
+    "number": 262,
+    "koreanName": "잔띠매물고둥",
+    "scientificName": "Neptunea lamellosa"
+  },
+  {
+    "number": 263,
+    "koreanName": "상투매물고둥",
+    "scientificName": "Neptunea subdilatata"
+  },
+  {
+    "number": 264,
+    "koreanName": "보라세로주름고둥",
+    "scientificName": "Plicifusus scissuratus"
+  },
+  {
+    "number": 265,
+    "koreanName": "긴뿔매물고둥",
+    "scientificName": "Lirabuccinum fuscolabiatum"
+  },
+  {
+    "number": 266,
+    "koreanName": "혹줄돼지고둥",
+    "scientificName": "Siphonalia concinna"
+  },
+  {
+    "number": 267,
+    "koreanName": "구름무늬돼지고둥",
+    "scientificName": "Siphonalia signum"
+  },
+  {
+    "number": 268,
+    "koreanName": "넓은입물레고둥",
+    "scientificName": "Volutopsius middendorffi"
+  },
+  {
+    "number": 269,
+    "koreanName": "아니완물레고둥",
+    "scientificName": "Buccinum aniwanum"
+  },
+  {
+    "number": 270,
+    "koreanName": "나사물레고둥",
+    "scientificName": "Buccinum isaotakii"
+  },
+  {
+    "number": 271,
+    "koreanName": "오호츠크물레고둥",
+    "scientificName": "Buccinum ochotense"
+  },
+  {
+    "number": 272,
+    "koreanName": "가시물레고둥",
+    "scientificName": "Buccinum polare"
+  },
+  {
+    "number": 273,
+    "koreanName": "작은물레고둥",
+    "scientificName": "Buccinum striatissimum senshumaruae"
+  },
+  {
+    "number": 274,
+    "koreanName": "큰세고리물레고둥",
+    "scientificName": "Buccinum verkruezeni"
+  },
+  {
+    "number": 275,
+    "koreanName": "좁은입물레고둥",
+    "scientificName": "Habevolutopsius hirasei"
+  },
+  {
+    "number": 276,
+    "koreanName": "굵은띠매물고둥",
+    "scientificName": "Neptunea frater"
+  },
+  {
+    "number": 277,
+    "koreanName": "굵은갈색띠매물고둥",
+    "scientificName": "Neptunea vinosa"
+  },
+  {
+    "number": 278,
+    "koreanName": "갈색고리돼지고둥",
+    "scientificName": "Siphonalia fuscolineata"
+  },
+  {
+    "number": 279,
+    "koreanName": "민허리돼지고둥",
+    "scientificName": "Siphonalia fusoides"
+  },
+  {
+    "number": 280,
+    "koreanName": "세로빗줄돼지고둥",
+    "scientificName": "Siphonalia hirasei"
+  },
+  {
+    "number": 281,
+    "koreanName": "주홍입돼지고둥",
+    "scientificName": "Siphonalia modificata"
+  },
+  {
+    "koreanName": "감생이고둥과(Cancellariidae)"
+  },
+  {
+    "number": 282,
+    "koreanName": "주름감생이",
+    "scientificName": "Cancellaria nodulifera"
+  },
+  {
+    "number": 283,
+    "koreanName": "둥근감생이",
+    "scientificName": "Merica sinensis"
+  },
+  {
+    "number": 284,
+    "koreanName": "왜감생이",
+    "scientificName": "Scalptia scalariformis"
+  },
+  {
+    "number": 285,
+    "koreanName": "감생이고둥",
+    "scientificName": "Sydaphera spengleriana"
+  },
+  {
+    "koreanName": "꼬마언청이고둥과(Clathurellidae)"
+  },
+  {
+    "number": 286,
+    "koreanName": "나사언청이고둥",
+    "scientificName": "Etrema subauriformis"
+  },
+  {
+    "number": 287,
+    "koreanName": "포목무늬꼬마언청이고둥",
+    "scientificName": "Paraclathurella gracilenta"
+  },
+  {
+    "koreanName": "고리언청이고둥과(Cochlespiridae)"
+  },
+  {
+    "number": 288,
+    "koreanName": "고리언청이고둥",
+    "scientificName": "Aforia circinata"
+  },
+  {
+    "koreanName": "Columbariidae"
+  },
+  {
+    "number": 289,
+    "koreanName": "잣송이탑고둥",
+    "scientificName": "Columbarium pagoda"
+  },
+  {
+    "koreanName": "무륵과(Columbellidae)"
+  },
+  {
+    "number": 290,
+    "koreanName": "무늬무륵",
+    "scientificName": "Euplica scripta"
+  },
+  {
+    "number": 291,
+    "koreanName": "고운점무늬무륵",
+    "scientificName": "Pyrene flava"
+  },
+  {
+    "koreanName": "청자고둥과(Conidae)"
+  },
+  {
+    "number": 292,
+    "koreanName": "혹줄청자고둥",
+    "scientificName": "Conasprella orbignyi"
+  },
+  {
+    "number": 293,
+    "koreanName": "청자고둥",
+    "scientificName": "Conus fulmen"
+  },
+  {
+    "number": 294,
+    "koreanName": "계단꼭지청자고둥",
+    "scientificName": "Conus lischkeanus"
+  },
+  {
+    "number": 295,
+    "koreanName": "어깨혹청자고둥",
+    "scientificName": "Conus miliaris"
+  },
+  {
+    "number": 296,
+    "koreanName": "굵은줄언청이고둥",
+    "scientificName": "Clathrodrillia flavidula"
+  },
+  {
+    "number": 369,
+    "koreanName": "밤고둥",
+    "scientificName": "Tegula rugata"
+  },
+  {
+    "number": 370,
+    "koreanName": "명주고둥",
+    "scientificName": "Tegula kusairo"
+  },
+  {
+    "number": 371,
+    "koreanName": "팽이고둥",
+    "scientificName": "Tegula pfeifferi carpenteri"
+  },
+  {
+    "number": 372,
+    "koreanName": "바다방석고둥",
+    "scientificName": "Tegula pfeifferi pfeifferi"
+  },
+  {
+    "number": 373,
+    "koreanName": "보말고둥",
+    "scientificName": "Tegula rustica"
+  },
+  {
+    "koreanName": "밤고둥과(Trochidae)"
+  },
+  {
+    "number": 374,
+    "koreanName": "보석고둥",
+    "scientificName": "Clanculus margaritarius"
+  },
+  {
+    "koreanName": "소라과(Turbinidae)"
+  },
+  {
+    "number": 375,
+    "koreanName": "바퀴고둥",
+    "scientificName": "Astralium haematragum"
+  },
+  {
+    "number": 376,
+    "koreanName": "잔뿔소라",
+    "scientificName": "Bolma modesta"
+  },
+  {
+    "number": 377,
+    "koreanName": "월계관납작소라",
+    "scientificName": "Guildfordia triumphans"
+  },
+  {
+    "number": 378,
+    "koreanName": "납작소라",
+    "scientificName": "Pomaulax japonicus"
+  },
+  {
+    "number": 379,
+    "koreanName": "예쁜눈알고둥",
+    "scientificName": "Turbo excellens"
+  },
+  {
+    "koreanName": "삿갓군소붙이과(Umbraculidae)"
+  },
+  {
+    "number": 380,
+    "koreanName": "삿갓군소붙이",
+    "scientificName": "Umbraculum umbraculum"
+  },
+  {
+    "koreanName": "물고둥과(Aplustridae)"
+  },
+  {
+    "number": 381,
+    "koreanName": "줄물고둥",
+    "scientificName": "Hydatina physis"
+  },
+  {
+    "koreanName": "수레바퀴고둥과(Architectonicidae)"
+  },
+  {
+    "number": 382,
+    "koreanName": "납작수레바퀴고둥",
+    "scientificName": "Heliacus variegatus"
+  },
+  {
+    "number": 383,
+    "koreanName": "밤색납작수레바퀴고둥",
+    "scientificName": "Heliacus implexus"
+  },
+  {
+    "koreanName": "갯고둥과(Batillariidae)"
+  },
+  {
+    "number": 384,
+    "koreanName": "흰줄혹띠갯고둥",
+    "scientificName": "Batillaria flectosiphonata"
+  },
+  {
+    "number": 385,
+    "koreanName": "갯고둥",
+    "scientificName": "Batillaria multiformis"
+  },
+  {
+    "koreanName": "짜부락고둥과(Cerithiidae)"
+  },
+  {
+    "number": 386,
+    "koreanName": "오디짜부락고둥",
+    "scientificName": "Clypeomorus bifasciata"
+  },
+  {
+    "number": 387,
+    "koreanName": "짜부락고둥",
+    "scientificName": "Rhinoclavis kochi"
+  },
+  {
+    "koreanName": "갯고둥붙이과(Cerithiopsidae)"
+  },
+  {
+    "number": 388,
+    "koreanName": "밤색갯고둥붙이",
+    "scientificName": "Cerithiopsis stejnegeri"
+  },
+  {
+    "koreanName": "실꾸리고둥과(Epitoniidae)"
+  },
+  {
+    "number": 389,
+    "koreanName": "송곳실꾸리고둥",
+    "scientificName": "Acrilla acuminata"
+  },
+  {
+    "number": 390,
+    "koreanName": "긴탑무명실꾸리고둥",
+    "scientificName": "Amaea magnifica"
+  },
+  {
+    "number": 391,
+    "koreanName": "각시실꾸리고둥",
+    "scientificName": "Amaea thielei"
+  },
+  {
+    "number": 392,
+    "koreanName": "벌레실꾸리고둥",
+    "scientificName": "Cycloscala hyalina"
+  },
+  {
+    "number": 393,
+    "koreanName": "검정띠실꾸리고둥",
+    "scientificName": "Epitonium auritum"
+  },
+  {
+    "number": 394,
+    "koreanName": "명주실꾸리고둥",
+    "scientificName": "Epitonium castum"
+  },
+  {
+    "number": 395,
+    "koreanName": "문발실꾸리고둥",
+    "scientificName": "Epitonium eusculptum"
+  },
+  {
+    "number": 396,
+    "koreanName": "어깨날개실꾸리고둥",
+    "scientificName": "Epitonium eximium"
+  },
+  {
+    "number": 397,
+    "koreanName": "가는뿔실꾸리고둥",
+    "scientificName": "Epitonium gracile"
+  },
+  {
+    "number": 398,
+    "koreanName": "긴실꾸리고둥",
+    "scientificName": "Epitonium stigmaticum"
+  },
+  {
+    "number": 399,
+    "koreanName": "굵은실꾸리고둥",
+    "scientificName": "Epitonium pallasi"
+  },
+  {
+    "number": 400,
+    "koreanName": "촘촘히실꾸리고둥",
+    "scientificName": "Epitonium sakuraii"
+  },
+  {
+    "number": 401,
+    "koreanName": "긴실꾸리고둥",
+    "scientificName": "Epitonium stigmaticum"
+  },
+  {
+    "number": 402,
+    "koreanName": "날개실꾸리고둥",
+    "scientificName": "Epitonium syoichiroi"
+  },
+  {
+    "number": 403,
+    "koreanName": "실패고둥",
+    "scientificName": "Gyroscala commutata"
+  },
+  {
+    "number": 404,
+    "koreanName": "농갈색띠실꾸리고둥",
+    "scientificName": "Epitonium harimaense"
+  },
+  {
+    "koreanName": "두드럭배말과(Lottiidae)"
+  },
+  {
+    "number": 405,
+    "koreanName": "두드럭배말",
+    "scientificName": "Lottia dorsuosa"
+  },
+  {
+    "number": 406,
+    "koreanName": "멋쟁이배무래기",
+    "scientificName": "Nipponacmea gloriosa"
+  },
+  {
+    "number": 407,
+    "koreanName": "배무래기",
+    "scientificName": "Nipponacmea schrenckii"
+  },
+  {
+    "koreanName": "애기삿갓조개과(Nacellidae)",
+    "scientificName": "애기삿갓조개과(Nacellidae)",
+    "notes": "애기삿갓조개과(Nacellidae)"
+  },
+  {
+    "number": 408,
+    "koreanName": "진주배말",
+    "scientificName": "Cellana grata"
+  },
+  {
+    "number": 409,
+    "koreanName": "흑색배말",
+    "scientificName": "Cellana nigrolineata"
+  },
+  {
+    "koreanName": "삿갓조개과(Patellidae)",
+    "scientificName": "삿갓조개과(Patellidae)",
+    "notes": "삿갓조개과(Patellidae)"
+  },
+  {
+    "number": 410,
+    "koreanName": "누더기삿갓조개",
+    "scientificName": "Scutellastra flexuosa"
+  },
+  {
+    "koreanName": "동다리과(Potamididae)",
+    "scientificName": "동다리과(Potamididae)",
+    "notes": "동다리과(Potamididae)"
+  },
+  {
+    "number": 411,
+    "koreanName": "동다리",
+    "scientificName": "Cerithidea rhizophorarum"
+  },
+  {
+    "number": 412,
+    "koreanName": "비틀이고둥",
+    "scientificName": "Pirenella cingulata"
+  },
+  {
+    "koreanName": "회오리고둥과(Pyramidellidae)",
+    "scientificName": "회오리고둥과(Pyramidellidae)",
+    "notes": "회오리고둥과(Pyramidellidae)"
+  },
+  {
+    "number": 413,
+    "koreanName": "굵은세로줄큰회오리고둥",
+    "scientificName": "Mormula philippiana"
+  },
+  {
+    "koreanName": "지렁이고둥과(Siliquariidae)",
+    "scientificName": "지렁이고둥과(Siliquariidae)",
+    "notes": "지렁이고둥과(Siliquariidae)"
+  },
+  {
+    "number": 414,
+    "koreanName": "자갈색지렁이고둥",
+    "scientificName": "Tenagodus armatus"
+  },
+  {
+    "koreanName": "나사고둥과(Turritellidae)",
+    "scientificName": "나사고둥과(Turritellidae)",
+    "notes": "나사고둥과(Turritellidae)"
+  },
+  {
+    "number": 415,
+    "koreanName": "남방나사고둥",
+    "scientificName": "Neohaustator tsushimaensis"
+  },
+  {
+    "number": 416,
+    "koreanName": "갈비큰나사고둥",
+    "scientificName": "Neohaustator fortilirata"
+  },
+  {
+    "koreanName": "군부과(Chitonidae)",
+    "scientificName": "군부과(Chitonidae)",
+    "notes": "군부과(Chitonidae)"
+  },
+  {
+    "number": 417,
+    "koreanName": "군부",
+    "scientificName": "Liolophura japonica"
+  },
+  {
+    "number": 418,
+    "koreanName": "비단군부",
+    "scientificName": "Onithochiton hirasei"
+  },
+  {
+    "koreanName": "연두군부과(Ischnochitonidae)",
+    "scientificName": "연두군부과(Ischnochitonidae)",
+    "notes": "연두군부과(Ischnochitonidae)"
+  },
+  {
+    "number": 419,
+    "koreanName": "줄군부",
+    "scientificName": "Lepidozona coreanica"
+  },
+  {
+    "koreanName": "따가리과(Mopaliidae)",
+    "scientificName": "따가리과(Mopaliidae)",
+    "notes": "따가리과(Mopaliidae)"
+  },
+  {
+    "number": 420,
+    "koreanName": "왕털군부",
+    "scientificName": "Amicula amiculata"
+  },
+  {
+    "number": 421,
+    "koreanName": "말군부",
+    "scientificName": "Cryptochiton stelleri"
+  },
+  {
+    "number": 422,
+    "koreanName": "따가리",
+    "scientificName": "Placiphorella stimpsoni"
+  },
+  {
+    "koreanName": "뿔조개과(Dentaliidae)",
+    "scientificName": "뿔조개과(Dentaliidae)",
+    "notes": "뿔조개과(Dentaliidae)"
+  },
+  {
+    "number": 423,
+    "koreanName": "뿔조개",
+    "scientificName": "Antalis weinkauffi"
+  },
+  {
+    "number": 424,
+    "koreanName": "여덟모뿔조개",
+    "scientificName": "Dentalium octangulatum"
+  },
+  {
+    "number": 425,
+    "koreanName": "쇠뿔조개",
+    "scientificName": "Pictodentalium vernedei"
+  },
+  {
+    "number": 426,
+    "koreanName": "세로잔줄뿔조개",
+    "scientificName": "Striodentalium rhabdotum"
+  },
+  {
+    "koreanName": "모귀뿔조개과(Entalinidae)",
+    "scientificName": "모귀뿔조개과(Entalinidae)",
+    "notes": "모귀뿔조개과(Entalinidae)"
+  },
+  {
+    "number": 427,
+    "koreanName": "여섯모뿔조개",
+    "scientificName": "Entalinopsis intercostata"
+  },
+  {
+    "number": 1,
+    "koreanName": "유럽추상노벌레",
+    "scientificName": "Metacalanus aurivilli"
+  },
+  {
+    "number": 2,
+    "koreanName": "이토곁다름노벌레",
+    "scientificName": "Paramisophria itoi"
+  },
+  {
+    "number": 3,
+    "koreanName": "한국곁다름노벌레",
+    "scientificName": "Paramisophria koreana"
+  },
+  {
+    "number": 4,
+    "koreanName": "신진곁다름노벌레",
+    "scientificName": "Paramisophria sinjinensis"
+  },
+  {
+    "number": 5,
+    "koreanName": "동방사스노벌레",
+    "scientificName": "Sarsarietellus orientalis"
+  },
+  {
+    "number": 6,
+    "koreanName": "키조개꽃조개살이",
+    "scientificName": "Anthessius atrinae"
+  },
+  {
+    "number": 7,
+    "koreanName": "돌기꽃조개살이",
+    "scientificName": "Anthessius kimjensis"
+  },
+  {
+    "number": 8,
+    "koreanName": "긴다리꽃조개살이",
+    "scientificName": "Anthessius longipedis"
+  },
+  {
+    "number": 9,
+    "koreanName": "멍게벌레",
+    "scientificName": "Ascidicola secundus"
+  },
+  {
+    "number": 10,
+    "koreanName": "어렝놀래기도둑노벌레",
+    "scientificName": "Orbitacolax pteragogi"
+  },
+  {
+    "number": 11,
+    "koreanName": "갈치눈도둑노벌레",
+    "scientificName": "Orbitacolax trichiuri"
+  },
+  {
+    "number": 12,
+    "koreanName": "붉돔눈도둑노벌레",
+    "scientificName": "Orbitacolax unguifer"
+  },
+  {
+    "number": 13,
+    "koreanName": "한국발톱벌레",
+    "scientificName": "Botryllophilus koreensis"
+  },
+  {
+    "number": 14,
+    "koreanName": "대한외장충",
+    "scientificName": "Haplostoma kimi"
+  },
+  {
+    "number": 15,
+    "koreanName": "개불노벌레",
+    "scientificName": "Echiuricopus aprilis"
+  },
+  {
+    "number": 16,
+    "koreanName": "날씬다리개불노벌레",
+    "scientificName": "Echiuricopus tenuipes"
+  },
+  {
+    "number": 17,
+    "koreanName": "동양별벌레이",
+    "scientificName": "Myzomolgus orientalis"
+  },
+  {
+    "number": 18,
+    "koreanName": "긴꼬리별벌레이",
+    "scientificName": "Myzomolgus tenuis"
+  },
+  {
+    "number": 19,
+    "koreanName": "돌맛조개이",
+    "scientificName": "Conchyliurus dispar"
+  },
+  {
+    "number": 20,
+    "koreanName": "서해조개이",
+    "scientificName": "Conchyliurus inchonensis"
+  },
+  {
+    "number": 21,
+    "koreanName": "잎검물벼룩",
+    "scientificName": "Foliomolgus cucullus"
+  },
+  {
+    "number": 22,
+    "koreanName": "남해검물벼룩",
+    "scientificName": "Hemadona clavicrura"
+  },
+  {
+    "number": 23,
+    "koreanName": "막검물벼룩붙이",
+    "scientificName": "Hemicyclops membranatus"
+  },
+  {
+    "number": 24,
+    "koreanName": "코검물벼룩붙이",
+    "scientificName": "Hemicyclops nasutus"
+  },
+  {
+    "number": 25,
+    "koreanName": "쏙벌레",
+    "scientificName": "Hemicyclops parilis"
+  },
+  {
+    "number": 26,
+    "koreanName": "돌검물벼룩붙이",
+    "scientificName": "Hemicyclops saxatilis"
+  },
+  {
+    "number": 27,
+    "koreanName": "납작검물벼룩붙이",
+    "scientificName": "Hemicyclops ventriplanus"
+  },
+  {
+    "number": 28,
+    "koreanName": "나도검물벼룩붙이",
+    "scientificName": "Hersiliodes exiguus"
+  },
+  {
+    "number": 29,
+    "koreanName": "세마디검물벼룩",
+    "scientificName": "Clausia antiqua"
+  },
+  {
+    "number": 30,
+    "koreanName": "두마디검물벼룩",
+    "scientificName": "Clausia lobata"
+  },
+  {
+    "number": 31,
+    "koreanName": "뿔검물벼룩",
+    "scientificName": "Likroclausia namhaensis"
+  },
+  {
+    "number": 32,
+    "koreanName": "넓적배검물벼룩",
+    "scientificName": "Rhodinicola laticauda"
+  },
+  {
+    "number": 33,
+    "koreanName": "두마디인도검물벼룩",
+    "scientificName": "Indoclausia bipartita"
+  },
+  {
+    "number": 34,
+    "koreanName": "빨판검물벼룩",
+    "scientificName": "Maxilliclausia propria"
+  },
+  {
+    "number": 35,
+    "koreanName": "매끈멍게장충",
+    "scientificName": "Enteropsis nudus"
+  },
+  {
+    "number": 36,
+    "koreanName": "털굽장충",
+    "scientificName": "Mychophilus capillatus"
+  },
+  {
+    "number": 37,
+    "koreanName": "큰털구멍벌레",
+    "scientificName": "Kelleria andamanensis"
+  },
+  {
+    "number": 38,
+    "koreanName": "항구구멍벌레",
+    "scientificName": "Kelleria portiviva"
+  },
+  {
+    "number": 39,
+    "koreanName": "열한가시구멍벌레",
+    "scientificName": "Kelleria undecidentata"
+  },
+  {
+    "number": 40,
+    "koreanName": "떠돌이구멍벌레",
+    "scientificName": "Kelleria vaga"
+  },
+  {
+    "number": 41,
+    "koreanName": "가시살갗살이",
+    "scientificName": "Dontimolgus brevicaudatus"
+  },
+  {
+    "number": 42,
+    "koreanName": "훈수허만속살이",
+    "scientificName": "Herrmannella hoonsooi"
+  },
+  {
+    "number": 43,
+    "koreanName": "맛조개허만속살이",
+    "scientificName": "Herrmannella soleni"
+  },
+  {
+    "number": 44,
+    "koreanName": "주머니살갗살이",
+    "scientificName": "Lichomolgus bullatus"
+  },
+  {
+    "number": 45,
+    "koreanName": "물렁살갗살이",
+    "scientificName": "Lichomolgus infirmus"
+  },
+  {
+    "number": 46,
+    "koreanName": "빗살갗살이",
+    "scientificName": "Lichomolgus pectinatus"
+  },
+  {
+    "number": 47,
+    "koreanName": "대합살이",
+    "scientificName": "Lichomolgus similis"
+  },
+  {
+    "number": 48,
+    "koreanName": "털담치속살이",
+    "scientificName": "Modiolicola avdeevi"
+  },
+  {
+    "number": 49,
+    "koreanName": "두줄살갗살이",
+    "scientificName": "Protomolgus duplex"
+  },
+  {
+    "number": 50,
+    "koreanName": "외줄살갗살이",
+    "scientificName": "Protomolgus singularis"
+  },
+  {
+    "number": 51,
+    "koreanName": "불가사리속살이",
+    "scientificName": "Synstellicola paracarens"
+  },
+  {
+    "number": 52,
+    "koreanName": "군체멍게살갗살이",
+    "scientificName": "Zygomolgus dentatus"
+  },
+  {
+    "number": 77,
+    "koreanName": "갑옷갯민숭달팽이살이",
+    "scientificName": "Doridicola portincola"
+  },
+  {
+    "number": 78,
+    "koreanName": "올빼미군소붙이살이",
+    "scientificName": "Doridicola virgatus"
+  },
+  {
+    "number": 79,
+    "koreanName": "개펄말미잘이",
+    "scientificName": "Lutumidomus tertius"
+  },
+  {
+    "number": 80,
+    "koreanName": "민다리뿔산호벌레",
+    "scientificName": "Paramolgus nudipes"
+  },
+  {
+    "number": 81,
+    "koreanName": "왕가슴말미잘이",
+    "scientificName": "Verutipes scutatus"
+  },
+  {
+    "number": 82,
+    "koreanName": "턱돌기벌레",
+    "scientificName": "Zamolgus cavernularius"
+  },
+  {
+    "number": 83,
+    "koreanName": "큰개펄말이잘이",
+    "scientificName": "Lutumidomus panikkari"
+  },
+  {
+    "number": 84,
+    "koreanName": "왜개펄말미잘이",
+    "scientificName": "Lutumidomus parvus"
+  },
+  {
+    "koreanName": "갯지렁이살이과(Sabelliphilidae)"
+  },
+  {
+    "number": 85,
+    "koreanName": "동양오가시갯지렁이살이",
+    "scientificName": "Eupolymniphilus orientalis"
+  },
+  {
+    "number": 86,
+    "koreanName": "갯지렁이집벌레",
+    "scientificName": "Myxomolgus invulgus"
+  },
+  {
+    "number": 87,
+    "koreanName": "유령갯지렁이벌레",
+    "scientificName": "Terebelliphilus simplex"
+  },
+  {
+    "koreanName": "개펄노벌레과(Synaptiphilidae)"
+  },
+  {
+    "number": 88,
+    "koreanName": "닻해삼속벌레",
+    "scientificName": "Enterophilus cercomegalus"
+  },
+  {
+    "number": 89,
+    "koreanName": "개불속살이",
+    "scientificName": "Goidelia japonica"
+  },
+  {
+    "number": 90,
+    "koreanName": "연두개불이",
+    "scientificName": "Goidelia pelliviva"
+  },
+  {
+    "number": 91,
+    "koreanName": "긴팔거미불가사리노벌레",
+    "scientificName": "Presynaptiphilus minutus"
+  },
+  {
+    "number": 92,
+    "koreanName": "거미불가사리노벌레",
+    "scientificName": "Presynaptiphilus paraminutus"
+  },
+  {
+    "number": 93,
+    "koreanName": "닻해삼노벌레",
+    "scientificName": "Synaptiphilus longicaudus"
+  },
+  {
+    "koreanName": "띠아가미이과(Taeniacanthidae)"
+  },
+  {
+    "number": 94,
+    "koreanName": "민부치띠아가미이",
+    "scientificName": "Taeniacanthus singularis"
+  },
+  {
+    "number": 95,
+    "koreanName": "개소겡띠아가미이",
+    "scientificName": "Suncheonacanthus luteus"
+  },
+  {
+    "number": 96,
+    "koreanName": "쥐치아가미벌레",
+    "scientificName": "Umazuracola geminus"
+  },
+  {
+    "koreanName": "맵시장수노벌레과(Ameiridae)"
+  },
+  {
+    "number": 97,
+    "koreanName": "수려장수노벌레",
+    "scientificName": "Nitokra koreanus"
+  },
+  {
+    "koreanName": "딱정장수노벌레과(Canthocamptidae)"
+  },
+  {
+    "number": 98,
+    "koreanName": "모래무지노벌레",
+    "scientificName": "Itunella arenaria"
+  },
+  {
+    "number": 99,
+    "koreanName": "두강모큰뿔장수노벌레",
+    "scientificName": "Mesochra bisetosa"
+  },
+  {
+    "koreanName": "뿔장수노벌레과(Cletodidae)"
+  },
+  {
+    "number": 100,
+    "koreanName": "민털센뿔장수노벌레",
+    "scientificName": "Strongylacron glabrum"
+  },
+  {
+    "koreanName": "발톱장수노벌레과(Dactylopusiidae)"
+  },
+  {
+    "number": 101,
+    "koreanName": "작은마디발톱장수노벌레",
+    "scientificName": "Dactylopusia pauciarticulata"
+  },
+  {
+    "number": 102,
+    "koreanName": "한국곁발톱장수노벌레",
+    "scientificName": "Paradactylopodia koreana"
+  },
+  {
+    "koreanName": "지렁이노벌레과(Darcythompsoniidae)"
+  },
+  {
+    "number": 103,
+    "koreanName": "태평실노벌레",
+    "scientificName": "Leptocaris trisetosus pacificus"
+  },
+  {
+    "koreanName": "가혹노벌레과(Laophontidae)"
+  },
+  {
+    "number": 104,
+    "koreanName": "해삼이",
+    "scientificName": "Microchelonia koreensis"
+  },
+  {
+    "koreanName": "부요정노벌레과(Parastenheliidae)"
+  },
+  {
+    "number": 105,
+    "koreanName": "배부요정노벌레",
+    "scientificName": "Parastenhelia pyriformis"
+  },
+  {
+    "koreanName": "갑옷장수노벌레과(Peltidiidae)"
+  },
+  {
+    "number": 106,
+    "koreanName": "우리비고노벌레",
+    "scientificName": "Alteuthoides affinis"
+  },
+  {
+    "number": 107,
+    "koreanName": "오가시갑옷장수노벌레",
+    "scientificName": "Peltidium quinquesetosum"
+  },
+  {
+    "koreanName": "딱정노벌레과(Porcellidiidae)"
+  },
+  {
+    "number": 108,
+    "koreanName": "두갈래딱정노벌레",
+    "scientificName": "Dilatatiocauda bipartita"
+  },
+  {
+    "number": 109,
+    "koreanName": "뾰족뿔딱정노벌레",
+    "scientificName": "Kensakia acuta"
+  },
+  {
+    "number": 110,
+    "koreanName": "닮은꼴딱정노벌레",
+    "scientificName": "Kioloaria similis"
+  },
+  {
+    "number": 111,
+    "koreanName": "짧은구멍딱정노벌레",
+    "scientificName": "Porcellidium brevicavum"
+  },
+  {
+    "number": 112,
+    "koreanName": "완도딱정벌레",
+    "scientificName": "Porcellidium wandoensis"
+  },
+  {
+    "number": 147,
+    "koreanName": "둥근이",
+    "scientificName": "Sphaeronella squamosa"
+  },
+  {
+    "number": 188,
+    "koreanName": "일본바다대벌레",
+    "scientificName": "Caprella japonica"
+  },
+  {
+    "number": 189,
+    "koreanName": "짧은마디더듬이바다대벌레",
+    "scientificName": "Caprella kominatoensis"
+  },
+  {
+    "number": 190,
+    "koreanName": "허리갈고리바다대벌레",
+    "scientificName": "Caprella kroyeri"
+  },
+  {
+    "number": 191,
+    "koreanName": "털더듬이바다대벌레",
+    "scientificName": "Caprella linearis"
+  },
+  {
+    "number": 192,
+    "koreanName": "긴마디더듬이바다대벌레",
+    "scientificName": "Caprella mixta"
+  },
+  {
+    "number": 193,
+    "koreanName": "긴팔바다대벌레",
+    "scientificName": "Caprella monoceros"
+  },
+  {
+    "number": 194,
+    "koreanName": "두드러기바다대벌레",
+    "scientificName": "Caprella multituberculum"
+  },
+  {
+    "number": 195,
+    "koreanName": "둥근아가미바다대벌레",
+    "scientificName": "Caprella penantis"
+  },
+  {
+    "number": 196,
+    "koreanName": "불꽃가시바다대벌레",
+    "scientificName": "Caprella polyacantha"
+  },
+  {
+    "number": 197,
+    "koreanName": "뾰족머리바다대벌레",
+    "scientificName": "Caprella scaura"
+  },
+  {
+    "number": 198,
+    "koreanName": "뾰족머리긴팔바다대벌레",
+    "scientificName": "Caprella simia"
+  },
+  {
+    "number": 199,
+    "koreanName": "민다리바다대벌레",
+    "scientificName": "Caprella simplex"
+  },
+  {
+    "number": 200,
+    "koreanName": "갈고리손바다대벌레",
+    "scientificName": "Caprella subinermis"
+  },
+  {
+    "number": 201,
+    "koreanName": "실바다대벌레",
+    "scientificName": "Caprella subtilis"
+  },
+  {
+    "number": 202,
+    "koreanName": "짧은팔바다대벌레",
+    "scientificName": "Caprella tsugarensis"
+  },
+  {
+    "number": 203,
+    "koreanName": "혹등바다대벌레",
+    "scientificName": "Caprella verrucosa"
+  },
+  {
+    "number": 204,
+    "koreanName": "짧은아가미다리바다대벌레",
+    "scientificName": "Monoliropus leeae"
+  },
+  {
+    "number": 205,
+    "koreanName": "돌기머리세아가미불구다리원시 바다대벌레",
+    "scientificName": "Perotripus koreanus"
+  },
+  {
+    "koreanName": "털손긴팔옆새우과(Scopelocheiridae)",
+    "scientificName": "털손긴팔옆새우과(Scopelocheiridae)"
+  },
+  {
+    "number": 206,
+    "koreanName": "털손긴팔옆새우",
+    "scientificName": "Aroui minusetosus"
+  },
+  {
+    "number": 206,
+    "koreanName": "해면살이옆새우과(Colomastigidae)",
+    "scientificName": "해면살이옆새우과(Colomastigidae)"
+  },
+  {
+    "number": 207,
+    "koreanName": "가시해면살이옆새우",
+    "scientificName": "Colomastix prionotos"
+  },
+  {
+    "number": 208,
+    "koreanName": "긴뿔옛뱀옆새우",
+    "scientificName": "Eocorophium longiconum"
+  },
+  {
+    "number": 209,
+    "koreanName": "한강뱀옆새우",
+    "scientificName": "Sinocorophium hangangense"
+  },
+  {
+    "koreanName": "붙은꼬리옆새우과(Dexaminidae)",
+    "scientificName": "붙은꼬리옆새우과(Dexaminidae)"
+  },
+  {
+    "number": 210,
+    "koreanName": "제주붙은꼬리옆새우",
+    "scientificName": "Guernea jejuensis"
+  },
+  {
+    "number": 211,
+    "koreanName": "남해붙은꼬리옆새우",
+    "scientificName": "Guernea namhaensis"
+  },
+  {
+    "number": 212,
+    "koreanName": "진도옆가시붙은꼬리옆새우",
+    "scientificName": "Paradexamine jindoensis"
+  },
+  {
+    "number": 213,
+    "koreanName": "뾰족꼬리발가락공생옆새우",
+    "scientificName": "Polycheria acercauda"
+  },
+  {
+    "koreanName": "모래옆새우과(Dogielinotidae)",
+    "scientificName": "모래옆새우과(Dogielinotidae)"
+  },
+  {
+    "number": 214,
+    "koreanName": "한꼬리모래옆새우",
+    "scientificName": "Haustorioides indivisus"
+  },
+  {
+    "number": 215,
+    "koreanName": "긴털모래옆새우",
+    "scientificName": "Haustorioides koreanus"
+  },
+  {
+    "number": 216,
+    "koreanName": "짧은채찍모래옆새우",
+    "scientificName": "Haustorioides latipalpus"
+  },
+  {
+    "number": 217,
+    "koreanName": "다도해모래옆새우",
+    "scientificName": "Haustorioides nesogenes"
+  },
+  {
+    "number": 217,
+    "koreanName": "Eusiridae"
+  },
+  {
+    "number": 218,
+    "koreanName": "부푼손가락바닥옆새우",
+    "scientificName": "Eusirus bulbodigitus"
+  },
+  {
+    "number": 218,
+    "koreanName": "모래무지옆새우과(Haustoriidae)",
+    "scientificName": "모래무지옆새우과(Haustoriidae)"
+  },
+  {
+    "number": 219,
+    "koreanName": "긴발가락모래무지옆새우",
+    "scientificName": "Eohaustorius longidactylus"
+  },
+  {
+    "number": 220,
+    "koreanName": "털보모래무지옆새우",
+    "scientificName": "Eohaustorius setulosus"
+  },
+  {
+    "number": 221,
+    "koreanName": "가시발모래무지옆새우",
+    "scientificName": "Eohaustorius spinigerus"
+  },
+  {
+    "number": 222,
+    "koreanName": "긴가시모래무지옆새우",
+    "scientificName": "Eohaustorius stocki"
+  },
+  {
+    "koreanName": "해조숨이옆새우과(Hyalidae)"
+  },
+  {
+    "number": 223,
+    "koreanName": "오목손해조숨이옆새우",
+    "scientificName": "Protohyale (Boreohyale) kajiharai"
+  },
+  {
+    "number": 224,
+    "koreanName": "혹등손해조숨이옆새우",
+    "scientificName": "Protohyale (Boreohyale) latimana"
+  },
+  {
+    "number": 225,
+    "koreanName": "큰눈해조숨이옆새우",
+    "scientificName": "Protohyale (Boreohyale) magnaocularis"
+  },
+  {
+    "number": 226,
+    "koreanName": "꼬마채찍해조숨이옆새우",
+    "scientificName": "Protohyale (Boreohyale) plumila"
+  },
+  {
+    "number": 227,
+    "koreanName": "세모손해조숨이옆새우",
+    "scientificName": "Protohyale (Boreohyale) triangulata"
+  },
+  {
+    "number": 228,
+    "koreanName": "털채찍해조숨이옆새우",
+    "scientificName": "Ptilohyale bisaeta"
+  },
+  {
+    "number": 229,
+    "koreanName": "긴다리해조숨이옆새우",
+    "scientificName": "Ptilohyale barbicornis"
+  },
+  {
+    "number": 230,
+    "koreanName": "짧은다리해조숨이옆새우",
+    "scientificName": "Ptilohyale brevicrus"
+  },
+  {
+    "koreanName": "육질꼬리옆새우붙이과(Ischyroceridae)",
+    "scientificName": "육질꼬리옆새우붙이과(Ischyroceridae)"
+  },
+  {
+    "number": 231,
+    "koreanName": "긴목육질꼬리옆새우붙이",
+    "scientificName": "Cerapus longicervicum"
+  },
+  {
+    "number": 232,
+    "koreanName": "가시손육질꼬리옆새우붙이",
+    "scientificName": "Ventojassa dentipalma"
+  },
+  {
+    "koreanName": "공생옆새우과(Leucothoidae)"
+  },
+  {
+    "number": 233,
+    "koreanName": "곰보병신옆새우",
+    "scientificName": "Paranamixis denticulus"
+  },
+  {
+    "koreanName": "릴예보옆새우과(Liljeborgiidae)"
+  },
+  {
+    "number": 234,
+    "koreanName": "황해릴예보옆새우",
+    "scientificName": "Liljeborgia hwanghaensis"
+  },
+  {
+    "koreanName": "긴팔옆새우과(Lysianassidae)"
+  },
+  {
+    "number": 235,
+    "koreanName": "짧은가시멜리타옆새우",
+    "scientificName": "Orientomaera brevispina"
+  },
+  {
+    "number": 236,
+    "koreanName": "통영긴팔옆새우",
+    "scientificName": "Socarnes tongyeongensis"
+  },
+  {
+    "number": 237,
+    "koreanName": "북방개긴팔옆새우",
+    "scientificName": "Pseudorchomene boreoplebs"
+  },
+  {
+    "koreanName": "마에라옆새우과(Maeridae)"
+  },
+  {
+    "number": 238,
+    "koreanName": "가시옷멜리타옆새우",
+    "scientificName": "Ceradocus (Denticeradocus) koreanus"
+  },
+  {
+    "number": 239,
+    "koreanName": "한국멜리타옆새우",
+    "scientificName": "Elasmopus koreanus"
+  },
+  {
+    "koreanName": "멜리타옆새우과(Melitidae)"
+  },
+  {
+    "number": 240,
+    "koreanName": "안면멜리타옆새우",
+    "scientificName": "Melita anmyeonensis"
+  },
+  {
+    "koreanName": "누아누옆새우과(Nuuanuidae)"
+  },
+  {
+    "number": 241,
+    "koreanName": "가는채찍옆새우",
+    "scientificName": "Nanopalpus holocaudatus"
+  },
+  {
+    "number": 242,
+    "koreanName": "큰손가락누아눈옆새우",
+    "scientificName": "Nuuanu paracyclodactyla"
+  },
+  {
+    "koreanName": "붙은눈옆새우과(Oedicerotidae)"
+  },
+  {
+    "number": 243,
+    "koreanName": "납작뿔붙은눈옆새우",
+    "scientificName": "Eochelidium carinorostrum"
+  },
+  {
+    "number": 244,
+    "koreanName": "남해붙은눈옆새우",
+    "scientificName": "Imbachoculodes namhaensis"
+  },
+  {
+    "number": 245,
+    "koreanName": "가시다리붙은눈옆새우",
+    "scientificName": "Monoculodes dentimanus"
+  },
+  {
+    "number": 246,
+    "koreanName": "뾰족뿔붙은눈옆새우",
+    "scientificName": "Monoculodes koreanus"
+  },
+  {
+    "number": 247,
+    "koreanName": "무딘뿔붙은눈옆새우",
+    "scientificName": "Monoculodes muwoni"
+  },
+  {
+    "number": 248,
+    "koreanName": "한국붙은눈옆새우",
+    "scientificName": "Orthomanus koreanus"
+  },
+  {
+    "number": 249,
+    "koreanName": "둥근꼬리붙은눈옆새우",
+    "scientificName": "Perioculodes seohae"
+  },
+  {
+    "number": 250,
+    "koreanName": "황해붙은눈옆새우",
+    "scientificName": "Sinoediceros hwanghaensis"
+  },
+  {
+    "number": 251,
+    "koreanName": "세주머니붙은눈옆새우",
+    "scientificName": "Synchelidium trioostegitum"
+  },
+  {
+    "number": 252,
+    "koreanName": "굳은이붙은눈옆새우",
+    "scientificName": "Chitonomandibulum emargicoxa"
+  },
+  {
+    "koreanName": "꼬리다리옆새우과(Photidae)"
+  },
+  {
+    "number": 253,
+    "koreanName": "큰손짧은부채찍옆새우",
+    "scientificName": "Podoceropsis clavapes"
+  },
+  {
+    "koreanName": "긴뿔옆새우과(Phoxocephalidae)",
+    "scientificName": "긴뿔옆새우과(Phoxocephalidae)"
+  },
+  {
+    "number": 254,
+    "koreanName": "민가시긴뿔옆새우",
+    "scientificName": "Grandifoxus bangpoensis"
+  },
+  {
+    "number": 255,
+    "koreanName": "네가시긴뿔옆새우",
+    "scientificName": "Grandifoxus cuspis"
+  },
+  {
+    "number": 256,
+    "koreanName": "두가시긴뿔옆새우",
+    "scientificName": "Grandifoxus malipoensis"
+  },
+  {
+    "number": 257,
+    "koreanName": "세가시긴뿔옆새우",
+    "scientificName": "Mandibulophoxus hongae"
+  },
+  {
+    "number": 258,
+    "koreanName": "일곱가시긴뿔옆새우",
+    "scientificName": "Mandibulophoxus mai"
+  },
+  {
+    "koreanName": "긴배옆새우과(Podoceridae)"
+  },
+  {
+    "number": 259,
+    "koreanName": "등뿔긴배옆새우",
+    "scientificName": "Podocerus hoonsooi"
+  },
+  {
+    "number": 260,
+    "koreanName": "가시손긴배옆새우",
+    "scientificName": "Podocerus ulreungensis"
+  },
+  {
+    "koreanName": "Pontogeneiidae"
+  },
+  {
+    "number": 261,
+    "koreanName": "톱니자락짧은채찍옆새우",
+    "scientificName": "Paramoera dentipleurae"
+  },
+  {
+    "number": 262,
+    "koreanName": "한국짧은채찍옆새우",
+    "scientificName": "Paramoera koreana"
+  },
+  {
+    "koreanName": "도약옆새우과(Talitridae)"
+  },
+  {
+    "number": 263,
+    "koreanName": "털발아시아도약옆새우",
+    "scientificName": "Pyatakovestia gageoensis"
+  },
+  {
+    "number": 264,
+    "koreanName": "가는몸도약옆새우",
+    "scientificName": "Platorchestia munmui"
+  },
+  {
+    "number": 265,
+    "koreanName": "긴꼬리도약옆새우",
+    "scientificName": "Trinorchestia longiramus"
+  },
+  {
+    "number": 266,
+    "koreanName": "유사태평양도약옆새우",
+    "scientificName": "Platorchestia parapacifica"
+  },
+  {
+    "koreanName": "모래무지옆새우사촌과(Urothoidae)"
+  },
+  {
+    "number": 267,
+    "koreanName": "볼록손모래무지옆새우사촌",
+    "scientificName": "Urothoe convexa"
+  },
+  {
+    "koreanName": "긴꼬리올챙이새우과(Diastylidae)"
+  },
+  {
+    "number": 268,
+    "koreanName": "민긴꼬리올챙이새우",
+    "scientificName": "Diastylis inplicata"
+  },
+  {
+    "number": 269,
+    "koreanName": "털보긴꼬리올챙이새우",
+    "scientificName": "Diastylis koreana"
+  },
+  {
+    "number": 270,
+    "koreanName": "가슴줄긴꼬리올챙이새우",
+    "scientificName": "Diastylis paratricinta"
+  },
+  {
+    "number": 271,
+    "koreanName": "짧은주름이형올챙이새우",
+    "scientificName": "Dimorphostylis breviplicata"
+  },
+  {
+    "number": 272,
+    "koreanName": "꼬리작은가시이형올챙이새우",
+    "scientificName": "Dimorphostylis namhaedoensis"
+  },
+  {
+    "number": 273,
+    "koreanName": "큰이형올챙이새우",
+    "scientificName": "Dimorphostylis acroplicata"
+  },
+  {
+    "number": 274,
+    "koreanName": "보통이형올챙이새우",
+    "scientificName": "Dimorphostylis asiatica"
+  },
+  {
+    "number": 275,
+    "koreanName": "털보이형올챙이새우",
+    "scientificName": "Dimorphostylis echinata"
+  },
+  {
+    "number": 276,
+    "koreanName": "꼬리긴가시이형올챙이새우",
+    "scientificName": "Dimorphostylis hirsuta"
+  },
+  {
+    "number": 277,
+    "koreanName": "긴꼬리이형올챙이새우",
+    "scientificName": "Dimorphostylis longicauda"
+  },
+  {
+    "number": 278,
+    "koreanName": "세주름이형올챙이새우",
+    "scientificName": "Dimorphostylis manazuruensis"
+  },
+  {
+    "number": 279,
+    "koreanName": "벨리다이형올챙이새우",
+    "scientificName": "Dimorphostylis valida"
+  },
+  {
+    "koreanName": "꼬마올챙이새우과(Nannastacidae)"
+  },
+  {
+    "number": 280,
+    "koreanName": "매끈등옆올챙이새우",
+    "scientificName": "Cumella levitergus"
+  },
+  {
+    "koreanName": "딱총새우과(Alpheidae)"
+  },
+  {
+    "number": 281,
+    "koreanName": "옴발딱총새우",
+    "scientificName": "Betaeus granulimanus"
+  },
+  {
+    "number": 282,
+    "koreanName": "가는손가락딱총새우",
+    "scientificName": "Salmoneus gracilipes"
+  },
+  {
+    "number": 283,
+    "koreanName": "큰발톱세이마뿔딱총새우",
+    "scientificName": "Synalpheus neomeris"
+  },
+  {
+    "koreanName": "가재아재비과(Axiidae)"
+  },
+  {
+    "number": 284,
+    "koreanName": "가재아재비",
+    "scientificName": "Allaxius princeps"
+  },
+  {
+    "koreanName": "게가재과(Blepharipodidae)"
+  },
+  {
+    "number": 285,
+    "koreanName": "게가재",
+    "scientificName": "Blepharipoda liberata"
+  },
+  {
+    "number": 286,
+    "koreanName": "북방게가재",
+    "scientificName": "Lophomastix japonica"
+  },
+  {
+    "koreanName": "만두게과(Calappidae)"
+  },
+  {
+    "number": 287,
+    "koreanName": "톱만두게",
+    "scientificName": "Calappa clypeata"
+  },
+  {
+    "number": 288,
+    "koreanName": "범무늬만두게",
+    "scientificName": "Calappa lophos"
+  },
+  {
+    "number": 289,
+    "koreanName": "안경만두게",
+    "scientificName": "Calappa philargius"
+  },
+  {
+    "number": 290,
+    "koreanName": "세가시금게붙이",
+    "scientificName": "Mursia trispinosa"
+  },
+  {
+    "koreanName": "여섯니세스랑게과(Camptandriidae)"
+  },
+  {
+    "number": 291,
+    "koreanName": "세스랑게",
+    "scientificName": "Cleistostoma dilatatum"
+  },
+  {
+    "koreanName": "새우아재비과(Chirostylidae)"
+  },
+  {
+    "number": 292,
+    "koreanName": "제주새우아재비",
+    "scientificName": "Uroptychus zezuensis"
+  },
+  {
+    "koreanName": "꼬마조개치레과(Cyclodorippidae)",
+    "scientificName": "꼬마조개치레과(Cyclodorippidae)",
+    "notes": "꼬마조개치레과(Cyclodorippidae)"
+  },
+  {
+    "number": 293,
+    "koreanName": "꼬마조개치레",
+    "scientificName": "Tymolus japonicus"
+  },
+  {
+    "koreanName": "넓적왼손집게과(Diogenidae)"
+  },
+  {
+    "number": 294,
+    "koreanName": "청색가로가위집게",
+    "scientificName": "Clibanarius virescens"
+  },
+  {
+    "number": 295,
+    "koreanName": "털줄왼손집게",
+    "scientificName": "Dardanus arrosor"
+  },
+  {
+    "number": 296,
+    "koreanName": "벽돌길왼손집게",
+    "scientificName": "Dardanus crassimanus"
+  },
+  {
+    "number": 297,
+    "koreanName": "두드러기왼손집게",
+    "scientificName": "Dardanus impressus"
+  },
+  {
+    "number": 298,
+    "koreanName": "넓적왼손집게",
+    "scientificName": "Diogenes edwardsii"
+  },
+  {
+    "koreanName": "콩게과(Dotillidae)"
+  },
+  {
+    "number": 299,
+    "koreanName": "펄콩게",
+    "scientificName": "Ilyoplax deschampsi"
+  },
+  {
+    "number": 300,
+    "koreanName": "발콩게",
+    "scientificName": "Scopimera longidactyla"
+  },
+  {
+    "koreanName": "해면치레과(Dromiidae)"
+  },
+  {
+    "number": 301,
+    "koreanName": "갯가해면치레",
+    "scientificName": "Cryptodromia tumida"
+  },
+  {
+    "number": 302,
+    "koreanName": "털보해면치레",
+    "scientificName": "Lewindromia unidentata"
+  },
+  {
+    "number": 303,
+    "koreanName": "해면치레",
+    "scientificName": "Lauridromia dehaani"
+  },
+  {
+    "number": 304,
+    "koreanName": "갯솜묻히",
+    "scientificName": "Paradromia japonica"
+  },
+  {
+    "koreanName": "뿔물맞이게과(Epialtidae)"
+  },
+  {
+    "number": 305,
+    "koreanName": "외뿔게",
+    "scientificName": "Huenia heraldica"
+  },
+  {
+    "number": 306,
+    "koreanName": "뿔게",
+    "scientificName": "Hyastenus diacanthus"
+  },
+  {
+    "number": 307,
+    "koreanName": "어리물맞이게",
+    "scientificName": "Pisoides bidentatus"
+  },
+  {
+    "number": 308,
+    "koreanName": "세모뿔게",
+    "scientificName": "Oxypleurodon stimpsoni"
+  },
+  {
+    "koreanName": "원숭이게과(Goneplacidae)"
+  },
+  {
+    "number": 309,
+    "koreanName": "털보원숭이게",
+    "scientificName": "Entricoplax vestita"
+  },
+  {
+    "koreanName": "여섯발게과(Hexapodidae)"
+  },
+  {
+    "number": 310,
+    "koreanName": "여섯발게",
+    "scientificName": "Mariaplax anfracta"
+  },
+  {
+    "koreanName": "왕부채게과(Hypothalassiidae)"
+  },
+  {
+    "number": 311,
+    "koreanName": "왕부채게",
+    "scientificName": "Hypothalassia armata"
+  },
+  {
+    "koreanName": "거미다리게과(Inachidae)"
+  },
+  {
+    "number": 312,
+    "koreanName": "매끈콩알게",
+    "scientificName": "Litosus sexspinosus"
+  },
+  {
+    "number": 313,
+    "koreanName": "콩알게",
+    "scientificName": "Paratymolus pubescens"
+  },
+  {
+    "koreanName": "사슴게과(Latreilliidae)"
+  },
+  {
+    "number": 314,
+    "koreanName": "사슴게",
+    "scientificName": "Eplumula phalangium"
+  },
+  {
+    "number": 315,
+    "koreanName": "얼룩다리사슴게",
+    "scientificName": "Latreillia valida"
+  },
+  {
+    "koreanName": "밤게과(Leucosiidae)"
+  },
+  {
+    "number": 316,
+    "koreanName": "가시투성밤게",
+    "scientificName": "Arcania globata"
+  },
+  {
+    "number": 317,
+    "koreanName": "둥근무늬밤게",
+    "scientificName": "Euclosiana obtusifrons"
+  },
+  {
+    "number": 318,
+    "koreanName": "긴이마밤게",
+    "scientificName": "Leucosia anatum"
+  },
+  {
+    "number": 319,
+    "koreanName": "마름모밤게",
+    "scientificName": "Lyphira heterograna"
+  },
+  {
+    "number": 320,
+    "koreanName": "세모밤게",
+    "scientificName": "Merocryptus lambriformis"
+  },
+  {
+    "number": 321,
+    "koreanName": "두드러기밤게",
+    "scientificName": "Philyra kanekoi"
+  },
+  {
+    "number": 322,
+    "koreanName": "납작손밤게",
+    "scientificName": "Philyra syndactyla"
+  },
+  {
+    "number": 323,
+    "koreanName": "붉은점밤게",
+    "scientificName": "Urnalana haematosticta"
+  },
+  {
+    "koreanName": "왕게과(Lithodidae)"
+  },
+  {
+    "number": 324,
+    "koreanName": "날개어리게",
+    "scientificName": "Cryptolithodes expansus"
+  },
+  {
+    "number": 325,
+    "koreanName": "조각어리게",
+    "scientificName": "Sculptolithodes derjugini"
+  },
+  {
+    "koreanName": "줄무늬꼬마새우과(Lysmatidae)"
+  },
+  {
+    "number": 326,
+    "koreanName": "예쁜이줄무늬꼬마새우",
+    "scientificName": "Lysmata amboinensis"
+  },
+  {
+    "koreanName": "칠게과(Macrophthalmidae)"
+  },
+  {
+    "number": 327,
+    "koreanName": "높은등옆길게",
+    "scientificName": "Tritodynamia horvathi"
+  },
+  {
+    "koreanName": "물맞이게과(Majidae)"
+  },
+  {
+    "number": 328,
+    "koreanName": "뭉툭가시뿔게",
+    "scientificName": "Prismatopus longispinus"
+  },
+  {
+    "koreanName": "금게과(Matutidae)"
+  },
+  {
+    "number": 329,
+    "koreanName": "그물무늬금게",
+    "scientificName": "Matuta planipes"
+  },
+  {
+    "number": 330,
+    "koreanName": "금게",
+    "scientificName": "Matuta victor"
+  },
+  {
+    "koreanName": "비단부채게과(Menippidae)"
+  },
+  {
+    "number": 331,
+    "koreanName": "비단부채게",
+    "scientificName": "Sphaerozius nitidus"
+  },
+  {
+    "koreanName": "바늘이마새우붙이과(Munididae)"
+  },
+  {
+    "number": 332,
+    "koreanName": "짧은바늘이마새우붙이",
+    "scientificName": "Bathymunida brevirostris"
+  },
+  {
+    "number": 333,
+    "koreanName": "큰손바늘이마새우붙이",
+    "scientificName": "Munida caesura"
+  },
+  {
+    "number": 334,
+    "koreanName": "바늘이마새우붙이",
+    "scientificName": "Munida japonica"
+  },
+  {
+    "number": 335,
+    "koreanName": "주름바늘이마새우붙이",
+    "scientificName": "Munida pherusa"
+  },
+  {
+    "number": 336,
+    "koreanName": "가시마디새우붙이",
+    "scientificName": "Raymunida formosanus"
+  },
+  {
+    "number": 337,
+    "koreanName": "세로줄가시마디새우붙이",
+    "scientificName": "Raymunida lineata"
+  },
+  {
+    "koreanName": "달랑게과(Ocypodidae)"
+  },
+  {
+    "number": 338,
+    "koreanName": "하모달랑게",
+    "scientificName": "Ocypode cordimana"
+  },
+  {
+    "koreanName": "긴집게발게과(Oregoniidae)"
+  },
+  {
+    "number": 339,
+    "koreanName": "두꺼비게",
+    "scientificName": "Hyas coarctatus"
+  },
+  {
+    "number": 340,
+    "koreanName": "바이올린두꺼비게",
+    "scientificName": "Hyas alutaceus"
+  },
+  {
+    "koreanName": "집게과(Paguridae)"
+  },
+  {
+    "number": 341,
+    "koreanName": "대롱집게",
+    "scientificName": "Discorsopagurus maclaughlinae"
+  },
+  {
+    "number": 342,
+    "koreanName": "작은배참집게",
+    "scientificName": "Labidochirus anomalus"
+  },
+  {
+    "number": 343,
+    "koreanName": "제집참집게",
+    "scientificName": "Pagurus constans"
+  },
+  {
+    "number": 344,
+    "koreanName": "붉은눈자루참집게",
+    "scientificName": "Pagurus japonicus"
+  },
+  {
+    "number": 345,
+    "koreanName": "긴다리참집게",
+    "scientificName": "Pagurus middendorffii"
+  },
+  {
+    "number": 346,
+    "koreanName": "세모손참집게",
+    "scientificName": "Pagurus trigonocheirus"
+  },
+  {
+    "koreanName": "징거미새우과(Palaemonidae)"
+  },
+  {
+    "number": 347,
+    "koreanName": "예쁜점유령새우",
+    "scientificName": "Actinimenes ornatus"
+  },
+  {
+    "number": 348,
+    "koreanName": "큰다리유령새우",
+    "scientificName": "Cuapetes grandis"
+  },
+  {
+    "number": 349,
+    "koreanName": "예쁜이해면속살이새우",
+    "scientificName": "Periclimenaeus gorgonidarum"
+  },
+  {
+    "number": 350,
+    "koreanName": "꼬마발톱새우",
+    "scientificName": "Onycocaris callyspongiae"
+  },
+  {
+    "koreanName": "애기털보부채게과(Pilumnidae)"
+  },
+  {
+    "number": 351,
+    "koreanName": "콩알부채게",
+    "scientificName": "Actumnus marissinicus"
+  },
+  {
+    "number": 352,
+    "koreanName": "갯고사리게",
+    "scientificName": "Harrovia elegans"
+  },
+  {
+    "number": 353,
+    "koreanName": "깃갯고사리게",
+    "scientificName": "Harrovia japonica"
+  },
+  {
+    "number": 354,
+    "koreanName": "털보부채게",
+    "scientificName": "Heteropilumnus ciliatus"
+  },
+  {
+    "number": 355,
+    "koreanName": "민이마부채게",
+    "scientificName": "Neoactumnus convexus"
+  },
+  {
+    "number": 356,
+    "koreanName": "두드러기네톱니부채게",
+    "scientificName": "Pilumnopeus makianus"
+  },
+  {
+    "number": 357,
+    "koreanName": "긴다리털보부채게",
+    "scientificName": "Pilumnus longicornis"
+  },
+  {
+    "number": 358,
+    "koreanName": "긴발둥글게",
+    "scientificName": "Zehntneriana amakusae"
+  },
+  {
+    "number": 359,
+    "koreanName": "융단속살이게",
+    "scientificName": "Pinnaxodes major"
+  },
+  {
+    "number": 360,
+    "koreanName": "흰해삼속살이게",
+    "scientificName": "Pinnixa tumida"
+  },
+  {
+    "number": 361,
+    "koreanName": "섭속살이게",
+    "scientificName": "Pinnotheres pholadis"
+  },
+  {
+    "number": 362,
+    "koreanName": "임포옆길게",
+    "scientificName": "Sakaina koreensis"
+  },
+  {
+    "koreanName": "게붙이과(Porcellanidae)"
+  },
+  {
+    "number": 363,
+    "koreanName": "가시게붙이",
+    "scientificName": "Enosteoides ornatus"
+  },
+  {
+    "number": 364,
+    "koreanName": "산호게붙이",
+    "scientificName": "Lissoporcellana nakasonei"
+  },
+  {
+    "koreanName": "꽃게과(Portunidae)"
+  },
+  {
+    "number": 365,
+    "koreanName": "두드러기꽃게",
+    "scientificName": "Monomia gladiator"
+  },
+  {
+    "koreanName": "닭게과(Raninidae)"
+  },
+  {
+    "number": 366,
+    "koreanName": "비파게",
+    "scientificName": "Lyreidus stenops"
+  },
+  {
+    "number": 367,
+    "koreanName": "닭게",
+    "scientificName": "Ranina ranina"
+  },
+  {
+    "koreanName": "매미새우과(Scyllaridae)"
+  },
+  {
+    "number": 368,
+    "koreanName": "매미새우",
+    "scientificName": "Scyllarides haanii"
+  },
+  {
+    "koreanName": "사각게과(Sesarmidae)"
+  },
+  {
+    "number": 369,
+    "koreanName": "꼬마사각게",
+    "scientificName": "Nanosesarma minutum"
+  },
+  {
+    "number": 370,
+    "koreanName": "가지게",
+    "scientificName": "Parasesarma plicatum"
+  },
+  {
+    "number": 371,
+    "koreanName": "붉은발사각게",
+    "scientificName": "Parasesarma tripectinis"
+  },
+  {
+    "koreanName": "해로새우과(Spongicolidae)"
+  },
+  {
+    "number": 372,
+    "koreanName": "해로새우",
+    "scientificName": "Spongicola venustus"
+  },
+  {
+    "koreanName": "청소새우과(Stenopodidae)"
+  },
+  {
+    "number": 373,
+    "koreanName": "청소새우",
+    "scientificName": "Stenopus hispidus"
+  },
+  {
+    "koreanName": "토르꼬마새우과(Thoridae)"
+  },
+  {
+    "number": 374,
+    "koreanName": "톱등큰꼬마새우",
+    "scientificName": "Spirontocaris spinus"
+  },
+  {
+    "koreanName": "뿔밤송이게과(Trichopeltariidae)"
+  },
+  {
+    "number": 375,
+    "koreanName": "뿔밤송이게",
+    "scientificName": "Trichopeltarion balssi"
+  },
+  {
+    "koreanName": "참게과(Varunidae)"
+  },
+  {
+    "number": 376,
+    "koreanName": "애기비단게",
+    "scientificName": "Acmaeopleura parvula"
+  },
+  {
+    "number": 377,
+    "koreanName": "비단게",
+    "scientificName": "Cyclograpsus intermedius"
+  },
+  {
+    "number": 378,
+    "koreanName": "긴종아리풀게",
+    "scientificName": "Hemigrapsus longitarsis"
+  },
+  {
+    "koreanName": "부채게과(Xanthidae)"
+  },
+  {
+    "number": 379,
+    "koreanName": "매끈이송편게",
+    "scientificName": "Atergatis floridus"
+  },
+  {
+    "number": 380,
+    "koreanName": "반구부채게",
+    "scientificName": "Banareia subglobosa"
+  },
+  {
+    "number": 381,
+    "koreanName": "산호숨이부채게",
+    "scientificName": "Calvactaea tumida"
+  },
+  {
+    "number": 382,
+    "koreanName": "두드러기부채게",
+    "scientificName": "Medaeops granulosus"
+  },
+  {
+    "number": 383,
+    "koreanName": "꼬마부채게",
+    "scientificName": "Nanocassiope granulipes"
+  },
+  {
+    "number": 384,
+    "koreanName": "꼬마매끈이송편게",
+    "scientificName": "Neoliomera insularis"
+  },
+  {
+    "number": 385,
+    "koreanName": "줄무늬부채게",
+    "scientificName": "Neoxanthops lineatus"
+  },
+  {
+    "number": 386,
+    "koreanName": "접시부채게",
+    "scientificName": "Palapedia integra"
+  },
+  {
+    "koreanName": "마디벌레과(Anthuridae)"
+  },
+  {
+    "number": 388,
+    "koreanName": "한국길쭉마디벌레",
+    "scientificName": "Apanthura koreaensis"
+  },
+  {
+    "number": 389,
+    "koreanName": "한국무목마디벌레",
+    "scientificName": "Caenanthura koreana"
+  },
+  {
+    "koreanName": "기린벌레과(Arcturidae)"
+  },
+  {
+    "number": 390,
+    "koreanName": "톱니기린벌레",
+    "scientificName": "Arcturina serrulatus"
+  },
+  {
+    "koreanName": "모래무지벌레과(Cirolanidae)"
+  },
+  {
+    "number": 391,
+    "koreanName": "얼룩모래무지벌레",
+    "scientificName": "Cirolana koreana"
+  },
+  {
+    "koreanName": "주걱벌레붙이과(Holognathidae)"
+  },
+  {
+    "number": 392,
+    "koreanName": "민꼬리주걱벌레붙이",
+    "scientificName": "Cleantioides emarginata"
+  },
+  {
+    "number": 393,
+    "koreanName": "털보주걱벌레붙이",
+    "scientificName": "Cleantioides poorei"
+  },
+  {
+    "koreanName": "주걱벌레과(Idoteidae)"
+  },
+  {
+    "number": 394,
+    "koreanName": "남해한국주걱벌레",
+    "scientificName": "Koridotea hoonsooi"
+  },
+  {
+    "number": 395,
+    "koreanName": "하나혹둥근주걱벌레",
+    "scientificName": "Synidotea wonkimi"
+  },
+  {
+    "koreanName": "물좀벌레과(Janiridae)"
+  },
+  {
+    "number": 396,
+    "koreanName": "둥근꼬리갯가좀",
+    "scientificName": "Ianiropsis koreaensis"
+  },
+  {
+    "koreanName": "잔벌레과(Sphaeromatidae)"
+  },
+  {
+    "number": 397,
+    "koreanName": "제주잔벌레",
+    "scientificName": "Gnorimosphaeroma chejuense"
+  },
+  {
+    "koreanName": "Nebaliidae"
+  },
+  {
+    "number": 398,
+    "koreanName": "한국잎새우",
+    "scientificName": "Nebalia koreana"
+  },
+  {
+    "number": 399,
+    "koreanName": "짧은더듬이잎새우",
+    "scientificName": "Nebalia pseudotroncosoi"
+  },
+  {
+    "number": 400,
+    "koreanName": "짧은꼬리잎새우",
+    "scientificName": "Nebalia dolsandoensis"
+  },
+  {
+    "koreanName": "긴가슴다리잎새우과(Paranebaliidae)"
+  },
+  {
+    "number": 401,
+    "koreanName": "가시눈잎새우",
+    "scientificName": "Paranebalia longipes"
+  },
+  {
+    "koreanName": "혹돌기갯가재과(Gonodactylidae)"
+  },
+  {
+    "number": 402,
+    "koreanName": "혹돌기갯가재",
+    "scientificName": "Gonodactylaceus falcatus"
+  },
+  {
+    "koreanName": "돌기갯가재과(Parasquillidae)"
+  },
+  {
+    "number": 403,
+    "koreanName": "다섯돌기갯가재",
+    "scientificName": "Faughnia formosae"
+  },
+  {
+    "koreanName": "가시꼬리갯가재과(Protosquillidae)"
+  },
+  {
+    "number": 404,
+    "koreanName": "가시꼬리갯가재",
+    "scientificName": "Chorisquilla orientalis"
+  },
+  {
+    "koreanName": "갯가재과(Squillidae)"
+  },
+  {
+    "number": 405,
+    "koreanName": "사니갯가재",
+    "scientificName": "Squilloides leptosquilla"
+  },
+  {
+    "koreanName": "가위갯가재과(Takuidae)"
+  },
+  {
+    "number": 406,
+    "koreanName": "가위갯가재",
+    "scientificName": "Taku spinosocarinatus"
+  },
+  {
+    "koreanName": "Tanaididae"
+  },
+  {
+    "koreanName": "조개삿갓붙이과(Heteralepadidae)"
+  },
+  {
+    "koreanName": "대한부처손"
+  },
+  {
+    "koreanName": "바다맨드라미속살이"
+  },
+  {
+    "koreanName": "따개비과(Balanidae)"
+  },
+  {
+    "koreanName": "제주해면따개비"
+  },
+  {
+    "koreanName": "돌기해면따개비"
+  },
+  {
+    "koreanName": "털해면따개비"
+  },
+  {
+    "koreanName": "막따개비"
+  },
+  {
+    "koreanName": "봉우리따개비"
+  },
+  {
+    "number": 418,
+    "koreanName": "제주조무래기따개비",
+    "scientificName": "Hexechamaesipho pilsbryi"
+  },
+  {
+    "koreanName": "깃털말과(Bryopsidaceae)"
+  },
+  {
+    "number": 1,
+    "koreanName": "술깃털말",
+    "scientificName": "Bryopsis corymbosa"
+  },
+  {
+    "number": 2,
+    "koreanName": "이끼깃털말",
+    "scientificName": "Bryopsis hypnoides"
+  },
+  {
+    "number": 3,
+    "koreanName": "왕깃털말",
+    "scientificName": "Bryopsis maxima"
+  },
+  {
+    "number": 4,
+    "koreanName": "참깃털말",
+    "scientificName": "Bryopsis plumosa"
+  },
+  {
+    "number": 5,
+    "koreanName": "헛뿌리깃털말",
+    "scientificName": "Bryopsis stolonifera"
+  },
+  {
+    "number": 6,
+    "koreanName": "속깃털말",
+    "scientificName": "Bryopsis australis"
+  },
+  {
+    "koreanName": "옥덩굴과(Caulerpaceae)"
+  },
+  {
+    "number": 7,
+    "koreanName": "두줄옥덩굴",
+    "scientificName": "Caulerpa geminata"
+  },
+  {
+    "koreanName": "청각과(Codiaceae)"
+  },
+  {
+    "number": 8,
+    "koreanName": "떡청각",
+    "scientificName": "Codium arabicum"
+  },
+  {
+    "number": 9,
+    "koreanName": "애기청각",
+    "scientificName": "Codium barbatum"
+  },
+  {
+    "number": 10,
+    "koreanName": "누운청각",
+    "scientificName": "Codium coactum"
+  },
+  {
+    "number": 11,
+    "koreanName": "몽우리청각",
+    "scientificName": "Codium contractum"
+  },
+  {
+    "number": 12,
+    "koreanName": "기둥청각",
+    "scientificName": "Codium cylindricum"
+  },
+  {
+    "number": 13,
+    "koreanName": "넓청각",
+    "scientificName": "Codium latum"
+  },
+  {
+    "number": 14,
+    "koreanName": "구슬청각",
+    "scientificName": "Codium minus"
+  },
+  {
+    "number": 15,
+    "koreanName": "주맹기청각",
+    "scientificName": "Codium saccatum"
+  },
+  {
+    "number": 16,
+    "koreanName": "가시청각",
+    "scientificName": "Codium spinulosum"
+  },
+  {
+    "number": 17,
+    "koreanName": "말청각",
+    "scientificName": "Codium subtubulosum"
+  },
+  {
+    "number": 18,
+    "koreanName": "우단청각",
+    "scientificName": "Codium tenuifolium"
+  },
+  {
+    "koreanName": "엉킨실과(Derbesiaceae)"
+  },
+  {
+    "number": 19,
+    "koreanName": "초록엉킨실",
+    "scientificName": "Derbesia marina"
+  },
+  {
+    "koreanName": "잎맥말과(Anadyomenaceae)"
+  },
+  {
+    "number": 20,
+    "koreanName": "검정잎맥말",
+    "scientificName": "Microdictyon nigrescens"
+  },
+  {
+    "koreanName": "대마디말과(Cladophoraceae)"
+  },
+  {
+    "number": 21,
+    "koreanName": "곱슬염주말",
+    "scientificName": "Chaetomorpha gracilis"
+  },
+  {
+    "number": 22,
+    "koreanName": "염주말",
+    "scientificName": "Chaetomorpha moniligera"
+  },
+  {
+    "number": 23,
+    "koreanName": "나선염주말",
+    "scientificName": "Chaetomorpha spiralis"
+  },
+  {
+    "number": 24,
+    "koreanName": "큰염주말",
+    "scientificName": "Chaetomorpha macrotona"
+  },
+  {
+    "number": 25,
+    "koreanName": "솜대마디말",
+    "scientificName": "Cladophora albida"
+  },
+  {
+    "number": 26,
+    "koreanName": "흐린대마디말",
+    "scientificName": "Cladophora opaca"
+  },
+  {
+    "number": 27,
+    "koreanName": "바위대마디말",
+    "scientificName": "Cladophora rupestris"
+  },
+  {
+    "number": 28,
+    "koreanName": "명주대마디말",
+    "scientificName": "Cladophora stimpsonii"
+  },
+  {
+    "number": 29,
+    "scientificName": "Cladophora wrightiana var. minor"
+  },
+  {
+    "number": 30,
+    "scientificName": "Lychaete herpestica"
+  },
+  {
+    "number": 31,
+    "scientificName": "Lychaete japonica var. kajimurae"
+  },
+  {
+    "scientificName": "헛대마디말과(Pseudocladophoraceae)"
+  },
+  {
+    "number": 32,
+    "scientificName": "Pseudocladophora conchopheria"
+  },
+  {
+    "scientificName": "초록혹과(Gomontiaceae)"
+  },
+  {
+    "number": 33,
+    "scientificName": "Collinsiella cava"
+  },
+  {
+    "number": 34,
+    "scientificName": "Collinsiella japonica"
+  },
+  {
+    "number": 35,
+    "scientificName": "Collinsiella tuberculata"
+  },
+  {
+    "scientificName": "홑파래과(Monostromataceae)"
+  },
+  {
+    "number": 36,
+    "scientificName": "Monostroma nitidum"
+  },
+  {
+    "scientificName": "초록실과(Ulotrichaceae)"
+  },
+  {
+    "number": 37,
+    "scientificName": "Ulothrix flacca"
+  },
+  {
+    "scientificName": "홑파래사촌과(Kornmanniaceae)"
+  },
+  {
+    "number": 38,
+    "scientificName": "Kornmannia leptoderma"
+  },
+  {
+    "scientificName": "갈파래과(Ulvaceae)"
+  },
+  {
+    "number": 39,
+    "scientificName": "Ulva conglobata"
+  },
+  {
+    "number": 40,
+    "scientificName": "Umbraulva japonica"
+  },
+  {
+    "number": 41,
+    "scientificName": "Ulva reticulata"
+  },
+  {
+    "scientificName": "끈말과(Chordaceae)"
+  },
+  {
+    "number": 42,
+    "scientificName": "Chorda asiatica"
+  },
+  {
+    "scientificName": "산말과(Desmarestiaceae)"
+  },
+  {
+    "number": 43,
+    "scientificName": "Desmarestia dudresnayi subsp. tabacoides"
+  },
+  {
+    "number": 44,
+    "scientificName": "Desmarestia ligulata"
+  },
+  {
+    "number": 45,
+    "scientificName": "Desmarestia viridis"
+  },
+  {
+    "scientificName": "그물바탕말과(Dictyotaceae)"
+  },
+  {
+    "number": 46,
+    "scientificName": "Canistrocarpus cervicornis"
+  },
+  {
+    "number": 47,
+    "scientificName": "Dictyopteris divaricata"
+  },
+  {
+    "number": 48,
+    "scientificName": "Dictyopteris latiuscula"
+  },
+  {
+    "number": 49,
+    "scientificName": "Dictyopteris pacifica"
+  },
+  {
+    "number": 50,
+    "scientificName": "Dictyopteris prolifera"
+  },
+  {
+    "number": 51,
+    "scientificName": "Dictyopteris undulata"
+  },
+  {
+    "number": 52,
+    "scientificName": "Dictyota dichotoma"
+  },
+  {
+    "number": 53,
+    "scientificName": "Dictyota implexa"
+  },
+  {
+    "number": 54,
+    "scientificName": "Dictyota coriacea"
+  },
+  {
+    "number": 55,
+    "scientificName": "Distromium decumbens"
+  },
+  {
+    "number": 56,
+    "scientificName": "Padina arborescens"
+  },
+  {
+    "number": 57,
+    "scientificName": "Padina gymnospora"
+  },
+  {
+    "number": 58,
+    "scientificName": "Padina japonica"
+  },
+  {
+    "number": 59,
+    "scientificName": "Padina minor"
+  },
+  {
+    "number": 60,
+    "scientificName": "Rugulopteryx okamurae"
+  },
+  {
+    "scientificName": "민가지말과(Chordariaceae)"
+  },
+  {
+    "number": 62,
+    "scientificName": "Chordaria flagelliformis"
+  },
+  {
+    "number": 63,
+    "scientificName": "Corynophlaea verruculiformis"
+  },
+  {
+    "number": 64,
+    "koreanName": "잘록모자반털",
+    "scientificName": "Elachista flaccida"
+  },
+  {
+    "number": 65,
+    "koreanName": "호미모자반털",
+    "scientificName": "Elachista falcata"
+  },
+  {
+    "number": 66,
+    "koreanName": "바위두둑",
+    "scientificName": "Leathesia marina"
+  },
+  {
+    "number": 67,
+    "koreanName": "가는모자반털",
+    "scientificName": "Neoleptonema yongpilii"
+  },
+  {
+    "number": 68,
+    "koreanName": "연두털말",
+    "scientificName": "Papenfussiella kuromo"
+  },
+  {
+    "number": 69,
+    "koreanName": "넓은미역쇠",
+    "scientificName": "Punctaria latifolia"
+  },
+  {
+    "number": 70,
+    "koreanName": "댕기넓은미역쇠",
+    "scientificName": "Punctaria plantaginea"
+  },
+  {
+    "number": 71,
+    "koreanName": "부푼말",
+    "scientificName": "Tinocladia crassa"
+  },
+  {
+    "number": 72,
+    "koreanName": "가는민가지말",
+    "scientificName": "Chordaria gracilis"
+  },
+  {
+    "number": 83,
+    "koreanName": "외톨개모자반",
+    "scientificName": "Myagropsis",
+    "notes": "myagroides"
+  },
+  {
+    "number": 84,
+    "koreanName": "싸리비모자반",
+    "scientificName": "Sargassum",
+    "notes": "autumnale"
+  },
+  {
+    "number": 85,
+    "koreanName": "알쏭이모자반",
+    "scientificName": "Sargassum",
+    "notes": "confusum"
+  },
+  {
+    "number": 86,
+    "koreanName": "큰잎모자반",
+    "scientificName": "Sargassum",
+    "notes": "coreanum"
+  },
+  {
+    "number": 87,
+    "koreanName": "짝잎모자반",
+    "scientificName": "Sargassum",
+    "notes": "hemiphyllum"
+  },
+  {
+    "number": 88,
+    "koreanName": "큰열매모자반",
+    "scientificName": "Sargassum",
+    "notes": "macrocarpum"
+  },
+  {
+    "number": 89,
+    "koreanName": "잔가시모자반",
+    "scientificName": "Sargassum",
+    "notes": "micracanthum"
+  },
+  {
+    "number": 90,
+    "koreanName": "검둥모자반",
+    "scientificName": "Sargassum",
+    "notes": "nigrifolium"
+  },
+  {
+    "number": 91,
+    "koreanName": "꼬마모자반",
+    "scientificName": "Sargassum",
+    "notes": "nipponicum"
+  },
+  {
+    "number": 92,
+    "koreanName": "새끼실모자반",
+    "scientificName": "Sargassum",
+    "notes": "okamurae"
+  },
+  {
+    "number": 93,
+    "koreanName": "큰잎알쏭이모자반",
+    "scientificName": "Sargassum",
+    "notes": "pallidum"
+  },
+  {
+    "number": 94,
+    "koreanName": "쌍발이모자반",
+    "scientificName": "Sargassum",
+    "notes": "patens"
+  },
+  {
+    "number": 95,
+    "koreanName": "구슬모자반",
+    "scientificName": "Sargassum",
+    "notes": "piluliferum"
+  },
+  {
+    "number": 96,
+    "koreanName": "갈래잎모자반",
+    "scientificName": "Sargassum",
+    "notes": "pinnatifidum"
+  },
+  {
+    "number": 97,
+    "koreanName": "비틀대모자반",
+    "scientificName": "Sargassum",
+    "notes": "sagamianum"
+  },
+  {
+    "number": 98,
+    "koreanName": "톱니모자반",
+    "scientificName": "Sargassum",
+    "notes": "serratifolium"
+  },
+  {
+    "number": 99,
+    "koreanName": "꽈배기모자반",
+    "scientificName": "Sargassum",
+    "notes": "siliquastrum"
+  },
+  {
+    "number": 100,
+    "koreanName": "지충이",
+    "scientificName": "Sargassum",
+    "notes": "thunbergii"
+  },
+  {
+    "number": 101,
+    "koreanName": "꼰실모자반",
+    "scientificName": "Sargassum",
+    "notes": "angii"
+  },
+  {
+    "number": 102,
+    "koreanName": "덤불모자반",
+    "scientificName": "Sargassum",
+    "notes": "yezoense"
+  },
+  {
+    "number": 103,
+    "koreanName": "넓패",
+    "scientificName": "Ishige foliacea"
+  },
+  {
+    "number": 104,
+    "koreanName": "패",
+    "scientificName": "Ishige okamurae"
+  },
+  {
+    "koreanName": "쇠미역과(Agaraceae)"
+  },
+  {
+    "number": 105,
+    "koreanName": "구멍쇠미역",
+    "scientificName": "Agarum clathratum subsp. yakishiriense"
+  },
+  {
+    "koreanName": "나래미역과(Alariaceae)"
+  },
+  {
+    "number": 106,
+    "koreanName": "다실미역",
+    "scientificName": "Undaria crenata"
+  },
+  {
+    "number": 107,
+    "koreanName": "넓미역",
+    "scientificName": "Undaria peterseniana"
+  },
+  {
+    "koreanName": "다시마과(Laminariaceae)"
+  },
+  {
+    "number": 108,
+    "koreanName": "개다시마",
+    "scientificName": "Kjellmaniella crassifolia"
+  },
+  {
+    "koreanName": "바위딱지과(Ralfsiaceae)"
+  },
+  {
+    "number": 109,
+    "koreanName": "넓바위딱지",
+    "scientificName": "Ralfsia confusa"
+  },
+  {
+    "number": 110,
+    "koreanName": "바위딱지",
+    "scientificName": "Pseudoralfsia verrucosa"
+  },
+  {
+    "koreanName": "갯쇠털과(Sphacelariaceae)"
+  },
+  {
+    "number": 111,
+    "koreanName": "굵은갯쇠털",
+    "scientificName": "Sphacelaria californica"
+  },
+  {
+    "number": 112,
+    "koreanName": "가위갯쇠털",
+    "scientificName": "Sphacelaria rigidula"
+  },
+  {
+    "koreanName": "물잔털과(Stypocaulaceae)"
+  },
+  {
+    "number": 113,
+    "koreanName": "바다깃꼴",
+    "scientificName": "Halopteris filicina"
+  },
+  {
+    "koreanName": "털비말과(Sporochnaceae)"
+  },
+  {
+    "number": 114,
+    "koreanName": "줄의관말",
+    "scientificName": "Carpomitra costata"
+  },
+  {
+    "number": 115,
+    "koreanName": "털비말",
+    "scientificName": "Sporochnus radiciformis"
+  },
+  {
+    "koreanName": "채찍말과(Cutleriaceae)"
+  },
+  {
+    "number": 116,
+    "koreanName": "겹부채채찍말",
+    "scientificName": "Cutleria adspersa"
+  },
+  {
+    "number": 117,
+    "koreanName": "회초리말",
+    "scientificName": "Mutimo cylindricus"
+  },
+  {
+    "koreanName": "김파래과(Bangiaceae)"
+  },
+  {
+    "number": 118,
+    "koreanName": "김파래",
+    "scientificName": "Bangia fuscopurpurea"
+  },
+  {
+    "number": 119,
+    "koreanName": "부푼돌김",
+    "scientificName": "Pyropia crassa"
+  },
+  {
+    "number": 120,
+    "koreanName": "패돌김",
+    "scientificName": "Neopyropia ishigecola"
+  },
+  {
+    "number": 121,
+    "koreanName": "비단잎돌김",
+    "scientificName": "Neopyropia koreana"
+  },
+  {
+    "koreanName": "붉은솜과(Acrochaetiaceae)"
+  },
+  {
+    "number": 122,
+    "koreanName": "제주붉은솜",
+    "scientificName": "Acrochaetium inkyui"
+  },
+  {
+    "number": 123,
+    "koreanName": "상투붉은솜",
+    "scientificName": "Acrochaetium terminale"
+  },
+  {
+    "koreanName": "갈고리풀과(Bonnemaisoniaceae)"
+  },
+  {
+    "number": 124,
+    "koreanName": "바다고리풀",
+    "scientificName": "Asparagopsis taxiformis"
+  },
+  {
+    "number": 125,
+    "koreanName": "참갈고리풀",
+    "scientificName": "Bonnemaisonia hamifera"
+  },
+  {
+    "number": 126,
+    "koreanName": "나도꿩꼬리",
+    "scientificName": "Delisea pulchra"
+  },
+  {
+    "number": 127,
+    "koreanName": "제주꿩나래",
+    "scientificName": "Ptilonia okadae"
+  },
+  {
+    "koreanName": "외깃풀과(Callithamniaceae)"
+  },
+  {
+    "number": 128,
+    "koreanName": "엇깃풀",
+    "scientificName": "Aglaothamnion callophyllidicola"
+  },
+  {
+    "koreanName": "비단풀과(Ceramiaceae)"
+  },
+  {
+    "number": 129,
+    "koreanName": "제주참깃풀",
+    "scientificName": "Antithamnion aglandum"
+  },
+  {
+    "number": 130,
+    "koreanName": "참깃풀",
+    "scientificName": "Antithamnion nipponicum"
+  },
+  {
+    "number": 131,
+    "koreanName": "북방석묵",
+    "scientificName": "Campylaephora borealis"
+  },
+  {
+    "number": 132,
+    "koreanName": "굵은석묵",
+    "scientificName": "Campylaephora crassa"
+  },
+  {
+    "number": 133,
+    "koreanName": "석묵",
+    "scientificName": "Campylaephora hypnaeoides"
+  },
+  {
+    "number": 134,
+    "koreanName": "인규비단풀",
+    "scientificName": "Ceramium inkyui"
+  },
+  {
+    "number": 135,
+    "koreanName": "깃꼴비단풀",
+    "scientificName": "Ceramium japonicum"
+  },
+  {
+    "number": 136,
+    "koreanName": "비단풀",
+    "scientificName": "Ceramium kondoi"
+  },
+  {
+    "number": 137,
+    "koreanName": "잇바디가지",
+    "scientificName": "Herpochondria dentata"
+  },
+  {
+    "number": 138,
+    "koreanName": "각시잇바디가지",
+    "scientificName": "Herpochondria elegans"
+  },
+  {
+    "number": 139,
+    "koreanName": "날개깃말",
+    "scientificName": "Pterothamnion yezoense"
+  },
+  {
+    "number": 178,
+    "scientificName": "참빗풀 Odonthalia corymbifera",
+    "notes": "참빗풀 Odonthalia corymbifera"
+  },
+  {
+    "number": 179,
+    "scientificName": "Symphyocladia glabra"
+  },
+  {
+    "number": 180,
+    "scientificName": "Symphyocladia jejuinsula"
+  },
+  {
+    "number": 181,
+    "scientificName": "Symphyocladia latiuscula"
+  },
+  {
+    "number": 182,
+    "scientificName": "Symphyocladia linearis"
+  },
+  {
+    "number": 183,
+    "scientificName": "Symphyocladia lithophila"
+  },
+  {
+    "number": 184,
+    "scientificName": "Symphyocladia marchantioides"
+  },
+  {
+    "number": 185,
+    "scientificName": "Symphyocolax koreanus"
+  },
+  {
+    "number": 186,
+    "scientificName": "Laurencia chinensis"
+  },
+  {
+    "number": 187,
+    "scientificName": "Laurencia hamata"
+  },
+  {
+    "number": 188,
+    "scientificName": "Laurencia composita"
+  },
+  {
+    "scientificName": "깃복슬털과(Wrangeliaceae)",
+    "notes": "깃복슬털과(Wrangeliaceae)"
+  },
+  {
+    "number": 189,
+    "scientificName": "Griffithsia venusta"
+  },
+  {
+    "number": 190,
+    "scientificName": "Griffithsia okiensis"
+  },
+  {
+    "number": 191,
+    "scientificName": "Griffithsia tomo-yamadae"
+  },
+  {
+    "number": 192,
+    "scientificName": "Monosporus inkyui"
+  },
+  {
+    "scientificName": "산호말과(Corallinaceae)",
+    "notes": "산호말과(Corallinaceae)"
+  },
+  {
+    "number": 193,
+    "scientificName": "Alatocladia modesta"
+  },
+  {
+    "number": 194,
+    "scientificName": "Amphiroa anceps"
+  },
+  {
+    "number": 195,
+    "scientificName": "Amphiroa misakiensis"
+  },
+  {
+    "number": 196,
+    "scientificName": "Corallina officinalis"
+  },
+  {
+    "number": 197,
+    "scientificName": "Corallina pilulifera"
+  },
+  {
+    "number": 198,
+    "scientificName": "Jania pedunculata"
+  },
+  {
+    "number": 199,
+    "scientificName": "Jania ungulata"
+  },
+  {
+    "number": 200,
+    "scientificName": "Lithophyllum okamurae"
+  },
+  {
+    "number": 201,
+    "scientificName": "Lithophyllum tumidulum"
+  },
+  {
+    "number": 202,
+    "scientificName": "Corallina maxima"
+  },
+  {
+    "number": 203,
+    "scientificName": "Corallina berteroi"
+  },
+  {
+    "scientificName": "Hydrolithaceae",
+    "notes": "Hydrolithaceae"
+  },
+  {
+    "number": 204,
+    "scientificName": "Hydrolithon craspedium"
+  },
+  {
+    "number": 205,
+    "scientificName": "Hydrolithon farinosum"
+  },
+  {
+    "scientificName": "Porolithaceae",
+    "notes": "Porolithaceae"
+  },
+  {
+    "number": 206,
+    "scientificName": "Porolithon colliculosum"
+  },
+  {
+    "scientificName": "Spongitaceae",
+    "notes": "Spongitaceae"
+  },
+  {
+    "number": 207,
+    "scientificName": "Neogoniolithon setchellii"
+  },
+  {
+    "scientificName": "Lithophyllaceae",
+    "notes": "Lithophyllaceae"
+  },
+  {
+    "number": 208,
+    "scientificName": "Amphiroa echigoensis"
+  },
+  {
+    "number": 209,
+    "scientificName": "Amphiroa ephedraea"
+  },
+  {
+    "number": 210,
+    "scientificName": "Lithophyllum corallinae"
+  },
+  {
+    "scientificName": "우뭇가사리과(Gelidiaceae)",
+    "notes": "우뭇가사리과(Gelidiaceae)"
+  },
+  {
+    "number": 211,
+    "scientificName": "Gelidiophycus freshwateri"
+  },
+  {
+    "number": 212,
+    "scientificName": "Gelidium longiramulosum"
+  },
+  {
+    "number": 213,
+    "scientificName": "Gelidium yoshidae"
+  },
+  {
+    "scientificName": "가시덤불과(Caulacanthaceae)",
+    "notes": "가시덤불과(Caulacanthaceae)"
+  },
+  {
+    "number": 214,
+    "scientificName": "Caulacanthus okamurae"
+  },
+  {
+    "koreanName": "가시우무과(Cystocloniaceae)"
+  },
+  {
+    "number": 215,
+    "koreanName": "가시우무",
+    "scientificName": "Hypnea asiatica"
+  },
+  {
+    "number": 216,
+    "koreanName": "갈고리가시우무",
+    "scientificName": "Hypnea japonica"
+  },
+  {
+    "number": 217,
+    "koreanName": "사이다가시우무",
+    "scientificName": "Calliblepharis saidana"
+  },
+  {
+    "koreanName": "미끌풀과(Dumontiaceae)"
+  },
+  {
+    "number": 218,
+    "koreanName": "자주비로드",
+    "scientificName": "Dudresnaya japonica"
+  },
+  {
+    "number": 219,
+    "koreanName": "좀진자주비로드",
+    "scientificName": "Dudresnaya kuroshioensis"
+  },
+  {
+    "number": 220,
+    "koreanName": "미끌풀",
+    "scientificName": "Dumontia simplex"
+  },
+  {
+    "koreanName": "곱단이과(Furcellariaceae)"
+  },
+  {
+    "number": 221,
+    "koreanName": "매끈곱단이",
+    "scientificName": "Halarachnion latissimum"
+  },
+  {
+    "koreanName": "돌가사리과(Gigartinaceae)"
+  },
+  {
+    "number": 222,
+    "koreanName": "애기돌가사리",
+    "scientificName": "Chondracanthus intermedius"
+  },
+  {
+    "number": 223,
+    "koreanName": "가시돌가사리",
+    "scientificName": "Chondracanthus teedei"
+  },
+  {
+    "number": 224,
+    "koreanName": "가시깃꼴진두발",
+    "scientificName": "Chondrus armatus"
+  },
+  {
+    "number": 225,
+    "koreanName": "대롱진두발",
+    "scientificName": "Chondrus canaliculatus"
+  },
+  {
+    "number": 226,
+    "koreanName": "넓은진두발",
+    "scientificName": "Chondrus elatus"
+  },
+  {
+    "number": 227,
+    "koreanName": "왕진두발",
+    "scientificName": "Chondrus giganteus"
+  },
+  {
+    "number": 228,
+    "koreanName": "가락진두발",
+    "scientificName": "Chondrus nipponicus"
+  },
+  {
+    "number": 229,
+    "koreanName": "진두발",
+    "scientificName": "Chondrus ocellatus"
+  },
+  {
+    "number": 230,
+    "koreanName": "깃꼴진두발",
+    "scientificName": "Chondrus pinnulatus"
+  },
+  {
+    "koreanName": "실풀과(Gloiosiphoniaceae)"
+  },
+  {
+    "number": 231,
+    "koreanName": "분홍염주마디풀",
+    "scientificName": "Gloeophycus koreanus"
+  },
+  {
+    "koreanName": "붉은땀띠과(Kallymeniaceae)"
+  },
+  {
+    "number": 232,
+    "koreanName": "좁은붉은잎",
+    "scientificName": "Callophyllis adhaerens"
+  },
+  {
+    "number": 233,
+    "koreanName": "볏붉은잎",
+    "scientificName": "Callophyllis japonica"
+  },
+  {
+    "number": 234,
+    "koreanName": "팔손이붉은잎",
+    "scientificName": "Callophyllis palmata"
+  },
+  {
+    "number": 235,
+    "koreanName": "붉은땀띠",
+    "scientificName": "Kallymenia crassiuscula"
+  },
+  {
+    "koreanName": "꿩꼬리풀과(Phacelocarpaceae)"
+  },
+  {
+    "number": 236,
+    "koreanName": "꿩꼬리풀",
+    "scientificName": "Phacelocarpus japonicus"
+  },
+  {
+    "koreanName": "부챗살과(Phyllophoraceae)"
+  },
+  {
+    "number": 237,
+    "koreanName": "부챗살",
+    "scientificName": "Gymnogongrus flabelliformis"
+  },
+  {
+    "number": 238,
+    "koreanName": "가는줄풀",
+    "scientificName": "Stenogramma coreanum"
+  },
+  {
+    "koreanName": "꼬시래기과(Gracilariaceae)"
+  },
+  {
+    "number": 239,
+    "koreanName": "큰꼬시래기",
+    "scientificName": "Gracilaria gigas"
+  },
+  {
+    "number": 240,
+    "koreanName": "꼬불꼬시래기",
+    "scientificName": "Gracilaria incurvata"
+  },
+  {
+    "number": 241,
+    "koreanName": "잎꼬시래기",
+    "scientificName": "Gracilaria textorii"
+  },
+  {
+    "number": 242,
+    "koreanName": "쐐기꼴꼬시래기",
+    "scientificName": "Gracilaria cuneifolia"
+  },
+  {
+    "number": 243,
+    "koreanName": "각시꼬시래기",
+    "scientificName": "Gracilaria parvispora"
+  },
+  {
+    "koreanName": "도박과(Halymeniaceae)"
+  },
+  {
+    "number": 244,
+    "koreanName": "왕지누아리",
+    "scientificName": "Grateloupia acuminata"
+  },
+  {
+    "number": 245,
+    "koreanName": "붉은뼈까막살",
+    "scientificName": "Grateloupia angusta"
+  },
+  {
+    "number": 246,
+    "koreanName": "붉은까막살",
+    "scientificName": "Grateloupia cornea"
+  },
+  {
+    "number": 247,
+    "koreanName": "뼈지누아리",
+    "scientificName": "Grateloupia divaricata"
+  },
+  {
+    "number": 248,
+    "koreanName": "참개도박",
+    "scientificName": "Grateloupia elliptica"
+  },
+  {
+    "number": 249,
+    "koreanName": "미끌도박",
+    "scientificName": "Grateloupia turuturu"
+  },
+  {
+    "number": 250,
+    "koreanName": "개도박",
+    "scientificName": "Pachymeniopsis lanceolata"
+  },
+  {
+    "number": 251,
+    "koreanName": "참까막살",
+    "scientificName": "Polyopes affinis"
+  },
+  {
+    "number": 252,
+    "koreanName": "털지누아리",
+    "scientificName": "Polyopes lancifolius"
+  },
+  {
+    "number": 253,
+    "koreanName": "다지까막살",
+    "scientificName": "Polyopes polyideoides"
+  },
+  {
+    "koreanName": "Hapalidiaceae"
+  },
+  {
+    "number": 254,
+    "koreanName": "낭과쩍",
+    "scientificName": "Synarthrophyton chejuense"
+  },
+  {
+    "koreanName": "가위손말과(Galaxauraceae)"
+  },
+  {
+    "number": 255,
+    "koreanName": "여린두가닥바닷말",
+    "scientificName": "Dichotomaria falcata"
+  },
+  {
+    "number": 256,
+    "koreanName": "제주민가락말",
+    "scientificName": "Tricleocarpa jejuensis"
+  },
+  {
+    "koreanName": "분홍국수말과(Liagoraceae)"
+  },
+  {
+    "number": 257,
+    "koreanName": "참국수나물",
+    "scientificName": "Nemalion vermiculare"
+  },
+  {
+    "koreanName": "흐늘풀과(Scinaiaceae)"
+  },
+  {
+    "number": 258,
+    "koreanName": "부채흐늘풀",
+    "scientificName": "Scinaia flabellata"
+  },
+  {
+    "number": 259,
+    "koreanName": "외흐늘풀",
+    "scientificName": "Scinaia japonica"
+  },
+  {
+    "number": 260,
+    "koreanName": "탕건흐늘풀",
+    "scientificName": "Scinaia johnstoniae"
+  },
+  {
+    "number": 261,
+    "koreanName": "넓은흐늘풀",
+    "scientificName": "Scinaia latifrons"
+  },
+  {
+    "number": 262,
+    "koreanName": "매끈흐늘풀",
+    "scientificName": "Scinaia okamurae"
+  },
+  {
+    "number": 263,
+    "koreanName": "완장흐늘풀",
+    "scientificName": "Scinaia okiensis"
+  },
+  {
+    "koreanName": "갈래잎과(Schizymeniaceae)"
+  },
+  {
+    "number": 264,
+    "koreanName": "갈래잎",
+    "scientificName": "Schizymenia dubyi"
+  },
+  {
+    "koreanName": "바다표고과(Peyssonneliaceae)"
+  },
+  {
+    "number": 265,
+    "koreanName": "자루바다표고",
+    "scientificName": "Peyssonnelia caulifera"
+  },
+  {
+    "koreanName": "곱슬이과(Plocamiaceae)"
+  },
+  {
+    "number": 266,
+    "koreanName": "가는곱슬이",
+    "scientificName": "Plocamium cartilagineum"
+  },
+  {
+    "koreanName": "사슬풀과(Champiaceae)"
+  },
+  {
+    "number": 267,
+    "koreanName": "두갈래사슬풀",
+    "scientificName": "Champia bifida"
+  },
+  {
+    "number": 268,
+    "koreanName": "넓은사슬풀",
+    "scientificName": "Champia expansa"
+  },
+  {
+    "number": 269,
+    "koreanName": "참사슬풀",
+    "scientificName": "Champia recta"
+  },
+  {
+    "koreanName": "마디잘록이과(Lomentariaceae)"
+  },
+  {
+    "number": 270,
+    "koreanName": "마디잘록이",
+    "scientificName": "Fushitsunagia catenata"
+  },
+  {
+    "number": 271,
+    "koreanName": "애기마디잘록이",
+    "scientificName": "Yendoa hakodatensis"
+  },
+  {
+    "koreanName": "분홍치과(Rhodymeniaceae)"
+  },
+  {
+    "number": 272,
+    "koreanName": "누른끈적이",
+    "scientificName": "Botryocladia wrightii"
+  },
+  {
+    "number": 273,
+    "koreanName": "두갈래분홍치",
+    "scientificName": "Rhodymenia intricata"
+  },
+  {
+    "number": 274,
+    "koreanName": "구멍분홍치",
+    "scientificName": "Sparlingia pertusa"
+  },
+  {
+    "koreanName": "미끌부채과(Sebdeniaceae)"
+  },
+  {
+    "number": 275,
+    "koreanName": "미끌부채",
+    "scientificName": "Sebdenia flabellata"
+  },
+  {
+    "koreanName": "마디털과(Stylonemataceae)"
+  },
+  {
+    "number": 276,
+    "koreanName": "쇠뿔마디털",
+    "scientificName": "Stylonema cornu-cervi"
+  },
+  {
+    "koreanName": "석죽과(Caryophyllaceae)"
+  },
+  {
+    "number": 277,
+    "koreanName": "갯별꽃",
+    "scientificName": "Honckenya peploides"
+  },
+  {
+    "koreanName": "화본과(Poaceae)"
+  },
+  {
+    "number": 278,
+    "koreanName": "갯율무",
+    "scientificName": "Crypsis aculeata"
+  },
+  {
+    "koreanName": "자라풀과(Hydrocharitaceae)"
+  },
+  {
+    "number": 279,
+    "koreanName": "해호말",
+    "scientificName": "Halophila nipponica"
+  },
+  {
+    "number": 26,
+    "koreanName": "콩팥애기불가사리 Henricia reniossa",
+    "scientificName": "콩팥애기불가사리 Henricia reniossa"
+  },
+  {
+    "koreanName": "별불가사리과(Asterinidae)"
+  },
+  {
+    "number": 27,
+    "koreanName": "볼록별불가사리",
+    "scientificName": "Aquilonastra batheri"
+  },
+  {
+    "number": 28,
+    "koreanName": "작은별불가사리",
+    "scientificName": "Aquilonastra minor"
+  },
+  {
+    "koreanName": "뾰족불가사리과(Goniasteridae)",
+    "scientificName": "뾰족불가사리과(Goniasteridae)"
+  },
+  {
+    "number": 29,
+    "koreanName": "장미모양불가사리",
+    "scientificName": "Rosaster symbolicus"
+  },
+  {
+    "number": 30,
+    "koreanName": "별모양불가사리",
+    "scientificName": "Stellaster childreni"
+  },
+  {
+    "koreanName": "긴팔불가사리과(Ophidiasteridae)",
+    "scientificName": "긴팔불가사리과(Ophidiasteridae)"
+  },
+  {
+    "number": 31,
+    "koreanName": "빨강불가사리",
+    "scientificName": "Certonardoa semiregularis"
+  },
+  {
+    "number": 32,
+    "koreanName": "긴팔불가사리",
+    "scientificName": "Ophidiaster cribrarius"
+  },
+  {
+    "koreanName": "오각불가사리과(Oreasteridae)"
+  },
+  {
+    "number": 33,
+    "koreanName": "오각관불가사리",
+    "scientificName": "Pentaceraster regulus"
+  },
+  {
+    "koreanName": "부푼불가사리과(Poraniidae)"
+  },
+  {
+    "number": 34,
+    "koreanName": "부푼불가사리",
+    "scientificName": "Poraniopsis inflata"
+  },
+  {
+    "koreanName": "입방불가사리과(Pterasteridae)"
+  },
+  {
+    "number": 35,
+    "koreanName": "입방불가사리",
+    "scientificName": "Pteraster tesselatus"
+  },
+  {
+    "koreanName": "햇님불가사리과(Solasteridae)"
+  },
+  {
+    "number": 36,
+    "koreanName": "주름불가사리",
+    "scientificName": "Crossaster papposus"
+  },
+  {
+    "number": 37,
+    "koreanName": "넓은햇님불가사리",
+    "scientificName": "Solaster endeca"
+  },
+  {
+    "koreanName": "예쁜갯고사리과(Antedonidae)"
+  },
+  {
+    "number": 38,
+    "koreanName": "가는수염예쁜갯고사리",
+    "scientificName": "Antedon parviflora"
+  },
+  {
+    "number": 39,
+    "koreanName": "가시예쁜갯고사리",
+    "scientificName": "Antedon serrata"
+  },
+  {
+    "number": 40,
+    "koreanName": "긴수염갯고사리",
+    "scientificName": "Heliometra glacialis"
+  },
+  {
+    "koreanName": "돌기발갯고사리과(Colobometridae)"
+  },
+  {
+    "number": 41,
+    "koreanName": "범얼룩갯고사리",
+    "scientificName": "Decametra tigrina"
+  },
+  {
+    "koreanName": "능치성게과(Arbaciidae)"
+  },
+  {
+    "number": 42,
+    "koreanName": "파동측강성게",
+    "scientificName": "Coelopleurus undulatus"
+  },
+  {
+    "koreanName": "만두성게과(Echinometridae)"
+  },
+  {
+    "number": 43,
+    "koreanName": "만두성게",
+    "scientificName": "Echinometra mathaei"
+  },
+  {
+    "koreanName": "둥근성게과(Strongylocentrotidae)"
+  },
+  {
+    "number": 44,
+    "koreanName": "분홍성게",
+    "scientificName": "Pseudocentrotus depressus"
+  },
+  {
+    "number": 45,
+    "koreanName": "연약둥근성게",
+    "scientificName": "Strongylocentrotus pallidus"
+  },
+  {
+    "koreanName": "분지성게과(Temnopleuridae)"
+  },
+  {
+    "number": 46,
+    "koreanName": "고높은분지성게",
+    "scientificName": "Mespilia globulus"
+  },
+  {
+    "number": 47,
+    "koreanName": "바늘분지성게",
+    "scientificName": "Temnopleurus reevesii"
+  },
+  {
+    "number": 48,
+    "koreanName": "분지성게",
+    "scientificName": "Temnopleurus toreumaticus"
+  },
+  {
+    "koreanName": "주발성게과(Toxopneustidae)"
+  },
+  {
+    "number": 49,
+    "koreanName": "주발성게",
+    "scientificName": "Toxopneustes pileolus"
+  },
+  {
+    "number": 50,
+    "koreanName": "흰수염성게",
+    "scientificName": "Tripneustes gratilla"
+  },
+  {
+    "koreanName": "관극성게과(Cidaridae)"
+  },
+  {
+    "number": 51,
+    "koreanName": "모서리관극성게",
+    "scientificName": "Goniocidaris (Petalocidaris) biserialis"
+  },
+  {
+    "number": 52,
+    "koreanName": "가는관극성게",
+    "scientificName": "Phalacrocidaris japonica"
+  },
+  {
+    "number": 53,
+    "koreanName": "톱니관극성게",
+    "scientificName": "Prionocidaris baculosa"
+  },
+  {
+    "koreanName": "구멍연잎성게과(Astriclypeidae)"
+  },
+  {
+    "number": 54,
+    "koreanName": "구멍연잎성게",
+    "scientificName": "Astriclypeus mannii"
+  },
+  {
+    "koreanName": "방패연잎성게과(Clypeasteridae)"
+  },
+  {
+    "number": 55,
+    "koreanName": "방패연잎성게",
+    "scientificName": "Clypeaster japonicus"
+  },
+  {
+    "koreanName": "납작연잎성게과(Laganidae)"
+  },
+  {
+    "number": 56,
+    "koreanName": "브로지연잎성게",
+    "scientificName": "Peronella japonica"
+  },
+  {
+    "koreanName": "쟁반연잎성게과(Scutellidae)"
+  },
+  {
+    "number": 57,
+    "koreanName": "연잎성게",
+    "scientificName": "Scaphechinus mirabilis"
+  },
+  {
+    "koreanName": "왕관성게과(Diadematidae)"
+  },
+  {
+    "number": 58,
+    "koreanName": "가시왕관성게",
+    "scientificName": "Diadema setosum"
+  },
+  {
+    "koreanName": "린각성게과(Echinothuriidae)"
+  },
+  {
+    "number": 59,
+    "koreanName": "유연각성게",
+    "scientificName": "Asthenosoma ijimai"
+  },
+  {
+    "koreanName": "큰염통성게과(Brissidae)"
+  },
+  {
+    "number": 60,
+    "koreanName": "큰염통성게",
+    "scientificName": "Brissus agassizii"
+  },
+  {
+    "koreanName": "균열염통성게과(Schizasteridae)"
+  },
+  {
+    "number": 61,
+    "koreanName": "낮은염통성게",
+    "scientificName": "Brisaster latifrons"
+  },
+  {
+    "number": 62,
+    "koreanName": "염통성게",
+    "scientificName": "Schizaster lacunosus"
+  },
+  {
+    "koreanName": "닻해삼과(Synaptidae)"
+  },
+  {
+    "number": 63,
+    "koreanName": "가시닻해삼",
+    "scientificName": "Protankyra bidentata"
+  },
+  {
+    "koreanName": "해삼과(Holothuriidae)"
+  },
+  {
+    "number": 64,
+    "koreanName": "점해삼",
+    "scientificName": "Holothuria (Lessonothuria) pardalis"
+  },
+  {
+    "number": 65,
+    "koreanName": "눈해삼",
+    "scientificName": "Holothuria (Stauropora) pervicax"
+  },
+  {
+    "koreanName": "비늘해삼과(Psolidae)"
+  },
+  {
+    "number": 66,
+    "koreanName": "갈색비늘해삼",
+    "scientificName": "Psolus phantapus"
+  },
+  {
+    "number": 67,
+    "koreanName": "비늘해삼",
+    "scientificName": "Psolus squamatus"
+  },
+  {
+    "koreanName": "환꼬리해삼과(Sclerodactylidae)"
+  },
+  {
+    "number": 68,
+    "koreanName": "오각광삼",
+    "scientificName": "Eupentacta quinquesemita"
+  },
+  {
+    "number": 69,
+    "koreanName": "거진꼬리해삼",
+    "scientificName": "Havelockia kojinensis"
+  },
+  {
+    "koreanName": "꼬리해삼과(Caudinidae)"
+  },
+  {
+    "number": 70,
+    "koreanName": "꼬리해삼",
+    "scientificName": "Caudina similis"
+  },
+  {
+    "number": 71,
+    "koreanName": "흰해삼",
+    "scientificName": "Paracaudina chilensis"
+  },
+  {
+    "koreanName": "양편거미불가사리과(Amphiuridae)"
+  },
+  {
+    "number": 72,
+    "koreanName": "긴팔거미불가사리",
+    "scientificName": "Amphiura (Fellaria) sinicola"
+  },
+  {
+    "koreanName": "딱지거미불가사리과(Ophionereididae)"
+  },
+  {
+    "number": 73,
+    "koreanName": "둥근딱지거미불가사리",
+    "scientificName": "Ophionereis eurybrachiplax"
+  },
+  {
+    "koreanName": "넓적거미불가사리과(Euryalidae)"
+  },
+  {
+    "number": 74,
+    "koreanName": "고리별거미불가사리",
+    "scientificName": "Astroceras annulatum"
+  },
+  {
+    "koreanName": "삼천발이과(Gorgonocephalidae)"
+  },
+  {
+    "number": 75,
+    "koreanName": "곰거미불가사리",
+    "scientificName": "Astroboa arctos"
+  },
+  {
+    "number": 76,
+    "koreanName": "띠가지거미불가사리",
+    "scientificName": "Astrocladus annulatus"
+  },
+  {
+    "number": 77,
+    "koreanName": "나무거미불가사리",
+    "scientificName": "Astrodendrum sagaminum"
+  },
+  {
+    "number": 78,
+    "koreanName": "긴자루삼천발이",
+    "scientificName": "Gorgonocephalus dolichodactylus"
+  },
+  {
+    "number": 79,
+    "koreanName": "혹삼천발이",
+    "scientificName": "Gorgonocephalus tuberosus"
+  },
+  {
+    "koreanName": "뱀털거미불가사리과(Ophiocomidae)"
+  },
+  {
+    "number": 80,
+    "koreanName": "빨간등거미불가사리",
+    "scientificName": "Ophiomastix mixta"
+  },
+  {
+    "koreanName": "가죽거미불가사리과(Ophiodermatidae)"
+  },
+  {
+    "number": 81,
+    "koreanName": "뱀거미불가사리 Ophiarachnella",
+    "scientificName": "gorgonia"
+  },
+  {
+    "number": 82,
+    "koreanName": "빗거미불가사리",
+    "scientificName": "Ophiopsammus anchista"
+  },
+  {
+    "number": "피부거미불가사리과(Ophiomyxidae)",
+    "koreanName": "피부거미불가사리과(Ophiomyxidae)",
+    "scientificName": "피부거미불가사리과(Ophiomyxidae)",
+    "notes": "피부거미불가사리과(Ophiomyxidae)"
+  },
+  {
+    "number": 83,
+    "koreanName": "피부거미불가사리",
+    "scientificName": "Ophiomyxa australis"
+  },
+  {
+    "number": "빗살거미불가사리과(Ophiuridae)",
+    "koreanName": "빗살거미불가사리과(Ophiuridae)",
+    "scientificName": "빗살거미불가사리과(Ophiuridae)",
+    "notes": "빗살거미불가사리과(Ophiuridae)"
+  },
+  {
+    "number": 84,
+    "koreanName": "아기지붕거미불가사리",
+    "scientificName": "Stegophiura vivipara"
+  },
+  {
+    "number": "양목갯지렁이과(Amphinomidae)",
+    "koreanName": "양목갯지렁이과(Amphinomidae)",
+    "scientificName": "양목갯지렁이과(Amphinomidae)",
+    "notes": "양목갯지렁이과(Amphinomidae)"
+  },
+  {
+    "number": 1,
+    "koreanName": "노란풀양목갯지렁이",
+    "scientificName": "Chloeia flava"
+  },
+  {
+    "number": "갈구리갯지렁이과(Euphrosinidae)",
+    "koreanName": "갈구리갯지렁이과(Euphrosinidae)",
+    "scientificName": "갈구리갯지렁이과(Euphrosinidae)",
+    "notes": "갈구리갯지렁이과(Euphrosinidae)"
+  },
+  {
+    "number": 2,
+    "koreanName": "등갈구리갯지렁이",
+    "scientificName": "Euphrosine superba"
+  },
+  {
+    "number": "털갯지렁이과(Eunicidae)",
+    "koreanName": "털갯지렁이과(Eunicidae)",
+    "scientificName": "털갯지렁이과(Eunicidae)",
+    "notes": "털갯지렁이과(Eunicidae)"
+  },
+  {
+    "number": 3,
+    "koreanName": "왕털갯지렁이",
+    "scientificName": "Eunice aphroditois"
+  },
+  {
+    "number": 4,
+    "koreanName": "바위털갯지렁이",
+    "scientificName": "Marphysa sanguinea"
+  },
+  {
+    "number": 5,
+    "koreanName": "민머리털갯지렁이",
+    "scientificName": "Marphysa tamurai"
+  },
+  {
+    "number": "송곳갯지렁이과(Lumbrineridae)",
+    "koreanName": "송곳갯지렁이과(Lumbrineridae)",
+    "scientificName": "송곳갯지렁이과(Lumbrineridae)",
+    "notes": "송곳갯지렁이과(Lumbrineridae)"
+  },
+  {
+    "number": 6,
+    "koreanName": "긴다리송곳갯지렁이",
+    "scientificName": "Kuwaita heteropoda"
+  },
+  {
+    "number": 7,
+    "koreanName": "짧은다리송곳갯지렁이",
+    "scientificName": "Lumbrineris nipponica"
+  },
+  {
+    "number": 8,
+    "koreanName": "참송곳갯지렁이",
+    "scientificName": "Lumbrineris japonica"
+  },
+  {
+    "number": 9,
+    "koreanName": "긴자락송곳갯지렁이",
+    "scientificName": "Lumbrineris longifolia"
+  },
+  {
+    "number": "집갯지렁이과(Onuphidae)",
+    "koreanName": "집갯지렁이과(Onuphidae)",
+    "scientificName": "집갯지렁이과(Onuphidae)",
+    "notes": "집갯지렁이과(Onuphidae)"
+  },
+  {
+    "number": 10,
+    "koreanName": "털보집갯지렁이",
+    "scientificName": "Diopatra sugokai"
+  },
+  {
+    "number": 11,
+    "koreanName": "수염집갯지렁이",
+    "scientificName": "Protodiopatra willemoesii"
+  },
+  {
+    "number": "검은갯지렁이과(Arenicolidae)",
+    "koreanName": "검은갯지렁이과(Arenicolidae)",
+    "scientificName": "검은갯지렁이과(Arenicolidae)",
+    "notes": "검은갯지렁이과(Arenicolidae)"
+  },
+  {
+    "number": 12,
+    "koreanName": "큰검은갯지렁이",
+    "scientificName": "Abarenicola pacifica"
+  },
+  {
+    "number": "대나무갯지렁이과(Maldanidae)",
+    "koreanName": "대나무갯지렁이과(Maldanidae)",
+    "scientificName": "대나무갯지렁이과(Maldanidae)",
+    "notes": "대나무갯지렁이과(Maldanidae)"
+  },
+  {
+    "number": 13,
+    "koreanName": "한국대나무갯지렁이",
+    "scientificName": "Clymenella koreana"
+  },
+  {
+    "number": 14,
+    "koreanName": "꼬마대나무갯지렁이",
+    "scientificName": "Microclymene propecaudata"
+  },
+  {
+    "number": 15,
+    "koreanName": "톱대나무갯지렁이",
+    "scientificName": "Petaloproctus macrodentatus"
+  },
+  {
+    "number": "고슴도치갯지렁이과(Aphroditidae)",
+    "koreanName": "고슴도치갯지렁이과(Aphroditidae)",
+    "scientificName": "고슴도치갯지렁이과(Aphroditidae)",
+    "notes": "고슴도치갯지렁이과(Aphroditidae)"
+  },
+  {
+    "number": 16,
+    "koreanName": "가시고슴도치갯지렁이",
+    "scientificName": "Aphrodita aculeata"
+  },
+  {
+    "number": 17,
+    "koreanName": "예쁜이고슴도치갯지렁이",
+    "scientificName": "Aphrodita aphroditoides"
+  },
+  {
+    "number": 18,
+    "koreanName": "갈고리고슴도치갯지렁이",
+    "scientificName": "Aphrodita japonica"
+  },
+  {
+    "number": 19,
+    "koreanName": "무딘고슴도치갯지렁이",
+    "scientificName": "Aphrodita watasei"
+  },
+  {
+    "number": 20,
+    "koreanName": "매끈고슴도치갯지렁이",
+    "scientificName": "Laetmonice japonica"
+  },
+  {
+    "number": 21,
+    "koreanName": "톱니고슴도치갯지렁이",
+    "scientificName": "Pontogenia mcintoshi"
+  },
+  {
+    "number": "미갑갯지렁이과(Glyceridae)",
+    "koreanName": "미갑갯지렁이과(Glyceridae)",
+    "scientificName": "미갑갯지렁이과(Glyceridae)",
+    "notes": "미갑갯지렁이과(Glyceridae)"
+  },
+  {
+    "number": 22,
+    "koreanName": "짧은아가미미갑갯지렁이",
+    "scientificName": "Glycera alba"
+  },
+  {
+    "number": 23,
+    "koreanName": "참미갑갯지렁이",
+    "scientificName": "Glycera decipiens"
+  },
+  {
+    "number": 24,
+    "koreanName": "다발아가미미갑갯지렁이",
+    "scientificName": "Glycera dentribranchia"
+  },
+  {
+    "number": 25,
+    "koreanName": "치로리미갑갯지렁이",
+    "scientificName": "Glycera nicobarica"
+  },
+  {
+    "number": 26,
+    "koreanName": "오노미치미갑갯지렁이",
+    "scientificName": "Glycera onomichiensis"
+  },
+  {
+    "number": 27,
+    "koreanName": "청동미갑갯지렁이",
+    "scientificName": "Glycera subaenea"
+  },
+  {
+    "number": 28,
+    "koreanName": "긴아가미미갑갯지렁이",
+    "scientificName": "Glycera tridactyla"
+  },
+  {
+    "number": 29,
+    "koreanName": "어리미갑갯지렁이",
+    "scientificName": "Glycera unicornis"
+  },
+  {
+    "koreanName": "유령갯지렁이과(Terebellidae)"
+  },
+  {
+    "number": 62,
+    "koreanName": "괴물유령갯지렁이",
+    "scientificName": "Loimia medusa"
+  },
+  {
+    "number": 9,
+    "koreanName": "9. 태형동물(32종)"
+  },
+  {
+    "koreanName": "사슴뿔이끼벌레과(Adeonidae)"
+  },
+  {
+    "number": 1,
+    "koreanName": "넓적부리이끼벌레",
+    "scientificName": "Adeonella lichenoides"
+  },
+  {
+    "koreanName": "중앙조두체이끼벌레과(Bitectiporidae)"
+  },
+  {
+    "number": 2,
+    "koreanName": "철빛종이끼벌레",
+    "scientificName": "Metroperiella montferrandii"
+  },
+  {
+    "number": 3,
+    "koreanName": "작은조두체종이끼벌레",
+    "scientificName": "Metroperiella parviavicularia"
+  },
+  {
+    "number": 4,
+    "koreanName": "서해서가이끼벌레",
+    "scientificName": "Suhius rubescentis"
+  },
+  {
+    "koreanName": "다발이끼벌레과(Bugulidae)"
+  },
+  {
+    "number": 5,
+    "koreanName": "큰다발이끼벌레",
+    "scientificName": "Bugula neritina"
+  },
+  {
+    "number": 6,
+    "koreanName": "떡갈이끼벌레",
+    "scientificName": "Bugula robusta"
+  },
+  {
+    "koreanName": "단단이끼벌레과(Calloporidae)"
+  },
+  {
+    "number": 7,
+    "koreanName": "백령긴자루조두체이끼벌레",
+    "scientificName": "Cauloramphus dicki"
+  },
+  {
+    "number": 8,
+    "koreanName": "갈색가시이끼벌레",
+    "scientificName": "Cauloramphus korensis"
+  },
+  {
+    "number": 9,
+    "koreanName": "백령짧은자루조두체이끼벌레",
+    "scientificName": "Cauloramphus spencerjonesae"
+  },
+  {
+    "koreanName": "사탕이끼벌레과(Candidae)"
+  },
+  {
+    "number": 10,
+    "koreanName": "막대이은이끼벌레",
+    "scientificName": "Amastigia rudis"
+  },
+  {
+    "number": 11,
+    "koreanName": "볼록이은이끼벌레",
+    "scientificName": "Amastigia xishaensis"
+  },
+  {
+    "number": 12,
+    "koreanName": "보리이끼벌레",
+    "scientificName": "Caberea boryi"
+  },
+  {
+    "koreanName": "연쇄방이끼벌레과(Catenicellidae)"
+  },
+  {
+    "number": 13,
+    "koreanName": "미끈이이끼벌레",
+    "scientificName": "Catenicella elegans"
+  },
+  {
+    "koreanName": "마디이끼벌레과(Cellariidae)"
+  },
+  {
+    "number": 14,
+    "koreanName": "마디이끼벌레",
+    "scientificName": "Cellaria punctata"
+  },
+  {
+    "koreanName": "엘렉트라이끼벌레과(Electridae)"
+  },
+  {
+    "number": 15,
+    "koreanName": "육각이끼벌레",
+    "scientificName": "Conopeum hexagonum"
+  },
+  {
+    "koreanName": "방사이끼벌레과(Fenestrulinidae)"
+  },
+  {
+    "number": 16,
+    "koreanName": "방사이끼벌레",
+    "scientificName": "Fenestrulina malusii"
+  },
+  {
+    "number": 17,
+    "koreanName": "변이방사이끼벌레",
+    "scientificName": "Fenestrulina mutabilis"
+  },
+  {
+    "koreanName": "꼬인이끼벌레과(Flustridae)"
+  },
+  {
+    "number": 18,
+    "koreanName": "바구니이끼벌레",
+    "scientificName": "Gregarinidra corbula"
+  },
+  {
+    "koreanName": "망토이끼벌레과(Lacernidae)"
+  },
+  {
+    "number": 19,
+    "koreanName": "육모이끼벌레",
+    "scientificName": "Woosukia subhexagona"
+  },
+  {
+    "koreanName": "혹이끼벌레과(Lepraliellidae)"
+  },
+  {
+    "number": 20,
+    "koreanName": "세모섬유이끼벌레",
+    "scientificName": "Celleporaria triangula"
+  },
+  {
+    "koreanName": "막이끼벌레과(Membraniporidae)"
+  },
+  {
+    "number": 21,
+    "koreanName": "유연두겹막이끼벌레",
+    "scientificName": "Biflustra perfragilis"
+  },
+  {
+    "koreanName": "연구멍이끼벌레과(Phidoloporidae)"
+  },
+  {
+    "number": 22,
+    "scientificName": "Iodictyum axillare"
+  },
+  {
+    "number": 23,
+    "koreanName": "빨간망이끼벌레 섬세망이끼벌레 태양연구멍이끼벌레",
+    "scientificName": "Iodictyum deliciosum Phidolopora pacifica"
+  },
+  {
+    "number": 25,
+    "koreanName": "등색망이끼벌레",
+    "scientificName": "Reteporellina denticulata"
+  },
+  {
+    "number": "입이끼벌레과(Smittinidae)",
+    "koreanName": "입이끼벌레과(Smittinidae)",
+    "scientificName": "입이끼벌레과(Smittinidae)",
+    "notes": "입이끼벌레과(Smittinidae)"
+  },
+  {
+    "number": 26,
+    "koreanName": "측입이끼벌레",
+    "scientificName": "Parasmittina areolata"
+  },
+  {
+    "number": 27,
+    "koreanName": "반향측입이끼벌레",
+    "scientificName": "Parasmittina contraria"
+  },
+  {
+    "number": 28,
+    "koreanName": "배조두체측입이끼벌레",
+    "scientificName": "Parasmittina pyriformis"
+  },
+  {
+    "number": "안방이끼벌레과(Thalamoporellidae)",
+    "koreanName": "안방이끼벌레과(Thalamoporellidae)",
+    "scientificName": "안방이끼벌레과(Thalamoporellidae)",
+    "notes": "안방이끼벌레과(Thalamoporellidae)"
+  },
+  {
+    "number": 29,
+    "koreanName": "미끈안방이끼벌레",
+    "scientificName": "Thalamoporella lioticha"
+  },
+  {
+    "number": "물구멍이끼벌레과(Watersiporidae)",
+    "koreanName": "물구멍이끼벌레과(Watersiporidae)",
+    "scientificName": "물구멍이끼벌레과(Watersiporidae)",
+    "notes": "물구멍이끼벌레과(Watersiporidae)"
+  },
+  {
+    "number": 30,
+    "koreanName": "큰입이끼벌레",
+    "scientificName": "Watersipora platypora"
+  },
+  {
+    "number": "Flustrellidridae",
+    "koreanName": "Flustrellidridae",
+    "scientificName": "Flustrellidridae",
+    "notes": "Flustrellidridae"
+  },
+  {
+    "number": 31,
+    "koreanName": "무사이끼벌레",
+    "scientificName": "Flustrellidra armata"
+  },
+  {
+    "number": "수염이끼벌레과(Crisiidae)",
+    "koreanName": "수염이끼벌레과(Crisiidae)",
+    "scientificName": "수염이끼벌레과(Crisiidae)",
+    "notes": "수염이끼벌레과(Crisiidae)"
+  },
+  {
+    "number": 32,
+    "koreanName": "흰수염이끼벌레",
+    "scientificName": "Crisia eburneodenticulata"
+  },
+  {
+    "scientificName": "버섯유령멍게과(Diazonidae)",
+    "notes": "버섯유령멍게과(Diazonidae)"
+  },
+  {
+    "number": 1,
+    "scientificName": "Syndiazona grandis"
+  },
+  {
+    "scientificName": "만두멍게과(Polyclinidae)",
+    "notes": "만두멍게과(Polyclinidae)"
+  },
+  {
+    "number": 2,
+    "scientificName": "Halocynthia aurantium"
+  },
+  {
+    "number": 3,
+    "scientificName": "Halocynthia hilgendorfi igaboja"
+  },
+  {
+    "number": 4,
+    "scientificName": "Pyura squamata"
+  },
+  {
+    "number": 5,
+    "scientificName": "Aplidium pliciferum"
+  },
+  {
+    "number": 6,
+    "scientificName": "Polyclinum saturnium"
+  },
+  {
+    "number": 7,
+    "scientificName": "Synoicum clavatum"
+  },
+  {
+    "scientificName": "만두멍게붙이과(Pseudodistoma)",
+    "notes": "만두멍게붙이과(Pseudodistoma)"
+  },
+  {
+    "number": 8,
+    "scientificName": "Pseudodistoma antinboja"
+  },
+  {
+    "scientificName": "코렐리과(Corellidae)",
+    "notes": "코렐리과(Corellidae)"
+  },
+  {
+    "number": 9,
+    "scientificName": "Chelyosoma dofleini"
+  },
+  {
+    "scientificName": "유령멍게과(Cionidae)",
+    "notes": "유령멍게과(Cionidae)"
+  },
+  {
+    "scientificName": "멍게과(Pyuridae)",
+    "notes": "멍게과(Pyuridae)"
+  },
+  {
+    "number": 10,
+    "scientificName": "Halocynthia cactus"
+  },
+  {
+    "number": 11,
+    "scientificName": "Herdmania mirabilis"
+  },
+  {
+    "number": 12,
+    "scientificName": "Herdmania momus"
+  },
+  {
+    "number": 13,
+    "scientificName": "Pyura sacciformis"
+  },
+  {
+    "number": 14,
+    "scientificName": "Halocynthia hilgendorfi ritteri"
+  },
+  {
+    "scientificName": "미더덕과(Styelidae)",
+    "notes": "미더덕과(Styelidae)"
+  },
+  {
+    "number": 15,
+    "scientificName": "Styela coriacea"
+  },
+  {
+    "number": 16,
+    "scientificName": "Styela longipedata"
+  },
+  {
+    "number": 17,
+    "scientificName": "Eusynstyela monotestis"
+  },
+  {
+    "number": 18,
+    "scientificName": "Styela canopus"
+  },
+  {
+    "koreanName": "개맛과(Lingulidae)"
+  },
+  {
+    "number": 1,
+    "koreanName": "큰개맛",
+    "scientificName": "Lingula adamsi"
+  },
+  {
+    "number": 2,
+    "koreanName": "개맛",
+    "scientificName": "Lingula anatina"
+  },
+  {
+    "koreanName": "붉은빛조개사돈과(Laqueidae)"
+  },
+  {
+    "number": 3,
+    "koreanName": "붉은빛조개사돈",
+    "scientificName": "Laqueus rubellus"
+  },
+  {
+    "koreanName": "고려조개사돈과(Terebrataliidae)"
+  },
+  {
+    "number": 4,
+    "koreanName": "세로줄조개사돈",
+    "scientificName": "Coptothyris grayi"
+  },
+  {
+    "number": 5,
+    "koreanName": "고려조개사돈",
+    "scientificName": "Terebratalia coreanica"
+  },
+  {
+    "koreanName": "납작털배벌레과(Planodasyidae)"
+  },
+  {
+    "number": 1,
+    "koreanName": "어리납작털배벌레",
+    "scientificName": "Crasiella clauseni"
+  },
+  {
+    "koreanName": "등가시털배벌레과(Thaumastodermatidae)"
+  },
+  {
+    "number": 2,
+    "koreanName": "갑옷털배벌레",
+    "scientificName": "Diplodasys ankeli"
+  },
+  {
+    "number": 3,
+    "koreanName": "화려분지털배벌레",
+    "scientificName": "Tetranchyroderma aethesbregmum"
+  },
+  {
+    "number": 4,
+    "koreanName": "비등분지털배벌레",
+    "scientificName": "Tetranchyroderma anisoankyrum"
+  },
+  {
+    "number": 5,
+    "koreanName": "고려분지털배벌레",
+    "scientificName": "Tetranchyroderma coreense"
+  },
+  {
+    "number": 6,
+    "koreanName": "길쭉분지털배벌레",
+    "scientificName": "Tetranchyroderma gracilium"
+  },
+  {
+    "number": 7,
+    "koreanName": "훈수분지털배벌레",
+    "scientificName": "Tetranchyroderma hoonsooi"
+  },
+  {
+    "number": 8,
+    "koreanName": "이형분지털배벌레",
+    "scientificName": "Tetranchyroderma insolitum"
+  },
+  {
+    "number": 9,
+    "koreanName": "동양예쁜털배벌레",
+    "scientificName": "Ptychostomella orientalis"
+  },
+  {
+    "number": 10,
+    "koreanName": "돌기예쁜털배벌레",
+    "scientificName": "Ptychostomella papillata"
+  },
+  {
+    "koreanName": "발가락털배벌레과(Dactylopodolidae)"
+  },
+  {
+    "number": 11,
+    "koreanName": "쌍낭무딘털배벌레",
+    "scientificName": "Dendrodasys duplus"
+  },
+  {
+    "number": 1,
+    "scientificName": "Barentsia discreta"
+  }
+]

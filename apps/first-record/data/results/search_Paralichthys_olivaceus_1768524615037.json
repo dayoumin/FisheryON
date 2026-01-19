@@ -1,0 +1,323 @@
+{
+  "request": {
+    "scientificName": "Paralichthys olivaceus",
+    "synonyms": [],
+    "maxResults": 20,
+    "searchStrategy": "both"
+  },
+  "result": {
+    "scientificName": "Paralichthys olivaceus",
+    "totalFound": 20,
+    "items": [
+      {
+        "id": "cinii_1390853649478888064_8",
+        "source": "cinii",
+        "title": "Uber die Galle einiger Fischarten, namlich 〟Hirame〝-Fisch, Paralichthys olivaceus u. 〟Suketo〝-Fisch, Theragra cholcogramma (Pallas).",
+        "authors": [
+          "Sihn Tai Sihk",
+          "Kim Chai Heung"
+        ],
+        "year": 1938,
+        "journal": "Arbeiten aus der Medizinischen Fakultät zu Okayama",
+        "volume": "6",
+        "pages": "49-53",
+        "url": "https://cir.nii.ac.jp/crid/1390853649478888064",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_0",
+        "source": "jstage",
+        "title": "Studies on the Population of the Valuable Aquatic Animal in the Inland Sea of Yamagnchi Prefecture\n      山口縣瀬戸内海に於ける重要生物の資源學的研究",
+        "authors": [],
+        "year": 1951,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/16/12/16_12_179/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/16/12/16_12_179/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282681391658496_9",
+        "source": "cinii",
+        "title": "山口縣瀬戸内海に於ける重要生物の資源學的研究",
+        "authors": [
+          "前川 兼佑",
+          "松清 恵一"
+        ],
+        "year": 1951,
+        "journal": "日本水産学会誌",
+        "volume": "16",
+        "pages": "179-181",
+        "url": "https://cir.nii.ac.jp/crid/1390282681391658496",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1570572699264574336_10",
+        "source": "cinii",
+        "title": "山口県瀬戸内海に於ける重要生物の資源学的研究, 第2報, ヒラメParalichthys olivaceus(Temminck et Schlegel)の年令査定について",
+        "authors": [
+          "前川兼佑"
+        ],
+        "year": 1951,
+        "journal": "日水誌",
+        "volume": "16",
+        "pages": "179-181",
+        "url": "https://cir.nii.ac.jp/crid/1570572699264574336",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206414321536_14",
+        "source": "cinii",
+        "title": "魚肉のビタミンAに關する研究-II",
+        "authors": [
+          "平尾 秀一",
+          "山田 充阿彌",
+          "菊地 嶺"
+        ],
+        "year": 1954,
+        "journal": "日本水産学会誌",
+        "volume": "20",
+        "pages": "736-740",
+        "url": "https://cir.nii.ac.jp/crid/1390001206414321536",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282681386533376_16",
+        "source": "cinii",
+        "title": "硬骨魚類, 特に鯉の Langerhans 氏島の組織学的, 細胞学的並びに電子顕微鏡的研究",
+        "authors": [
+          "渡辺 昭"
+        ],
+        "year": 1960,
+        "journal": "Ａｒｃｈｉｖｕｍ　ｈｉｓｔｏｌｏｇｉｃｕｍ　ｊａｐｏｎｉｃｕｍ",
+        "volume": "19",
+        "pages": "279-330",
+        "url": "https://cir.nii.ac.jp/crid/1390282681386533376",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206417775616_17",
+        "source": "cinii",
+        "title": "OTC, CTCの保鮮の効果と抵抗菌の増加の意義",
+        "authors": [
+          "河端 俊治",
+          "阪口 玄二",
+          "坂口 澄子",
+          "中村 友光子",
+          "赤野 多恵子",
+          "興津 知明"
+        ],
+        "year": 1960,
+        "journal": "日本水産学会誌",
+        "volume": "26",
+        "pages": "300-311",
+        "url": "https://cir.nii.ac.jp/crid/1390001206417775616",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_1",
+        "source": "jstage",
+        "title": "Studies on the Storage of Dehydrated Food by Freeze-Drying. Part II\n      凍結乾燥食品の貯蔵に関する研究(第2報)",
+        "authors": [],
+        "year": 1961,
+        "journal": "Journal for the Utilization of Agricultural Products\n      農産加工技術研究會誌",
+        "url": "https://www.jstage.jst.go.jp/article/nskkk1953/8/6/8_6_302/_article\n      https://www.jstage.jst.go.jp/article/nskkk1953/8/6/8_6_302/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001205372630784_12",
+        "source": "cinii",
+        "title": "凍結乾燥食品の貯蔵に関する研究(第2報)",
+        "authors": [
+          "黒木 柾吉",
+          "木村 進"
+        ],
+        "year": 1961,
+        "journal": "農産加工技術研究會誌",
+        "volume": "8",
+        "pages": "302-306",
+        "url": "https://cir.nii.ac.jp/crid/1390001205372630784",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206409631872_15",
+        "source": "cinii",
+        "title": "魚類の血管嚢 (Saccus vasculosus) に関する組織学的研究",
+        "authors": [
+          "片岸 道也"
+        ],
+        "year": 1961,
+        "journal": "Ａｒｃｈｉｖｕｍ　ｈｉｓｔｏｌｏｇｉｃｕｍ　ｊａｐｏｎｉｃｕｍ",
+        "volume": "21",
+        "pages": "369-385",
+        "url": "https://cir.nii.ac.jp/crid/1390001206409631872",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1572543026128285184_7",
+        "source": "cinii",
+        "title": "A description of the important morphological characters of the eggs and larvae of the two flat fishes, Paralichthys olivaceus (T&S) and Zebrias zebra (Bloch)",
+        "authors": [
+          "ZHANG XW"
+        ],
+        "year": 1965,
+        "journal": "Acta Oceanol Sin",
+        "volume": "7",
+        "pages": "158-173",
+        "url": "https://cir.nii.ac.jp/crid/1572543026128285184",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_9",
+        "source": "jstage",
+        "title": "Development of Median and Paired Fin Skeleton of Paralichthys olivaceus (Pleuronectiformes: Paralichthyidae)\n      ヒラメの鰭支持骨の発達",
+        "authors": [],
+        "year": 1985,
+        "journal": "Japanese Journal of Ichthyology\n      魚類学雑誌",
+        "url": "https://www.jstage.jst.go.jp/article/jji1950/31/4/31_4_398/_article\n      https://www.jstage.jst.go.jp/article/jji1950/31/4/31_4_398/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_3",
+        "source": "jstage",
+        "title": "Chromosomes of Flounder, Paralichthys olivaceus",
+        "authors": [],
+        "year": 1986,
+        "journal": "Proceedings of the Japan Academy, Series B\n      Proceedings of the Japan Academy, Series B",
+        "url": "https://www.jstage.jst.go.jp/article/pjab1977/62/6/62_6_194/_article\n      https://www.jstage.jst.go.jp/article/pjab1977/62/6/62_6_194/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_23",
+        "source": "jstage",
+        "title": "Histopathological Study on Diseased Hirame (Japanese Flounder; Paralichthys olivaceus) Infected with Rhabdovirus olivaceus(Hirame Rhabdovirus; HRV)\n      HRV (Hirame rhabdovirus; Rhabdovirus olivaceus)感染ヒラメの病理組織学的検討",
+        "authors": [],
+        "year": 1988,
+        "journal": "Fish Pathology\n      魚病研究",
+        "url": "https://www.jstage.jst.go.jp/article/jsfp1966/23/2/23_2_117/_article\n      https://www.jstage.jst.go.jp/article/jsfp1966/23/2/23_2_117/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1570009750344674304_15",
+        "source": "cinii",
+        "title": "Effect of rotifer enriched with fat‐soluble vitamins on occurrence of albinism in hatchery‐reared hirame; Paralichthys olivaceus (preliminary report)",
+        "authors": [
+          "MIKI N"
+        ],
+        "year": 1988,
+        "journal": "Aquacult. Sci.",
+        "volume": "36",
+        "pages": "91-96",
+        "url": "https://cir.nii.ac.jp/crid/1570009750344674304",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_17",
+        "source": "jstage",
+        "title": "Erratum to :  Histopathology of the Skin of Yearling Japanese Flounder Paralichthys olivaceus Infected with the Flagellate Ichthyobodo sp.\n      訂正",
+        "authors": [],
+        "year": 1990,
+        "journal": "Fish Pathology\n      魚病研究",
+        "url": "https://www.jstage.jst.go.jp/article/jsfp1966/25/4/25_4_262/_article\n      https://www.jstage.jst.go.jp/article/jsfp1966/25/4/25_4_262/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_49",
+        "source": "jstage",
+        "title": "Change of Susceptibility to Thermal Shock in Developing Eggs of Japanese Halibut, Paralichthys olivaceus\n      ヒラメ, Paralichthys olivaceus卵の発生に伴う高温耐性の変化",
+        "authors": [],
+        "year": 1992,
+        "journal": "Aquaculture Science\n      水産増殖",
+        "url": "https://www.jstage.jst.go.jp/article/aquaculturesci1953/40/1/40_1_1/_article\n      https://www.jstage.jst.go.jp/article/aquaculturesci1953/40/1/40_1_1/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_24",
+        "source": "jstage",
+        "title": "Age and Growth of Japanese Flounder Paralichthys olivaceus in the Sea of South-west Kyushu, Japan\n      九州南西海域産ヒラメParalichthys olivaceusの年齢と成長",
+        "authors": [],
+        "year": 1995,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/61/4/61_4_505/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/61/4/61_4_505/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_28",
+        "source": "jstage",
+        "title": "Diurnal Periodicity in Testicular Activity in the Japanese Flounder Paralichthys olivaceus",
+        "authors": [],
+        "year": 1995,
+        "journal": "Fisheries science\n      Fisheries science",
+        "url": "https://www.jstage.jst.go.jp/article/fishsci1994/61/1/61_1_17/_article\n      https://www.jstage.jst.go.jp/article/fishsci1994/61/1/61_1_17/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1523106604814763136_37",
+        "source": "cinii",
+        "title": "Feeding Dynamics of the Artificially Raised Juvenile Fish of Olive Flounder Paralichthys olivaceus and Ocellate Puffer Takifugu rubripes",
+        "authors": [
+          "Kei Takizawa",
+          "Toyo Takami",
+          "Susumu Matsuno"
+        ],
+        "year": 1996,
+        "journal": "Fisheries science",
+        "volume": "62",
+        "pages": "156-160",
+        "url": "https://cir.nii.ac.jp/crid/1523106604814763136",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-16T00:50:15.037Z"
+}

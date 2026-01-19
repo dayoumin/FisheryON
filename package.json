@@ -1,0 +1,40 @@
+{
+  "name": "fishery-on",
+  "version": "1.0.0",
+  "private": true,
+  "description": "수산과학 통합 플랫폼 - 학명검증, 최초기록, 문헌정보, 통계분석",
+  "author": "National Institute of Fisheries Science",
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "dev:validator": "turbo run dev --filter=@fisheryON/validator",
+    "dev:first-record": "turbo run dev --filter=@fisheryON/first-record",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "type-check": "turbo run type-check",
+    "test": "turbo run test",
+    "clean": "turbo run clean && rm -rf node_modules .turbo",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx}": "eslint --fix",
+    "*.{ts,tsx,js,jsx,json,md}": "prettier --write"
+  },
+  "devDependencies": {
+    "@fisheryON/eslint-config": "workspace:*",
+    "@fisheryON/prettier-config": "workspace:*",
+    "@fisheryON/tsconfig": "workspace:*",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.1.2",
+    "prettier": "^3.3.3",
+    "turbo": "^2.3.0"
+  }
+}

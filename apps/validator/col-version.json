@@ -1,0 +1,10 @@
+{
+  "modified": "2025-10-10T05:48:28.605163",
+  "version": "2025-10-09",
+  "alias": "COL25.10",
+  "title": "Catalogue of Life",
+  "issued": "2025-10-09",
+  "description": "The Catalogue of Life is an assembly of expert-based global species checklists with the aim to build a comprehensive catalogue of all known species of organisms on Earth. \nContinuous progress is made towards completion, but for now, it probably includes just over 80% of the world’s known species. \nThe Catalogue of Life estimates 2.3M extant species on the planet recognised by taxonomists at present time. \nThis means that for many groups it continues to be deficient, and users may notice that many species are still missing from the Catalogue.\n\n### What's new in October 2025 edition?  \n\n#### 90 checklists have been updated:\n \n * 3i Auchenorrhyncha\n * Entiminae\n * FishBase via Aphia at VLIZ\n * ITIS\n * LWS fleas\n * Scarabs\n * Sesiidae    \n * SF Aphid\n * SF Chrysididae\n * SF Coreoidea\n * SF Dermaptera\n * SF Embioptera\n * SF Isoptera\n * SF Lygaeoidea\n * SF Mantodea     \n * SF Orthoptera\n * SF Phasmida\n * SF Plecoptera\n * SF Psocodea\n * WCO\n * WCVP\n * WOL\n * World Ferns\n * World Plants\n * WoRMS, 66 checklists\n\n  #### Other changes:\n * 3i Auchenorrhyncha replaced superfamilies Fulgoroidea from FLOW and Cercopoidea from COOL.\n * LDL Neuropterida of Jul 2018 was re-synced with a correction for the paleotaxa visibility above the genus rank.\n * Systema Dipterorum ver. 5.6 of Dec 2024 was re-synced.",
+  "lastChecked": "2025-11-14T05:41:32.477Z",
+  "checkedBy": "check-col-version.js"
+}

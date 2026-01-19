@@ -1,0 +1,340 @@
+/**
+ * 데스크탑 앱 전용 디자인 시스템
+ * 일관된 폰트, 색상, 간격 등을 정의합니다.
+ */
+
+/* ========================================
+   Typography System
+   ======================================== */
+.desktop-app {
+  /* Base font settings */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SF Mono", Monaco, "Cascadia Code", "Roboto Mono", Consolas, "Courier New", monospace;
+
+  /* Font sizes - 일관된 크기 시스템 */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px - 기본 본문 */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.125rem;   /* 18px - 섹션 제목 */
+  --text-xl: 1.25rem;    /* 20px - 페이지 제목 */
+  --text-2xl: 1.5rem;    /* 24px */
+
+  /* Font weights */
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  /* Line heights */
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+  /* Spacing System */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+}
+
+/* ========================================
+   Global Typography Rules
+   ======================================== */
+.desktop-app {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  font-weight: var(--font-normal);
+}
+
+/* Page Headers - 모든 페이지 제목 통일 */
+.desktop-page-header {
+  font-size: var(--text-xl) !important;
+  font-weight: var(--font-semibold) !important;
+  line-height: var(--leading-tight);
+  color: rgb(17, 24, 39);
+}
+
+.dark .desktop-page-header {
+  color: rgb(243, 244, 246);
+}
+
+/* Page Subtitle - 페이지 부제목 */
+.desktop-page-subtitle {
+  font-size: var(--text-sm) !important;
+  font-weight: var(--font-normal) !important;
+  color: rgb(107, 114, 128);
+  margin-top: var(--space-1);
+}
+
+.dark .desktop-page-subtitle {
+  color: rgb(156, 163, 175);
+}
+
+/* Section Headers - 카드 제목 등 */
+.desktop-section-header {
+  font-size: var(--text-base) !important;
+  font-weight: var(--font-medium) !important;
+  color: rgb(31, 41, 55);
+}
+
+.dark .desktop-section-header {
+  color: rgb(229, 231, 235);
+}
+
+/* Body Text - 일반 본문 */
+.desktop-body-text {
+  font-size: var(--text-sm) !important;
+  font-weight: var(--font-normal) !important;
+  line-height: var(--leading-normal);
+  color: rgb(75, 85, 99);
+}
+
+.dark .desktop-body-text {
+  color: rgb(209, 213, 219);
+}
+
+/* Small Text - 작은 설명 텍스트 */
+.desktop-small-text {
+  font-size: var(--text-xs) !important;
+  color: rgb(107, 114, 128);
+}
+
+.dark .desktop-small-text {
+  color: rgb(156, 163, 175);
+}
+
+/* Monospace Text - 학명 등 */
+.desktop-mono-text {
+  font-family: var(--font-mono) !important;
+  font-size: var(--text-sm) !important;
+}
+
+/* ========================================
+   Component Specific Styles
+   ======================================== */
+
+/* Sidebar Menu Items */
+.desktop-sidebar-item {
+  font-size: var(--text-sm) !important;
+  font-weight: var(--font-normal);
+  padding: var(--space-2) var(--space-3);
+  height: 36px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.desktop-sidebar-item.active {
+  font-weight: var(--font-medium);
+}
+
+.desktop-sidebar-item svg {
+  width: 16px !important;
+  height: 16px !important;
+  flex-shrink: 0;
+}
+
+/* Sidebar Header */
+.desktop-sidebar-header {
+  font-size: var(--text-sm) !important;
+  font-weight: var(--font-medium) !important;
+  padding: var(--space-4);
+}
+
+.desktop-sidebar-header svg {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+/* Buttons - 일관된 버튼 스타일 */
+.desktop-button {
+  font-size: var(--text-sm) !important;
+  font-weight: var(--font-medium);
+  padding: var(--space-2) var(--space-3);
+  height: 36px;
+}
+
+.desktop-button-sm {
+  font-size: var(--text-xs) !important;
+  padding: var(--space-1) var(--space-2);
+  height: 32px;
+}
+
+/* Cards */
+.desktop-card {
+  padding: var(--space-4);
+}
+
+.desktop-card-header {
+  padding: var(--space-4);
+  padding-bottom: var(--space-3);
+}
+
+.desktop-card-content {
+  padding: var(--space-4);
+  padding-top: 0;
+}
+
+/* Tables */
+.desktop-table th {
+  font-size: var(--text-sm) !important;
+  font-weight: var(--font-medium) !important;
+  padding: var(--space-3) var(--space-4);
+}
+
+.desktop-table td {
+  font-size: var(--text-sm) !important;
+  padding: var(--space-3) var(--space-4);
+}
+
+/* Forms */
+.desktop-label {
+  font-size: var(--text-sm) !important;
+  font-weight: var(--font-medium) !important;
+  color: rgb(55, 65, 81);
+}
+
+.dark .desktop-label {
+  color: rgb(209, 213, 219);
+}
+
+.desktop-input {
+  font-size: var(--text-sm) !important;
+  height: 36px;
+  padding: var(--space-2) var(--space-3);
+}
+
+/* Tabs */
+.desktop-tab-trigger {
+  font-size: var(--text-sm) !important;
+  font-weight: var(--font-medium);
+  padding: var(--space-2) var(--space-4);
+  height: 40px;
+}
+
+.desktop-tab-trigger svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* ========================================
+   Layout & Spacing
+   ======================================== */
+
+/* Page Container */
+.desktop-page-container {
+  padding: var(--space-6);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Section Spacing */
+.desktop-section {
+  margin-bottom: var(--space-6);
+}
+
+.desktop-section:last-child {
+  margin-bottom: 0;
+}
+
+/* ========================================
+   Utilities
+   ======================================== */
+
+/* Icon Sizes */
+.desktop-icon-xs { width: 12px !important; height: 12px !important; }
+.desktop-icon-sm { width: 16px !important; height: 16px !important; }
+.desktop-icon-md { width: 20px !important; height: 20px !important; }
+.desktop-icon-lg { width: 24px !important; height: 24px !important; }
+
+/* Consistent Gaps */
+.desktop-gap-1 { gap: var(--space-1) !important; }
+.desktop-gap-2 { gap: var(--space-2) !important; }
+.desktop-gap-3 { gap: var(--space-3) !important; }
+.desktop-gap-4 { gap: var(--space-4) !important; }
+
+/* ========================================
+   Help Panel Specific
+   ======================================== */
+
+.desktop-help-panel {
+  width: 360px;
+  background: white;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.dark .desktop-help-panel {
+  background: rgb(31, 41, 55);
+}
+
+.desktop-help-panel-header {
+  padding: var(--space-4);
+  border-bottom: 1px solid rgb(229, 231, 235);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dark .desktop-help-panel-header {
+  border-bottom-color: rgb(55, 65, 81);
+}
+
+.desktop-help-panel-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-4);
+}
+
+.desktop-help-section {
+  margin-bottom: var(--space-4);
+  border: 1px solid rgb(229, 231, 235);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dark .desktop-help-section {
+  border-color: rgb(55, 65, 81);
+}
+
+.desktop-help-section-header {
+  padding: var(--space-3);
+  background: rgb(249, 250, 251);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+}
+
+.dark .desktop-help-section-header {
+  background: rgb(17, 24, 39);
+}
+
+.desktop-help-section-content {
+  padding: var(--space-3);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+
+/* ========================================
+   Responsive Adjustments
+   ======================================== */
+
+@media (max-width: 1280px) {
+  .desktop-page-container {
+    max-width: 1024px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .desktop-page-container {
+    padding: var(--space-4);
+  }
+}

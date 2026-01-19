@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "database": "MBRIS",
+    "analyzedAt": "2025-11-11T04:19:31.053Z",
+    "description": "MBRIS 데이터베이스 내부 중복 분석"
+  },
+  "statistics": {
+    "totalKoreanNames": 8720,
+    "totalScientificNames": 8729,
+    "koreanDuplicateCount": 0,
+    "scientificDuplicateCount": 0
+  },
+  "koreanDuplicates": {
+    "count": 0,
+    "description": "동일한 국명이 여러 학명에 매핑된 경우",
+    "duplicates": {}
+  },
+  "scientificDuplicates": {
+    "count": 0,
+    "description": "동일한 학명이 여러 국명에 매핑된 경우",
+    "duplicates": {}
+  }
+}

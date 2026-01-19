@@ -1,0 +1,446 @@
+{
+  "request": {
+    "scientificName": "Paralichthys olivaceus",
+    "synonyms": [
+      "Hippoglossus olivaceus",
+      "Pseudorhombus olivaceus",
+      "Paralichthys olivaceus"
+    ],
+    "sources": [
+      "jstage",
+      "cinii",
+      "gbif",
+      "obis"
+    ],
+    "maxResults": 30,
+    "searchStrategy": "both"
+  },
+  "result": {
+    "scientificName": "Paralichthys olivaceus",
+    "totalFound": 26,
+    "items": [
+      {
+        "id": "cinii_1390853649478888064_8",
+        "source": "cinii",
+        "title": "Uber die Galle einiger Fischarten, namlich 〟Hirame〝-Fisch, Paralichthys olivaceus u. 〟Suketo〝-Fisch, Theragra cholcogramma (Pallas).",
+        "authors": [
+          "Sihn Tai Sihk",
+          "Kim Chai Heung"
+        ],
+        "year": 1938,
+        "journal": "Arbeiten aus der Medizinischen Fakultät zu Okayama",
+        "volume": "6",
+        "pages": "49-53",
+        "url": "https://cir.nii.ac.jp/crid/1390853649478888064",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_0",
+        "source": "jstage",
+        "title": "Studies on the Population of the Valuable Aquatic Animal in the Inland Sea of Yamagnchi Prefecture\n      山口縣瀬戸内海に於ける重要生物の資源學的研究",
+        "authors": [],
+        "year": 1951,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/16/12/16_12_179/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/16/12/16_12_179/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282681391658496_9",
+        "source": "cinii",
+        "title": "山口縣瀬戸内海に於ける重要生物の資源學的研究",
+        "authors": [
+          "前川 兼佑",
+          "松清 恵一"
+        ],
+        "year": 1951,
+        "journal": "日本水産学会誌",
+        "volume": "16",
+        "pages": "179-181",
+        "url": "https://cir.nii.ac.jp/crid/1390282681391658496",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1570572699264574336_10",
+        "source": "cinii",
+        "title": "山口県瀬戸内海に於ける重要生物の資源学的研究, 第2報, ヒラメParalichthys olivaceus(Temminck et Schlegel)の年令査定について",
+        "authors": [
+          "前川兼佑"
+        ],
+        "year": 1951,
+        "journal": "日水誌",
+        "volume": "16",
+        "pages": "179-181",
+        "url": "https://cir.nii.ac.jp/crid/1570572699264574336",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_1",
+        "source": "jstage",
+        "title": "Studies on the Storage of Dehydrated Food by Freeze-Drying. Part II\n      凍結乾燥食品の貯蔵に関する研究(第2報)",
+        "authors": [],
+        "year": 1961,
+        "journal": "Journal for the Utilization of Agricultural Products\n      農産加工技術研究會誌",
+        "url": "https://www.jstage.jst.go.jp/article/nskkk1953/8/6/8_6_302/_article\n      https://www.jstage.jst.go.jp/article/nskkk1953/8/6/8_6_302/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206412476672_1",
+        "source": "cinii",
+        "title": "若狭湾に出現する子魚の食性に関する研究　ＩＩＩ　　タマガンゾウビラメ・メイタガレイ子魚の鉛直分布と食性",
+        "authors": [
+          "桑原 昭彦",
+          "鈴木 重喜"
+        ],
+        "year": 1983,
+        "journal": "日本水産学会誌",
+        "volume": "49",
+        "pages": "875-881",
+        "url": "https://cir.nii.ac.jp/crid/1390001206412476672",
+        "searchedName": "Pseudorhombus olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282681387541632_2",
+        "source": "cinii",
+        "title": "若狭湾におけるカレイ目魚類の初期生活史の研究　ＶＩＩＩ　　アラメガレイの初期生活史",
+        "authors": [
+          "南 卓志"
+        ],
+        "year": 1983,
+        "journal": "日本水産学会誌",
+        "volume": "49",
+        "pages": "533-539",
+        "url": "https://cir.nii.ac.jp/crid/1390282681387541632",
+        "searchedName": "Pseudorhombus olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_9",
+        "source": "jstage",
+        "title": "Development of Median and Paired Fin Skeleton of Paralichthys olivaceus (Pleuronectiformes: Paralichthyidae)\n      ヒラメの鰭支持骨の発達",
+        "authors": [],
+        "year": 1985,
+        "journal": "Japanese Journal of Ichthyology\n      魚類学雑誌",
+        "url": "https://www.jstage.jst.go.jp/article/jji1950/31/4/31_4_398/_article\n      https://www.jstage.jst.go.jp/article/jji1950/31/4/31_4_398/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_3",
+        "source": "jstage",
+        "title": "Chromosomes of Flounder, Paralichthys olivaceus",
+        "authors": [],
+        "year": 1986,
+        "journal": "Proceedings of the Japan Academy, Series B\n      Proceedings of the Japan Academy, Series B",
+        "url": "https://www.jstage.jst.go.jp/article/pjab1977/62/6/62_6_194/_article\n      https://www.jstage.jst.go.jp/article/pjab1977/62/6/62_6_194/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_23",
+        "source": "jstage",
+        "title": "Histopathological Study on Diseased Hirame (Japanese Flounder; Paralichthys olivaceus) Infected with Rhabdovirus olivaceus(Hirame Rhabdovirus; HRV)\n      HRV (Hirame rhabdovirus; Rhabdovirus olivaceus)感染ヒラメの病理組織学的検討",
+        "authors": [],
+        "year": 1988,
+        "journal": "Fish Pathology\n      魚病研究",
+        "url": "https://www.jstage.jst.go.jp/article/jsfp1966/23/2/23_2_117/_article\n      https://www.jstage.jst.go.jp/article/jsfp1966/23/2/23_2_117/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1570009750344674304_15",
+        "source": "cinii",
+        "title": "Effect of rotifer enriched with fat‐soluble vitamins on occurrence of albinism in hatchery‐reared hirame; Paralichthys olivaceus (preliminary report)",
+        "authors": [
+          "MIKI N"
+        ],
+        "year": 1988,
+        "journal": "Aquacult. Sci.",
+        "volume": "36",
+        "pages": "91-96",
+        "url": "https://cir.nii.ac.jp/crid/1570009750344674304",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_17",
+        "source": "jstage",
+        "title": "Erratum to :  Histopathology of the Skin of Yearling Japanese Flounder Paralichthys olivaceus Infected with the Flagellate Ichthyobodo sp.\n      訂正",
+        "authors": [],
+        "year": 1990,
+        "journal": "Fish Pathology\n      魚病研究",
+        "url": "https://www.jstage.jst.go.jp/article/jsfp1966/25/4/25_4_262/_article\n      https://www.jstage.jst.go.jp/article/jsfp1966/25/4/25_4_262/_article/-char/ja/",
+        "searchedName": "Paralichthys olivaceus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1523106604814763136_37",
+        "source": "cinii",
+        "title": "Feeding Dynamics of the Artificially Raised Juvenile Fish of Olive Flounder Paralichthys olivaceus and Ocellate Puffer Takifugu rubripes",
+        "authors": [
+          "Kei Takizawa",
+          "Toyo Takami",
+          "Susumu Matsuno"
+        ],
+        "year": 1996,
+        "journal": "Fisheries science",
+        "volume": "62",
+        "pages": "156-160",
+        "url": "https://cir.nii.ac.jp/crid/1523106604814763136",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282679694942720_1",
+        "source": "cinii",
+        "title": "Present Status and View of Fry Production Technology for Marine Finfish in Japan.",
+        "authors": [
+          "FUKUSHO Kunihiko"
+        ],
+        "year": 1996,
+        "journal": "水産増殖",
+        "volume": "44",
+        "pages": "539-546",
+        "url": "https://cir.nii.ac.jp/crid/1390282679694942720",
+        "searchedName": "Hippoglossus olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1523669554826484096_28",
+        "source": "cinii",
+        "title": "Larval morphometry of the Japanese flounder,Paralichthys olivaceus",
+        "authors": [
+          "Kouichi Kawamura",
+          "Kazumi Hosoya"
+        ],
+        "year": 1997,
+        "journal": "Ichthyological research : an official journal of the Ichthyological Society of Japan / The Ichthyological Society of Japan",
+        "volume": "44",
+        "pages": "389-398",
+        "url": "https://cir.nii.ac.jp/crid/1523669554826484096",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1570291226853697152_32",
+        "source": "cinii",
+        "title": "Genetic Features of Natural and Cultured Populations in Plaice (Paralichthys olivaceus)",
+        "authors": [
+          "LIU S.",
+          "Minoru IKEDA",
+          "Yoshihisa FUJIO"
+        ],
+        "year": 1997,
+        "journal": "Tohoku journal of agricultural research",
+        "volume": "47",
+        "pages": "85-96",
+        "url": "https://cir.nii.ac.jp/crid/1570291226853697152",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1360574094570190848_0",
+        "source": "cinii",
+        "title": "Ontogeny of Cholecystokinin-Immunoreactive Cells in the Digestive Tract of Atlantic Halibut, Hippoglossus hippoglossus, Larvae",
+        "authors": [
+          "Yuko Kamisaka",
+          "Geir K. Totland",
+          "Masatomo Tagawa",
+          "Tadahide Kurokawa",
+          "Tohru Suzuki",
+          "Masaru Tanaka",
+          "Ivar Rønnestad"
+        ],
+        "year": 2001,
+        "journal": "General and Comparative Endocrinology",
+        "volume": "123",
+        "pages": "31-37",
+        "url": "https://cir.nii.ac.jp/crid/1360574094570190848",
+        "searchedName": "Hippoglossus olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_0229ccbd-a42a-42b9-953d-87dcc1add0f6",
+        "source": "obis",
+        "title": "Paralichthys olivaceus [abd0001294] 47179.00",
+        "authors": [],
+        "year": "2006",
+        "journal": "abd0001294",
+        "volume": "KOBIS",
+        "pages": "47179.00",
+        "url": "https://obis.org/occurrence/0229ccbd-a42a-42b9-953d-87dcc1add0f6",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "HumanObservation | Korea, Republic of (34.30°N, 125.30°E) | 2006-12-16T12:00:00Z",
+        "relevanceScore": 0.5,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_2796dd60-4a3c-447b-bba7-fd864801695b",
+        "source": "obis",
+        "title": "Paralichthys olivaceus [abd0001290] 47175.00",
+        "authors": [],
+        "year": "2006",
+        "journal": "abd0001290",
+        "volume": "KOBIS",
+        "pages": "47175.00",
+        "url": "https://obis.org/occurrence/2796dd60-4a3c-447b-bba7-fd864801695b",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "HumanObservation | Korea, Republic of (37.20°N, 125.30°E) | 2006-03-16T12:00:00Z",
+        "relevanceScore": 0.5,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_3116fdd6-e51b-415c-a333-3214483c7c63",
+        "source": "obis",
+        "title": "Paralichthys olivaceus [abd0010299] 59303.00",
+        "authors": [],
+        "year": "2006",
+        "journal": "abd0010299",
+        "volume": "KOBIS",
+        "pages": "59303.00",
+        "url": "https://obis.org/occurrence/3116fdd6-e51b-415c-a333-3214483c7c63",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "HumanObservation | Korea, Republic of (37.30°N, 126.20°E) | 2006-05-16T12:00:00Z",
+        "relevanceScore": 0.5,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_679b94c3-48f6-4d06-952f-0db0519f15de",
+        "source": "obis",
+        "title": "Paralichthys olivaceus [abd0012541] 58747.00",
+        "authors": [],
+        "year": "2006",
+        "journal": "abd0012541",
+        "volume": "KOBIS",
+        "pages": "58747.00",
+        "url": "https://obis.org/occurrence/679b94c3-48f6-4d06-952f-0db0519f15de",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "HumanObservation | Korea, Republic of (36.10°N, 126.30°E) | 2006-05-16T12:00:00Z",
+        "relevanceScore": 0.5,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1870020692728544256_0",
+        "source": "cinii",
+        "title": "Genetic identification of fish eggs collected in Sendai Bay and off Johban, Japan",
+        "authors": [
+          "Taro Tega",
+          "Shinji Uehara",
+          "Kenji Saitoh"
+        ],
+        "year": 2008,
+        "journal": "Ichthyological Research",
+        "volume": "56",
+        "pages": "200-203",
+        "url": "https://cir.nii.ac.jp/crid/1870020692728544256",
+        "searchedName": "Pseudorhombus olivaceus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_2caa9069-d1fd-4a48-a747-9b2c71d7935f",
+        "source": "obis",
+        "title": "Paralichthys olivaceus (Temminck & Schlegel, 1846) [NSMT] 9186",
+        "authors": [],
+        "year": null,
+        "journal": "Fish collection of National Museum of Nature and Science",
+        "volume": "P",
+        "pages": "9186",
+        "url": "https://obis.org/occurrence/2caa9069-d1fd-4a48-a747-9b2c71d7935f",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "PreservedSpecimen | Sea of   Pref. Tsushima Is. Kamiagata Sago (34.63°N, 129.33°E) | 1969-08-18",
+        "relevanceScore": 0.7999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_78f488a2-250d-45db-9151-bf2437445db4",
+        "source": "obis",
+        "title": "Paralichthys olivaceus (Temminck & Schlegel, 1846) [NSMT] 5482",
+        "authors": [],
+        "year": null,
+        "journal": "Fish collection of National Museum of Nature and Science",
+        "volume": "P",
+        "pages": "5482",
+        "url": "https://obis.org/occurrence/78f488a2-250d-45db-9151-bf2437445db4",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "PreservedSpecimen | Sea of   Pref. Tsushima Is. Nishitomari Bay (34.65°N, 129.48°E) | 1968-07-20",
+        "relevanceScore": 0.7999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_858b7a00-698e-4309-b5f4-5d56bb13cd20",
+        "source": "obis",
+        "title": "Paralichthys olivaceus (Temminck & Schlegel, 1846) [NSMT] 9185",
+        "authors": [],
+        "year": null,
+        "journal": "Fish collection of National Museum of Nature and Science",
+        "volume": "P",
+        "pages": "9185",
+        "url": "https://obis.org/occurrence/858b7a00-698e-4309-b5f4-5d56bb13cd20",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "PreservedSpecimen | Sea of   Pref. Tsushima Is. Kamiagata Sago (34.63°N, 129.33°E) | 1969-08-18",
+        "relevanceScore": 0.7999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_bd2243aa-1fd9-4a1f-a78d-83d7e08164d4",
+        "source": "obis",
+        "title": "Paralichthys olivaceus (Temminck & Schlegel, 1846) [NSMT] 5481",
+        "authors": [],
+        "year": null,
+        "journal": "Fish collection of National Museum of Nature and Science",
+        "volume": "P",
+        "pages": "5481",
+        "url": "https://obis.org/occurrence/bd2243aa-1fd9-4a1f-a78d-83d7e08164d4",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "PreservedSpecimen | Sea of   Pref. Tsushima Is. Nishitomari Bay (34.65°N, 129.48°E) | 1968-07-20",
+        "relevanceScore": 0.7999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-14T03:58:12.134Z"
+}

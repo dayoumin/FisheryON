@@ -1,0 +1,324 @@
+{
+  "mbris": {
+    "total": 12,
+    "realDuplicates": [
+      {
+        "korean": "뜸부기",
+        "entries": [
+          {
+            "scientific": "Gallicrex cinerea",
+            "class": "Aves"
+          },
+          {
+            "scientific": "Silvetia siliquosa",
+            "class": "Phaeophyceae"
+          }
+        ]
+      },
+      {
+        "korean": "놀래기",
+        "entries": [
+          {
+            "scientific": "Halichoeres tenuispinis",
+            "class": "Actinopterygii"
+          },
+          {
+            "scientific": "Dermonema pulvinatum",
+            "class": "Florideophyceae"
+          }
+        ]
+      },
+      {
+        "korean": "바다선인장",
+        "entries": [
+          {
+            "scientific": "Cryptonemia tuniformis",
+            "class": "Florideophyceae"
+          },
+          {
+            "scientific": "Cavernularia obesa",
+            "class": "Anthozoa"
+          }
+        ]
+      }
+    ],
+    "identicalDuplicates": [
+      {
+        "korean": "작은대칭이",
+        "scientific": "Buldowskia flavotincta",
+        "count": 2
+      },
+      {
+        "korean": "산골조개",
+        "scientific": "Euglesa coreana",
+        "count": 2
+      },
+      {
+        "korean": "부채두드럭조개",
+        "scientific": "Inversiunio verrucosus",
+        "count": 2
+      },
+      {
+        "korean": "펄조개",
+        "scientific": "Sinanodonta woodiana",
+        "count": 2
+      }
+    ]
+  },
+  "nibr": {
+    "total": 35,
+    "realDuplicates": [
+      {
+        "korean": "뜸부기",
+        "entries": [
+          {
+            "scientific": "Gallicrex cinerea",
+            "class": "Aves"
+          },
+          {
+            "scientific": "Silvetia siliquosa",
+            "class": "Phaeophyceae"
+          }
+        ]
+      },
+      {
+        "korean": "박새",
+        "entries": [
+          {
+            "scientific": "Parus major",
+            "class": "Aves"
+          },
+          {
+            "scientific": "Veratrum oxysepalum",
+            "class": "Liliopsida"
+          }
+        ]
+      },
+      {
+        "korean": "솔새",
+        "entries": [
+          {
+            "scientific": "Phylloscopus xanthodryas",
+            "class": "Aves"
+          },
+          {
+            "scientific": "Themeda triandra",
+            "class": "Liliopsida"
+          }
+        ]
+      },
+      {
+        "korean": "바다뱀",
+        "entries": [
+          {
+            "scientific": "Pelamis platura",
+            "class": "Reptilia"
+          },
+          {
+            "scientific": "Ophisurus macrorhynchos",
+            "class": "Actinopterygii"
+          }
+        ]
+      },
+      {
+        "korean": "놀래기",
+        "entries": [
+          {
+            "scientific": "Halichoeres tenuispinis",
+            "class": "Actinopterygii"
+          },
+          {
+            "scientific": "Dermonema pulvinatum",
+            "class": "Florideophyceae"
+          }
+        ]
+      },
+      {
+        "korean": "바다선인장",
+        "entries": [
+          {
+            "scientific": "Cavernularia obesa",
+            "class": "Anthozoa"
+          },
+          {
+            "scientific": "Cryptonemia tuniformis",
+            "class": "Florideophyceae"
+          }
+        ]
+      },
+      {
+        "korean": "백합",
+        "entries": [
+          {
+            "scientific": "Meretrix lusoria",
+            "class": "Bivalvia"
+          },
+          {
+            "scientific": "Lilium longiflorum",
+            "class": "Liliopsida"
+          }
+        ]
+      },
+      {
+        "korean": "물벌레",
+        "entries": [
+          {
+            "scientific": "Asellus hilgendorfii",
+            "class": "Malacostraca"
+          },
+          {
+            "scientific": "Hesperocorixa distanti",
+            "class": "Insecta"
+          }
+        ]
+      },
+      {
+        "korean": "개벼룩",
+        "entries": [
+          {
+            "scientific": "Ctenocephalides canis",
+            "class": "Insecta"
+          },
+          {
+            "scientific": "Moehringia lateriflora",
+            "class": "Magnoliopsida"
+          }
+        ]
+      },
+      {
+        "korean": "물잔디",
+        "entries": [
+          {
+            "scientific": "Pseudoraphis sordida",
+            "class": "Liliopsida"
+          },
+          {
+            "scientific": "Ceratodictyon variabile",
+            "class": "Florideophyceae"
+          }
+        ]
+      },
+      {
+        "korean": "비늘이끼",
+        "entries": [
+          {
+            "scientific": "Selaginella remotifolia",
+            "class": "Lycopodiopsida"
+          },
+          {
+            "scientific": "Heteroscyphus planus",
+            "class": "Jungermanniopsida"
+          }
+        ]
+      },
+      {
+        "korean": "대황",
+        "entries": [
+          {
+            "scientific": "Rheum rhabarbarum",
+            "class": "Magnoliopsida"
+          },
+          {
+            "scientific": "Eisenia bicyclis",
+            "class": "Phaeophyceae"
+          }
+        ]
+      },
+      {
+        "korean": "수염이끼",
+        "entries": [
+          {
+            "scientific": "Hymenophyllum barbatum",
+            "class": "Polypodiopsida"
+          },
+          {
+            "scientific": "Fauriella tenuis",
+            "class": "Bryopsida"
+          }
+        ]
+      },
+      {
+        "korean": "국명미정",
+        "entries": [
+          {
+            "scientific": "Platydictya subtilis",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Brachythecium buchananii var. gracillimum",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Kindbergia arbuscula",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Rhynchostegium ovalifolium",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Diphyscium mucronifolium",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Campylopodium medium",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Dicranella gonoi",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Oreoweisia laxifolia",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Ditrichum flexicaule",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Pseudotaxiphyllum densum",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Fissidens hyalinus",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Orthotrichum ibukiense",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Tortella fragilis",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Philonotis hastata",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Osculatia coronata",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Fissidens geminiflorus",
+            "class": "Bryopsida"
+          },
+          {
+            "scientific": "Mannia triandra",
+            "class": "Marchantiopsida"
+          },
+          {
+            "scientific": "Sphagnum subnitens var. nitidum",
+            "class": "Sphagnopsida"
+          },
+          {
+            "scientific": "Tetrodontium brownianum",
+            "class": "Tetraphidopsida"
+          }
+        ]
+      }
+    ],
+    "identicalDuplicates": []
+  }
+}

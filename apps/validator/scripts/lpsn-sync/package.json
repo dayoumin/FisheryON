@@ -1,0 +1,25 @@
+{
+  "name": "lpsn-sync",
+  "version": "1.0.0",
+  "description": "",
+  "main": "process-data.js",
+  "scripts": {
+    "test": "node __tests__/lpsn-sync.test.js",
+    "test:workflow": "node __tests__/workflow-validation.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.52.1",
+    "csv-parse": "^6.1.0",
+    "fetch-cookie": "^2.1.0",
+    "node-fetch": "^2.7.0",
+    "node-html-parser": "^7.0.1",
+    "puppeteer": "^24.0.0",
+    "tough-cookie": "^4.1.3",
+    "xlsx": "^0.18.5",
+    "yaml": "^2.8.1"
+  }
+}

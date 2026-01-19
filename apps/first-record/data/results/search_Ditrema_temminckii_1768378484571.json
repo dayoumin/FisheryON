@@ -1,0 +1,47 @@
+{
+  "request": {
+    "scientificName": "Ditrema temminckii",
+    "synonyms": [
+      "Ditrema temminckii",
+      "Ditrema laeve",
+      "Ditrema smitti"
+    ],
+    "maxResults": 5,
+    "sources": [
+      "openalex"
+    ]
+  },
+  "result": {
+    "scientificName": "Ditrema temminckii",
+    "totalFound": 1,
+    "items": [
+      {
+        "id": "openalex_W2020684556",
+        "source": "openalex",
+        "title": "Variations in species composition of demersal organisms caught by trawl survey in the East Sea",
+        "authors": [
+          "Sang-Chul Yoon",
+          "Hyung-Kee Cha",
+          "Sung-Il Lee",
+          "Dae-Soo Chang",
+          "Seon-Jae Hwang",
+          "Jae-Hyeong Yang"
+        ],
+        "year": 2008,
+        "journal": "Journal of the Korean society of Fisheries Technology",
+        "volume": "44",
+        "pages": "323-344",
+        "doi": "10.3796/ksft.2008.44.4.323",
+        "url": "https://doi.org/10.3796/ksft.2008.44.4.323",
+        "pdfUrl": "https://koreascience.kr:443/article/JAKO200834753087997.pdf",
+        "searchedName": "Ditrema temminckii",
+        "snippet": "To examine species composition, abundance and biomass of demersal organisms in the East Sea, bottom trawl survey was conducted at 7 sea areas from 2005 to 2007. A total of 107 species were collected and were composed of 54 fish species, 16 crustacea, and 37 mollusks in the East Sea from 2005 to 2007",
+        "relevanceScore": 0.95,
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-14T08:14:44.571Z"
+}

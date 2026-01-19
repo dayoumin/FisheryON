@@ -1,0 +1,308 @@
+{
+  "request": {
+    "scientificName": "Scomber japonicus",
+    "synonyms": [],
+    "maxResults": 20,
+    "searchStrategy": "both"
+  },
+  "result": {
+    "scientificName": "Scomber japonicus",
+    "totalFound": 20,
+    "items": [
+      {
+        "id": "cinii_1390282681390316032_43",
+        "source": "cinii",
+        "title": "長崎縣五島西村及び伊豆網代赤石崎に於けるブリ網の漁況に就いて",
+        "authors": [
+          "宇田 道隆",
+          "本田 幸市"
+        ],
+        "year": 1934,
+        "journal": "日本水産学会誌",
+        "volume": "2",
+        "pages": "263-271",
+        "url": "https://cir.nii.ac.jp/crid/1390282681390316032",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_0",
+        "source": "jstage",
+        "title": "Age Determination of Chub-mackerel, Scomber japonicus (HOUTTUYN)",
+        "authors": [],
+        "year": 1937,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/6/1/6_1_9/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/6/1/6_1_9/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390009226626310400_10",
+        "source": "cinii",
+        "title": "魚類の所謂血合の糖原量に就て",
+        "authors": [
+          "荻須 廉"
+        ],
+        "year": 1937,
+        "journal": "動物学雑誌",
+        "volume": "49",
+        "pages": "251-255",
+        "url": "https://cir.nii.ac.jp/crid/1390009226626310400",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282681393862912_21",
+        "source": "cinii",
+        "title": "Bacterial Decomposition of Extractive Matter of Meat of Aquatic Animals",
+        "authors": [
+          "KIMATA Masao"
+        ],
+        "year": 1937,
+        "journal": "日本水産学会誌",
+        "volume": "6",
+        "pages": "127-130",
+        "url": "https://cir.nii.ac.jp/crid/1390282681393862912",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206417160576_29",
+        "source": "cinii",
+        "title": "朝鮮東岸に於けるホタルイカの産卵に關する一考察",
+        "authors": [
+          "山田 鐵雄"
+        ],
+        "year": 1937,
+        "journal": "日本水産学会誌",
+        "volume": "6",
+        "pages": "75-78",
+        "url": "https://cir.nii.ac.jp/crid/1390001206417160576",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206237550848_16",
+        "source": "cinii",
+        "title": "59. 福島市附近第三紀層産魚類化石に就いて",
+        "authors": [
+          "小林 學"
+        ],
+        "year": 1938,
+        "journal": "地質学雑誌",
+        "volume": "45",
+        "pages": "373-376",
+        "url": "https://cir.nii.ac.jp/crid/1390001206237550848",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206417611392_22",
+        "source": "cinii",
+        "title": "魚體の各部に含有する油脂の性状に就て(第二報)",
+        "authors": [
+          "深山 義道",
+          "小坂部 勇"
+        ],
+        "year": 1938,
+        "journal": "日本水産学会誌",
+        "volume": "7",
+        "pages": "107-108",
+        "url": "https://cir.nii.ac.jp/crid/1390001206417611392",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206418733056_24",
+        "source": "cinii",
+        "title": "鮮魚の鮮度低下による辛味成分の研究(第二報)",
+        "authors": [
+          "五十嵐 彦仁"
+        ],
+        "year": 1939,
+        "journal": "日本水産学会誌",
+        "volume": "8",
+        "pages": "158-160",
+        "url": "https://cir.nii.ac.jp/crid/1390001206418733056",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_1",
+        "source": "jstage",
+        "title": "On the Stock of Scomber japonicus (NOUTTUYN)\n      サバのStockに就て",
+        "authors": [],
+        "year": 1940,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/9/3/9_3_94/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/9/3/9_3_94/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_7",
+        "source": "jstage",
+        "title": "Effects of Various Organic Acids on the Bacterial Decomposition of Extractive Matter of Meat of Scomber japonicus (HOUTTUYN)\n      サバ肉エキスの細菌による分解作用に及ぼす有機酸鹽の影響",
+        "authors": [],
+        "year": 1940,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/8/6/8_6_319/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/8/6/8_6_319/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282681395320192_14",
+        "source": "cinii",
+        "title": "サバ肉エキスの細菌による分解作用に及ぼす有機酸鹽の影響",
+        "authors": [
+          "木俣 正夫"
+        ],
+        "year": 1940,
+        "journal": "日本水産学会誌",
+        "volume": "8",
+        "pages": "319-324",
+        "url": "https://cir.nii.ac.jp/crid/1390282681395320192",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_3",
+        "source": "jstage",
+        "title": "On Scomber japonicus (HO ?? TTY ?? S) from Tiba Pref. and Ty&ocirc;sen Compared\n      千葉のサバと朝鮮のサバ",
+        "authors": [],
+        "year": 1943,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/12/4/12_4_152/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/12/4/12_4_152/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_2",
+        "source": "jstage",
+        "title": "Cuttle-Fish (Ommastrephes sloani pacificus Steenstrup) and Mackerel (Scomber japonicus Houttuyn) Oils.\n      柔魚油及び鯖油に就て",
+        "authors": [],
+        "year": 1953,
+        "journal": "Journal of Oil Chemists' Society, Japan\n      油脂化学協会誌",
+        "url": "https://www.jstage.jst.go.jp/article/jos1952/2/4/2_4_149/_article\n      https://www.jstage.jst.go.jp/article/jos1952/2/4/2_4_149/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_4",
+        "source": "jstage",
+        "title": "Keeping Quality of Mackerel, Scomber japonicus, by Using Aureomycin\n      オーレオマイシンによるサバの鮮度保持",
+        "authors": [],
+        "year": 1955,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/21/8/21_8_958/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/21/8/21_8_958/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_6",
+        "source": "jstage",
+        "title": "ON THE MOVEMENTS OF THE MACKEREL, SCOMBER JAPONICUS HOUTTUYN, TAGGED IN THE NEIGHBORING WATERS OF OKI ISLANDS\n      隠岐島近海で標識したマサバの移動について",
+        "authors": [],
+        "year": 1962,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/28/1/28_1_17/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/28/1/28_1_17/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_5",
+        "source": "jstage",
+        "title": "The Relationship of Food Intake to the Stomach Contents in the Mackerel, Scomber japonicus\n      マサバにおける胃内容物量と摂餌量との関係",
+        "authors": [],
+        "year": 1969,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/35/4/35_4_386/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/35/4/35_4_386/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1573950400390987520_24",
+        "source": "cinii",
+        "title": "Eggs and larvae of Scomber scombrus and Scomber japonicus in continental shelf waters between Massachusetts and Florida",
+        "authors": [
+          "BERRIEN P. L."
+        ],
+        "year": 1978,
+        "journal": "Fish. Bull.",
+        "volume": "76",
+        "pages": "95-115",
+        "url": "https://cir.nii.ac.jp/crid/1573950400390987520",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1572543025765494784_44",
+        "source": "cinii",
+        "title": "Early life history of Pacific mackerel, Scomber Japonicus",
+        "authors": [
+          "HUNTER J. R."
+        ],
+        "year": 1980,
+        "journal": "Fish. Bull.",
+        "volume": "78",
+        "pages": "89-101",
+        "url": "https://cir.nii.ac.jp/crid/1572543025765494784",
+        "searchedName": "Scomber japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_25",
+        "source": "jstage",
+        "title": "Isolation of Psychrophilic and Halophilic Histamine-forming Bacteria from Scomber japonicus\n      低温好塩性ヒスタミン生成菌の分離",
+        "authors": [],
+        "year": 1981,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/47/12/47_12_1591/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/47/12/47_12_1591/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_7",
+        "source": "jstage",
+        "title": "Taurine Levels in Some Tissues of Yellowtail (Seriola quinqueradiatd) and Mackerel (Scomber japonicus)",
+        "authors": [],
+        "year": 1982,
+        "journal": "Agricultural and Biological Chemistry\n      Agricultural and Biological Chemistry",
+        "url": "https://www.jstage.jst.go.jp/article/bbb1961/46/11/46_11_2857/_article\n      https://www.jstage.jst.go.jp/article/bbb1961/46/11/46_11_2857/_article/-char/ja/",
+        "searchedName": "Scomber japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-16T02:10:13.361Z"
+}

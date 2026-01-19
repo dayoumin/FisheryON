@@ -1,0 +1,136 @@
+{
+  "request": {
+    "scientificName": "Sphyraena arabiansis",
+    "synonyms": [],
+    "maxResults": 20,
+    "searchStrategy": "both"
+  },
+  "result": {
+    "scientificName": "Sphyraena arabiansis",
+    "totalFound": 6,
+    "items": [
+      {
+        "id": "jstage_1_0",
+        "source": "jstage",
+        "title": "First Pacific records of Sphyraena arabiansis (Perciformes: Sphyraenidae), with a revised species diagnosis and morphological comparisons with S. barracuda\n      太平洋初記録のカマス科魚類Sphyraena arabiansisヤシャカマス（新称）と本種の標徴に関する新知見，およびS. barracudaオニカマスとの形態比較",
+        "authors": [],
+        "year": 2020,
+        "journal": "Japanese Journal of Ichthyology\n      魚類学雑誌",
+        "url": "https://www.jstage.jst.go.jp/article/jji/67/1/67_19-051/_article\n      https://www.jstage.jst.go.jp/article/jji/67/1/67_19-051/_article/-char/ja/",
+        "searchedName": "Sphyraena arabiansis",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1522262180181538816_0",
+        "source": "cinii",
+        "title": "Morphological comparisons of Sphyraena qenie with S. putnamae, with a revised key to Indo-Pacific species of Sphyraena lacking gill rakers (Sphyraenidae)",
+        "authors": [
+          "Satoshi Morishita",
+          "Ryohei Miki",
+          "Hidetoshi Wada",
+          "Masahide Itou",
+          "Hiroyuki Motomura"
+        ],
+        "year": 2020,
+        "journal": "Ichthyological research : an official journal of the Ichthyological Society of Japan / The Ichthyological Society of Japan",
+        "volume": "67",
+        "pages": "456-463",
+        "url": "https://cir.nii.ac.jp/crid/1522262180181538816",
+        "searchedName": "Sphyraena arabiansis",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390566775132717056_1",
+        "source": "cinii",
+        "title": "太平洋初記録のカマス科魚類<i>Sphyraena arabiansis</i>ヤシャカマス（新称）と本種の標徴に関する新知見，および<i>S. barracuda</i>オニカマスとの形態比較",
+        "authors": [
+          "森下 悟至",
+          "三木 涼平",
+          "瀬能 宏",
+          "本村 浩之"
+        ],
+        "year": 2020,
+        "journal": "魚類学雑誌",
+        "volume": "67",
+        "pages": "73-83",
+        "url": "https://cir.nii.ac.jp/crid/1390566775132717056",
+        "searchedName": "Sphyraena arabiansis",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W4375852211",
+        "source": "openalex",
+        "title": "A Systems-thinking Approach to Assess the Efficacy of Local Fisheries Management towards Sustainability",
+        "authors": [
+          "Isaac Lukambagire",
+          "Avigdor Abelson",
+          "Rao R. Bhavani",
+          "S. N. Remya"
+        ],
+        "year": 2023,
+        "journal": "Research Square (Research Square)",
+        "volume": null,
+        "pages": null,
+        "doi": "10.21203/rs.3.rs-2898660/v1",
+        "url": "http://dx.doi.org/10.21203/rs.3.rs-2898660/v1",
+        "pdfUrl": "https://www.researchsquare.com/article/rs-2898660/latest.pdf",
+        "searchedName": "Sphyraena arabiansis",
+        "snippet": "Abstract Unsustainable fishing practices, contribute to a continuous decline in marine fisheries ecosystem resources. However, a lack of understanding on how local systems can be used in fisheries management is evident in literature. This study used a systems-thinking approach to show how local fish",
+        "relevanceScore": 0.8099999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W7106849671",
+        "source": "openalex",
+        "title": "First Record of the Arabian Barracuda Sphyraena arabiansis (Sphyraenidae) from Korean Waters",
+        "authors": [
+          "Maeng Jin Kim",
+          "Yu Min Chae",
+          "Gi Chang Seong",
+          "Choon Bok Song"
+        ],
+        "year": 2025,
+        "journal": "Fishes",
+        "volume": "10",
+        "pages": "608-608",
+        "doi": "10.3390/fishes10120608",
+        "url": "https://doi.org/10.3390/fishes10120608",
+        "pdfUrl": "https://doi.org/10.3390/fishes10120608",
+        "searchedName": "Sphyraena arabiansis",
+        "snippet": "This study reports the first records of Sphyraena arabiansis in the Korean waters. The two specimens were collected from the coastal waters of Yeosu (1164 mm TL) and Jeju Island (1187 mm TL), Korea, on 31 July and 24 October 2025, respectively. This species is characterized by the posterior end of t",
+        "relevanceScore": 0.7999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "openalex_W4412637432",
+        "source": "openalex",
+        "title": "First Integrative Taxonomic Insights into the Genus Hemiramphus (Family: Hemiramphidae) from the Indian Coast",
+        "authors": [
+          "Toji Thomas",
+          "E M Abdussamad",
+          "Badarul Sijad"
+        ],
+        "year": 2025,
+        "volume": null,
+        "pages": null,
+        "doi": "10.21203/rs.3.rs-7178444/v1",
+        "url": "https://doi.org/10.21203/rs.3.rs-7178444/v1",
+        "pdfUrl": "https://www.researchsquare.com/article/rs-7178444/latest.pdf",
+        "searchedName": "Sphyraena arabiansis",
+        "snippet": "<title>Abstract</title> The taxonomic status of <italic>Hemiramphus</italic> Cuvier, 1816 species along the Indian coast has been subject to frequent misidentifications, complicating ecological and fisheries research. This study provides a comprehensive assessment of the morphometric, meristic, and ",
+        "relevanceScore": 0.7999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-16T08:11:37.425Z"
+}

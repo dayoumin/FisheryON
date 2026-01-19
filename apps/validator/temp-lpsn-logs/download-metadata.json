@@ -1,0 +1,23 @@
+{
+  "lpsn_gss_2025-07-25.csv": {
+    "name": "LPSN GSS Data",
+    "url": "https://lpsn.dsmz.de/downloads/lpsn_gss_2025-07-25.csv",
+    "filename": "lpsn_gss_2025-07-25.csv",
+    "downloadedAt": "2025-07-29T00:00:00Z",
+    "hash": "placeholder-hash-will-be-updated"
+  },
+  "taxonomy.csv": {
+    "name": "lpsn_gss_2025-11-13.csv",
+    "url": "https://lpsn.dsmz.de/downloads/taxonomy.csv?t=1763013633",
+    "filename": "taxonomy.csv",
+    "downloadedAt": "2025-11-13T06:01:00.762Z",
+    "hash": "13a80c4204f6b4e9810e4ef5dd4f21c99eb2b1053ec2b7d162ffb78434093b8c"
+  },
+  "taxonomy.xlsx": {
+    "name": "lpsn_gss_2025-11-13.xls",
+    "url": "https://lpsn.dsmz.de/downloads/taxonomy.xlsx?t=1763013633",
+    "filename": "taxonomy.xlsx",
+    "downloadedAt": "2025-11-13T06:01:00.785Z",
+    "hash": "c2695f19469623021e16b1dc747a630d5475e8f8846f89fa61af6586a77e5442"
+  }
+}

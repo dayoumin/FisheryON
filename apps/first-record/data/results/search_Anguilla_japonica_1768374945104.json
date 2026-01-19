@@ -1,0 +1,127 @@
+{
+  "request": {
+    "scientificName": "Anguilla japonica",
+    "synonyms": [
+      null,
+      null,
+      null
+    ],
+    "maxResults": 5,
+    "yearFrom": 1800,
+    "yearTo": 2025
+  },
+  "result": {
+    "scientificName": "Anguilla japonica",
+    "totalFound": 5,
+    "items": [
+      {
+        "id": "obis_e44e12ba-0704-4819-9b84-7cb317ddcb3f",
+        "source": "obis",
+        "title": "Anguilla japonica [USNM] 45223.5196786",
+        "authors": [
+          "P. Jouy"
+        ],
+        "year": "1885",
+        "journal": "USNM",
+        "volume": "Vertebrate Zoology; Fishes",
+        "pages": "45223.5196786",
+        "url": "https://obis.org/occurrence/e44e12ba-0704-4819-9b84-7cb317ddcb3f",
+        "searchedName": "Anguilla japonica",
+        "snippet": "PreservedSpecimen | Tsushima Id., Japan (34.30°N, 129.30°E) | 1885-05-22T12:00:00Z",
+        "relevanceScore": 0.8999999999999999,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "obis_00053e87-290d-451b-a7c3-fab56643b60d",
+        "source": "obis",
+        "title": "Amphiodia (Amphiodia) fissa (Lütken, 1869) [ArcOD]",
+        "authors": [
+          "Pavlenko"
+        ],
+        "year": "1912",
+        "journal": "ArcOD",
+        "volume": "2006B3",
+        "url": "https://obis.org/occurrence/00053e87-290d-451b-a7c3-fab56643b60d",
+        "snippet": "HumanObservation | (43.00°N, 131.94°E) | 1912-10-17 | depth: 300m",
+        "relevanceScore": 0.65,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_0",
+        "source": "jstage",
+        "title": "Sets of Independent Postulates concerning Equality and Inequality (Theory of Three Undefined Relations)",
+        "authors": [],
+        "year": 1918,
+        "journal": "Tohoku Mathematical Journal, First Series\n      Tohoku Mathematical Journal, First Series",
+        "url": "https://www.jstage.jst.go.jp/article/tmj1911/14/0/14_0_171/_article\n      https://www.jstage.jst.go.jp/article/tmj1911/14/0/14_0_171/_article/-char/ja/",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1573950400494900480_13",
+        "source": "cinii",
+        "title": "Acute haemorrhagic leucoencephalitis : a previously undefined entity",
+        "authors": [
+          "HURST E"
+        ],
+        "year": 1941,
+        "journal": "Med J Aust",
+        "volume": "2",
+        "pages": "1-6",
+        "url": "https://cir.nii.ac.jp/crid/1573950400494900480",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_1",
+        "source": "jstage",
+        "title": "Anatomical Studies on the Labyrinth of Anguilla japonica",
+        "authors": [],
+        "year": 1951,
+        "journal": "The Tohoku Journal of Experimental Medicine\n      The Tohoku Journal of Experimental Medicine",
+        "url": "https://www.jstage.jst.go.jp/article/tjem1920/54/2/54_2_141/_article\n      https://www.jstage.jst.go.jp/article/tjem1920/54/2/54_2_141/_article/-char/ja/",
+        "searchedName": "Anguilla japonica",
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": [
+      {
+        "source": "bhl",
+        "error": "BHL API key required. Get one at https://www.biodiversitylibrary.org/api2/key"
+      },
+      {
+        "source": "bhl",
+        "error": "BHL API key required. Get one at https://www.biodiversitylibrary.org/api2/key"
+      },
+      {
+        "source": "bhl",
+        "error": "BHL API key required. Get one at https://www.biodiversitylibrary.org/api2/key"
+      },
+      {
+        "source": "bhl",
+        "error": "BHL API key required. Get one at https://www.biodiversitylibrary.org/api2/key"
+      },
+      {
+        "source": "bhl",
+        "error": "BHL API key required. Get one at https://www.biodiversitylibrary.org/api2/key"
+      },
+      {
+        "source": "bhl",
+        "error": "BHL API key required. Get one at https://www.biodiversitylibrary.org/api2/key"
+      },
+      {
+        "source": "bhl",
+        "error": "BHL API key required. Get one at https://www.biodiversitylibrary.org/api2/key"
+      },
+      {
+        "source": "bhl",
+        "error": "BHL API key required. Get one at https://www.biodiversitylibrary.org/api2/key"
+      }
+    ]
+  },
+  "searchedAt": "2026-01-14T07:15:45.105Z"
+}

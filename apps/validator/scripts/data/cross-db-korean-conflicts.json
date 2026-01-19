@@ -1,0 +1,4903 @@
+{
+  "metadata": {
+    "generatedAt": "2025-11-11T04:24:15.031Z",
+    "description": "동일 국명에 대한 MBRIS-NIBR 학명 충돌 분석 (같은 국명이 서로 다른 학명에 매핑)"
+  },
+  "statistics": {
+    "totalOverlappingKoreanNames": 8452,
+    "conflicts": 815,
+    "matchingKoreanNames": 7637
+  },
+  "conflicts": [
+    {
+      "koreanName": "가는꼬리쥐치",
+      "mbrisScientificName": "Abalistes stellatus",
+      "nibrScientificName": "Abalistes stellaris",
+      "match": false
+    },
+    {
+      "koreanName": "가는돌고기",
+      "mbrisScientificName": "Pseudopungtungia tenuicorpus",
+      "nibrScientificName": "Pseudopungtungia tenuicorpa",
+      "match": false
+    },
+    {
+      "koreanName": "가는명아주",
+      "mbrisScientificName": "Chenopodium stenophyllum",
+      "nibrScientificName": "Chenopodium album var. stenophyllum",
+      "match": false
+    },
+    {
+      "koreanName": "가는발깃갯고사리",
+      "mbrisScientificName": "Anneissia intermedia",
+      "nibrScientificName": "Anneissia intermedius",
+      "match": false
+    },
+    {
+      "koreanName": "가는부푼긴노벌레",
+      "mbrisScientificName": "Tortanus (Tortanus) gracilis",
+      "nibrScientificName": "Tortanus gracilis",
+      "match": false
+    },
+    {
+      "koreanName": "가는옆젓꼭지노벌레",
+      "mbrisScientificName": "Pleuromamma gracilis gracilis",
+      "nibrScientificName": "Pleuromamma gracilis",
+      "match": false
+    },
+    {
+      "koreanName": "가는잎모새달",
+      "mbrisScientificName": "Phacelurus latifolius (Steud.) Ohwi var. angustifolius",
+      "nibrScientificName": "Phacelurus latifolius var. angustifolius",
+      "match": false
+    },
+    {
+      "koreanName": "가는줄풀",
+      "mbrisScientificName": "Stenogramma coreanum",
+      "nibrScientificName": "Stenogramma interrupta",
+      "match": false
+    },
+    {
+      "koreanName": "가는줄흰구슬개오지",
+      "mbrisScientificName": "Trivirostra pellucidula",
+      "nibrScientificName": "Trivia pellucidula",
+      "match": false
+    },
+    {
+      "koreanName": "가는팔쏙붙이",
+      "mbrisScientificName": "Neotrypaea petalura",
+      "nibrScientificName": "Nihonotrypaea petalura",
+      "match": false
+    },
+    {
+      "koreanName": "가막베도라치",
+      "mbrisScientificName": "Enneapterygius etheostoma",
+      "nibrScientificName": "Enneapterygius etheostomus",
+      "match": false
+    },
+    {
+      "koreanName": "가숭어",
+      "mbrisScientificName": "Planiliza haematocheilus",
+      "nibrScientificName": "Chelon haematocheilus",
+      "match": false
+    },
+    {
+      "koreanName": "가시그물히드라",
+      "mbrisScientificName": "Hydractinia reticulata",
+      "nibrScientificName": "Schuchertinia reticulata",
+      "match": false
+    },
+    {
+      "koreanName": "가시꼬리작은노벌레",
+      "mbrisScientificName": "Acartia (Odontacartia) spinicauda",
+      "nibrScientificName": "Acartia spinicauda",
+      "match": false
+    },
+    {
+      "koreanName": "가시돌가사리",
+      "mbrisScientificName": "Chondracanthus teedei",
+      "nibrScientificName": "Chondracanthus teedii",
+      "match": false
+    },
+    {
+      "koreanName": "가시등옆올챙이새우",
+      "mbrisScientificName": "Cumella (Cumella) arguta",
+      "nibrScientificName": "Cumella arguta",
+      "match": false
+    },
+    {
+      "koreanName": "가시배새우",
+      "mbrisScientificName": "Lebbeus armatus",
+      "nibrScientificName": "Lebbeus groenlandicus",
+      "match": false
+    },
+    {
+      "koreanName": "가시배하늘옆새우",
+      "mbrisScientificName": "Themisto compressa",
+      "nibrScientificName": "Themisto gaudichaudii",
+      "match": false
+    },
+    {
+      "koreanName": "가시부리대롱씨벌레",
+      "mbrisScientificName": "Porrecia spinirostris",
+      "nibrScientificName": "Porroecia spinirostris",
+      "match": false
+    },
+    {
+      "koreanName": "가시부푼긴노벌레",
+      "mbrisScientificName": "Tortanus (Eutortanus) spinicaudatus",
+      "nibrScientificName": "Tortanus spinicaudatus",
+      "match": false
+    },
+    {
+      "koreanName": "가시불가사리바늘고둥",
+      "mbrisScientificName": "Parvioris astropectenicola",
+      "nibrScientificName": "Parvioris astropectinicola",
+      "match": false
+    },
+    {
+      "koreanName": "가시애기손바다거미",
+      "mbrisScientificName": "Achelia echinata",
+      "nibrScientificName": "Achelia japonica",
+      "match": false
+    },
+    {
+      "koreanName": "가시옷멜리타옆새우",
+      "mbrisScientificName": "Ceradocus (Denticeradocus) koreanus",
+      "nibrScientificName": "Ceradocus koreanus",
+      "match": false
+    },
+    {
+      "koreanName": "가시우뭇가사리",
+      "mbrisScientificName": "Gelidium corneum",
+      "nibrScientificName": "Gelidium sesquipedale",
+      "match": false
+    },
+    {
+      "koreanName": "가시이마몬스터노벌레",
+      "mbrisScientificName": "Caromiobenella hamatapex",
+      "nibrScientificName": "Monstrilla hamatapex",
+      "match": false
+    },
+    {
+      "koreanName": "가시조름",
+      "mbrisScientificName": "Pteroeides sparmanni",
+      "nibrScientificName": "Pteroides sparmanni",
+      "match": false
+    },
+    {
+      "koreanName": "가시쥐치",
+      "mbrisScientificName": "Chaetodermis penicilligerus",
+      "nibrScientificName": "Chaetodermis penicilligera",
+      "match": false
+    },
+    {
+      "koreanName": "가시탑해삼",
+      "mbrisScientificName": "Phyllophorus (Phyllothuria) ordinata",
+      "nibrScientificName": "Phyllophorus ordinata",
+      "match": false
+    },
+    {
+      "koreanName": "가창오리",
+      "mbrisScientificName": "Anas formosa",
+      "nibrScientificName": "Sibirionetta formosa",
+      "match": false
+    },
+    {
+      "koreanName": "각시가자미",
+      "mbrisScientificName": "Limanda aspera",
+      "nibrScientificName": "Pleuronectes asper",
+      "match": false
+    },
+    {
+      "koreanName": "각시붉은실",
+      "mbrisScientificName": "Bryocladia subtilissima",
+      "nibrScientificName": "Polysiphonia subtilissima",
+      "match": false
+    },
+    {
+      "koreanName": "각시서대",
+      "mbrisScientificName": "Zebrias japonicus",
+      "nibrScientificName": "Pseudaesopia japonica",
+      "match": false
+    },
+    {
+      "koreanName": "각시언청이고둥",
+      "mbrisScientificName": "Inquisitor japonicus",
+      "nibrScientificName": "Inquisitor japonica",
+      "match": false
+    },
+    {
+      "koreanName": "갈가자미",
+      "mbrisScientificName": "Glyptocephalus kitaharae",
+      "nibrScientificName": "Tanakius kitaharae",
+      "match": false
+    },
+    {
+      "koreanName": "갈겨니",
+      "mbrisScientificName": "Zacco temmincki",
+      "nibrScientificName": "Zacco temminckii",
+      "match": false
+    },
+    {
+      "koreanName": "갈고리고둥",
+      "mbrisScientificName": "Trichamathina violacea",
+      "nibrScientificName": "Capulus violaceus",
+      "match": false
+    },
+    {
+      "koreanName": "갈고리사슬풀",
+      "mbrisScientificName": "Champia inkyui",
+      "nibrScientificName": "Champia inkyua",
+      "match": false
+    },
+    {
+      "koreanName": "갈고리석회관갯지렁이",
+      "mbrisScientificName": "Hydroides uncinata",
+      "nibrScientificName": "Hydroides uncinatus",
+      "match": false
+    },
+    {
+      "koreanName": "갈고리조개윤충",
+      "mbrisScientificName": "Colurella uncinata",
+      "nibrScientificName": "Colurella uncinata uncinata",
+      "match": false
+    },
+    {
+      "koreanName": "갈매기무늬붉은비늘가리비",
+      "mbrisScientificName": "Laevichlamys squamosa",
+      "nibrScientificName": "Chlamys larvata",
+      "match": false
+    },
+    {
+      "koreanName": "갈문망둑",
+      "mbrisScientificName": "Rhinogobius similis",
+      "nibrScientificName": "Rhinogobius giurinus",
+      "match": false
+    },
+    {
+      "koreanName": "갈색가오리",
+      "mbrisScientificName": "Hemitrygon sinensis",
+      "nibrScientificName": "Dasyatis sinensis",
+      "match": false
+    },
+    {
+      "koreanName": "갈색갑오징어",
+      "mbrisScientificName": "Doratosepion andreanum",
+      "nibrScientificName": "Sepia andreana",
+      "match": false
+    },
+    {
+      "koreanName": "갈색띠구슬우렁이",
+      "mbrisScientificName": "Notocochlis gualteriana",
+      "nibrScientificName": "Notocochlis gualtieriana",
+      "match": false
+    },
+    {
+      "koreanName": "갈색띠긴좁쌀물레고둥",
+      "mbrisScientificName": "Phos nigroliratus",
+      "nibrScientificName": "Antillophos nigroliratus",
+      "match": false
+    },
+    {
+      "koreanName": "갈색띠송곳고둥",
+      "mbrisScientificName": "Punctoterebra japonica",
+      "nibrScientificName": "Strioterebrum japonicum",
+      "match": false
+    },
+    {
+      "koreanName": "갈색띠회오리고둥",
+      "mbrisScientificName": "Tiberia dunkeri",
+      "nibrScientificName": "Orinella dunkeri",
+      "match": false
+    },
+    {
+      "koreanName": "갈색모래톱물땡땡이",
+      "mbrisScientificName": "Cercyon (Cercyon) numerosus",
+      "nibrScientificName": "Cercyon numerosus",
+      "match": false
+    },
+    {
+      "koreanName": "갈색무늬투명바늘고둥",
+      "mbrisScientificName": "Hemiliostraca vincta",
+      "nibrScientificName": "Leiostraca vincta",
+      "match": false
+    },
+    {
+      "koreanName": "갈색반점백합",
+      "mbrisScientificName": "Pitar affinis",
+      "nibrScientificName": "Pitar affine",
+      "match": false
+    },
+    {
+      "koreanName": "갈색포도고둥",
+      "mbrisScientificName": "Haloa nigropunctata",
+      "nibrScientificName": "Haminoea nigropunctata",
+      "match": false
+    },
+    {
+      "koreanName": "갈쥐치",
+      "mbrisScientificName": "Sufflamen fraenatum",
+      "nibrScientificName": "Sufflamen fraenatus",
+      "match": false
+    },
+    {
+      "koreanName": "갈치",
+      "mbrisScientificName": "Trichiurus japonicus",
+      "nibrScientificName": "Trichiurus lepturus",
+      "match": false
+    },
+    {
+      "koreanName": "갈치물이",
+      "mbrisScientificName": "Caligus trichiuri",
+      "nibrScientificName": "Metacaligus trichiuri",
+      "match": false
+    },
+    {
+      "koreanName": "감성가자미",
+      "mbrisScientificName": "Pseudopleuronectes obscurus",
+      "nibrScientificName": "Pleuronectes obscurus",
+      "match": false
+    },
+    {
+      "koreanName": "개복치붙게",
+      "mbrisScientificName": "Cecrops latreillii",
+      "nibrScientificName": "Cecrops latreilli",
+      "match": false
+    },
+    {
+      "koreanName": "개해삼",
+      "mbrisScientificName": "Holothuria (Mertensiothuria) hilla",
+      "nibrScientificName": "Holothuria hilla",
+      "match": false
+    },
+    {
+      "koreanName": "갯가재더부살이조개",
+      "mbrisScientificName": "Borniopsis subsinuata",
+      "nibrScientificName": "Squillaconcha subsinuata",
+      "match": false
+    },
+    {
+      "koreanName": "갯강아지풀",
+      "mbrisScientificName": "Setaria viridis (L.) P.Beauv. var. pachystachys",
+      "nibrScientificName": "Setaria viridis var. pachystachys",
+      "match": false
+    },
+    {
+      "koreanName": "갯댑싸리",
+      "mbrisScientificName": "Kochia scoparia (L.) Schrad. var. littorea",
+      "nibrScientificName": "Kochia scoparia var. littorea",
+      "match": false
+    },
+    {
+      "koreanName": "갯드렁새",
+      "mbrisScientificName": "Leptochloa fusca",
+      "nibrScientificName": "Diplachne fusca subsp. fascicularis",
+      "match": false
+    },
+    {
+      "koreanName": "갯마디풀",
+      "mbrisScientificName": "Polygonum arenastrum",
+      "nibrScientificName": "Polygonum polyneuron",
+      "match": false
+    },
+    {
+      "koreanName": "갯무",
+      "mbrisScientificName": "Raphanus sativus L. var. hortensis Backer f. raphanistroides",
+      "nibrScientificName": "Raphanus sativus var. hortensis f. raphanistroides",
+      "match": false
+    },
+    {
+      "koreanName": "갯방동사니",
+      "mbrisScientificName": "Pycreus polystachyos",
+      "nibrScientificName": "Cyperus polystachyos",
+      "match": false
+    },
+    {
+      "koreanName": "갯별꽃",
+      "mbrisScientificName": "Honckenya peploides (L.) Ehrh. subsp. major",
+      "nibrScientificName": "Honckenya peploides var. major",
+      "match": false
+    },
+    {
+      "koreanName": "갯장구채",
+      "mbrisScientificName": "Silene aprica Turcz. ex Fisch. & C.A.Mey. var. oldhamiana",
+      "nibrScientificName": "Silene aprica var. oldhamiana",
+      "match": false
+    },
+    {
+      "koreanName": "갯지치",
+      "mbrisScientificName": "Mertensia maritima",
+      "nibrScientificName": "Mertensia asiatica",
+      "match": false
+    },
+    {
+      "koreanName": "갯청사초",
+      "mbrisScientificName": "Carex breviculmis R.Br. var. fibrillosa",
+      "nibrScientificName": "Carex breviculmis var. fibrillosa",
+      "match": false
+    },
+    {
+      "koreanName": "거북복",
+      "mbrisScientificName": "Ostracion immaculatum",
+      "nibrScientificName": "Ostracion immaculatus",
+      "match": false
+    },
+    {
+      "koreanName": "거친무늬줄군부",
+      "mbrisScientificName": "Tripoplax andrijaschevi",
+      "nibrScientificName": "Trioplax andrijaschevi",
+      "match": false
+    },
+    {
+      "koreanName": "건각작은노벌레",
+      "mbrisScientificName": "Acartia (Euacartia) forticrusa",
+      "nibrScientificName": "Acartia forticursa",
+      "match": false
+    },
+    {
+      "koreanName": "검둥오리사촌",
+      "mbrisScientificName": "Melanitta deglandi",
+      "nibrScientificName": "Melanitta stejnegeri",
+      "match": false
+    },
+    {
+      "koreanName": "검은구굴무치",
+      "mbrisScientificName": "Eleotris acanthopomus",
+      "nibrScientificName": "Eleotris acanthopoma",
+      "match": false
+    },
+    {
+      "koreanName": "검은꼬리넙치",
+      "mbrisScientificName": "Japonolaeops gracilis",
+      "nibrScientificName": "Japonolaeops dentatus",
+      "match": false
+    },
+    {
+      "koreanName": "검은둥근이랑조개",
+      "mbrisScientificName": "Cyclocardia rotunda",
+      "nibrScientificName": "Cyclocardia nipponensis",
+      "match": false
+    },
+    {
+      "koreanName": "검은등제비갈매기",
+      "mbrisScientificName": "Sterna fuscata",
+      "nibrScientificName": "Onychoprion fuscatus",
+      "match": false
+    },
+    {
+      "koreanName": "검은머리갈매기",
+      "mbrisScientificName": "Larus saundersi",
+      "nibrScientificName": "Saundersilarus saundersi",
+      "match": false
+    },
+    {
+      "koreanName": "검은바탕좁쌀무늬고둥",
+      "mbrisScientificName": "Nassarius hypolius",
+      "nibrScientificName": "Nassarius fratercula hypolia",
+      "match": false
+    },
+    {
+      "koreanName": "검은반점망둑",
+      "mbrisScientificName": "Glossogobius olivaceus",
+      "nibrScientificName": "Glossogobius olibaceus",
+      "match": false
+    },
+    {
+      "koreanName": "검은보라송곳고둥",
+      "mbrisScientificName": "Gradaterebra taylori",
+      "nibrScientificName": "Euterebra taylori",
+      "match": false
+    },
+    {
+      "koreanName": "검은줄좁쌀무늬고둥",
+      "mbrisScientificName": "Reticunassa fratercula",
+      "nibrScientificName": "Nassarius fratercula",
+      "match": false
+    },
+    {
+      "koreanName": "검은해오라기",
+      "mbrisScientificName": "Dupetor flavicollis",
+      "nibrScientificName": "Ixobrychus flavicollis",
+      "match": false
+    },
+    {
+      "koreanName": "검정갯벌반날개",
+      "mbrisScientificName": "Bryothinusa nakanei",
+      "nibrScientificName": "Bryothinusa nigra",
+      "match": false
+    },
+    {
+      "koreanName": "검정깃히드라",
+      "mbrisScientificName": "Thecocarpus niger",
+      "nibrScientificName": "Thecocarpus nigra",
+      "match": false
+    },
+    {
+      "koreanName": "검정껍질빛조개",
+      "mbrisScientificName": "Nuttallia commoda",
+      "nibrScientificName": "Gari commoda",
+      "match": false
+    },
+    {
+      "koreanName": "게바다말",
+      "mbrisScientificName": "Phyllospadix japonicus",
+      "nibrScientificName": "Phyllospadix japonica",
+      "match": false
+    },
+    {
+      "koreanName": "격자무늬작은고둥",
+      "mbrisScientificName": "Scabrotrophon scitulus",
+      "nibrScientificName": "Nipponotrophon scitulus",
+      "match": false
+    },
+    {
+      "koreanName": "겹줄회오리고둥",
+      "mbrisScientificName": "Pseudocingulina inequicingulata",
+      "nibrScientificName": "Paracingulina inequicingulata",
+      "match": false
+    },
+    {
+      "koreanName": "계란흰바탕무늬조개",
+      "mbrisScientificName": "Empleconia cumingi",
+      "nibrScientificName": "Limopsis cumingii",
+      "match": false
+    },
+    {
+      "koreanName": "고대갈매기",
+      "mbrisScientificName": "Larus relictus",
+      "nibrScientificName": "Ichthyaetus relictus",
+      "match": false
+    },
+    {
+      "koreanName": "고려가시거미불가사리",
+      "mbrisScientificName": "Ophiothrix (Ophiothrix) koreana",
+      "nibrScientificName": "Ophiothrix koreana",
+      "match": false
+    },
+    {
+      "koreanName": "고려홍어",
+      "mbrisScientificName": "Hongeo koreanus",
+      "nibrScientificName": "Raja koreana",
+      "match": false
+    },
+    {
+      "koreanName": "고무꺽정이",
+      "mbrisScientificName": "Dasycottus setiger",
+      "nibrScientificName": "Dasycottus japonicus",
+      "match": false
+    },
+    {
+      "koreanName": "고양이줄고기",
+      "mbrisScientificName": "Agonomalus jordani",
+      "nibrScientificName": "Hypsagonus jordani",
+      "match": false
+    },
+    {
+      "koreanName": "곡괭이배좀벌레조개",
+      "mbrisScientificName": "Uperotus clava",
+      "nibrScientificName": "Uperotus clavus",
+      "match": false
+    },
+    {
+      "koreanName": "곤들매기",
+      "mbrisScientificName": "Salvelinus malma",
+      "nibrScientificName": "Salvelinus malmus",
+      "match": false
+    },
+    {
+      "koreanName": "곤봉빗갯지렁이",
+      "mbrisScientificName": "Pectinaria okudai",
+      "nibrScientificName": "Cistenides okudai",
+      "match": false
+    },
+    {
+      "koreanName": "곧은대롱씨벌레",
+      "mbrisScientificName": "Porrecia porrecta",
+      "nibrScientificName": "Porroecia porrecta",
+      "match": false
+    },
+    {
+      "koreanName": "곧은줄꽃잎조개",
+      "mbrisScientificName": "Liralucina plicatula",
+      "nibrScientificName": "Liralucina yamakawai",
+      "match": false
+    },
+    {
+      "koreanName": "곰보두줄참올챙이새우",
+      "mbrisScientificName": "Bodotria (Bodotria) biplicata",
+      "nibrScientificName": "Bodotria biplicata",
+      "match": false
+    },
+    {
+      "koreanName": "곱추줄고기",
+      "mbrisScientificName": "Agonomalus proboscidalis",
+      "nibrScientificName": "Hypsagonus proboscidalis",
+      "match": false
+    },
+    {
+      "koreanName": "곳체두드럭조개",
+      "mbrisScientificName": "Lamprotula leai",
+      "nibrScientificName": "Lamprotula leaii",
+      "match": false
+    },
+    {
+      "koreanName": "공바위두둑",
+      "mbrisScientificName": "Vimineoleathesia japonica",
+      "nibrScientificName": "Leathesia baltica",
+      "match": false
+    },
+    {
+      "koreanName": "공주재첩",
+      "mbrisScientificName": "Corbicula corolata",
+      "nibrScientificName": "Corbicula colorata",
+      "match": false
+    },
+    {
+      "koreanName": "관발톱해면",
+      "mbrisScientificName": "Amphilectus unciger",
+      "nibrScientificName": "Amphilectus uncigera",
+      "match": false
+    },
+    {
+      "koreanName": "구름무늬돼지고둥",
+      "mbrisScientificName": "Siphonalia signum",
+      "nibrScientificName": "Siphonalia signa",
+      "match": false
+    },
+    {
+      "koreanName": "구멍밤고둥",
+      "mbrisScientificName": "Tegula turbinata",
+      "nibrScientificName": "Chlorostoma turbinata",
+      "match": false
+    },
+    {
+      "koreanName": "구멍연잎성게",
+      "mbrisScientificName": "Astriclypeus mannii",
+      "nibrScientificName": "Astriclypeus manni",
+      "match": false
+    },
+    {
+      "koreanName": "구실우럭",
+      "mbrisScientificName": "Epinephelus japonicus",
+      "nibrScientificName": "Epinephelus chlorostigma",
+      "match": false
+    },
+    {
+      "koreanName": "국자가리비",
+      "mbrisScientificName": "Pecten albicans",
+      "nibrScientificName": "Pecten albicans albicans",
+      "match": false
+    },
+    {
+      "koreanName": "군평선이",
+      "mbrisScientificName": "Hapalogenys analis",
+      "nibrScientificName": "Hapalogenys mucronatus",
+      "match": false
+    },
+    {
+      "koreanName": "군평선이물이",
+      "mbrisScientificName": "Caligus torpedinis",
+      "nibrScientificName": "Caligus rotundigenitalis",
+      "match": false
+    },
+    {
+      "koreanName": "굵은이랑새조개",
+      "mbrisScientificName": "Keenocardium buelowi",
+      "nibrScientificName": "Keenocardium buellowi",
+      "match": false
+    },
+    {
+      "koreanName": "굵은줄소용돌이고둥",
+      "mbrisScientificName": "Circulus duplicatus",
+      "nibrScientificName": "Pygmaeorota duplicata",
+      "match": false
+    },
+    {
+      "koreanName": "굽은가시넓적얼굴갯지렁이",
+      "mbrisScientificName": "Scolelepis (Parascolelepis) geniculata",
+      "nibrScientificName": "Scolelepis geniculata",
+      "match": false
+    },
+    {
+      "koreanName": "귀오징어",
+      "mbrisScientificName": "Euprymna morsei",
+      "nibrScientificName": "Eupymma morsei",
+      "match": false
+    },
+    {
+      "koreanName": "그물무늬흰눈고둥",
+      "mbrisScientificName": "Phosinella dunkerina",
+      "nibrScientificName": "Phosinella dunkeriana",
+      "match": false
+    },
+    {
+      "koreanName": "그물참조개",
+      "mbrisScientificName": "Nipponocrassatella nana",
+      "nibrScientificName": "Eucrassatella nana",
+      "match": false
+    },
+    {
+      "koreanName": "그물층층이회오리고둥",
+      "mbrisScientificName": "Linopyrga punctigera",
+      "nibrScientificName": "Linopygra punctigera",
+      "match": false
+    },
+    {
+      "koreanName": "그물회오리고둥",
+      "mbrisScientificName": "Linopyrga tantilla",
+      "nibrScientificName": "Linopygra tantilla",
+      "match": false
+    },
+    {
+      "koreanName": "금줄얼게비늘",
+      "mbrisScientificName": "Ostorhinchus cyanosoma",
+      "nibrScientificName": "Apogon cyanosoma",
+      "match": false
+    },
+    {
+      "koreanName": "기생털히드라",
+      "mbrisScientificName": "Hebella parasitica",
+      "nibrScientificName": "Hebella parastica",
+      "match": false
+    },
+    {
+      "koreanName": "기수도약옆새우",
+      "mbrisScientificName": "Insularorchestia monodi",
+      "nibrScientificName": "Platorchestia monodi",
+      "match": false
+    },
+    {
+      "koreanName": "기와지붕쩍",
+      "mbrisScientificName": "Magnephycus simulans",
+      "nibrScientificName": "Mesophyllum simulans",
+      "match": false
+    },
+    {
+      "koreanName": "긴가시조름",
+      "mbrisScientificName": "Pteroeides tenerum",
+      "nibrScientificName": "Pteroides tenerum",
+      "match": false
+    },
+    {
+      "koreanName": "긴갯금불초",
+      "mbrisScientificName": "Sphagneticola calendulacea",
+      "nibrScientificName": "Wedelia chinensis",
+      "match": false
+    },
+    {
+      "koreanName": "긴꼬리벵에돔",
+      "mbrisScientificName": "Girella leonina",
+      "nibrScientificName": "Girella melanichthys",
+      "match": false
+    },
+    {
+      "koreanName": "긴끈적해면",
+      "mbrisScientificName": "Myxilla producta",
+      "nibrScientificName": "Myxilla productus",
+      "match": false
+    },
+    {
+      "koreanName": "긴네모돌조개",
+      "mbrisScientificName": "Tetrarca boucardi",
+      "nibrScientificName": "Arca boucardi",
+      "match": false
+    },
+    {
+      "koreanName": "긴다리돌산호",
+      "mbrisScientificName": "Stephanocyathus (Acinocyathus) spiniger",
+      "nibrScientificName": "Stephanocyathus spiniger",
+      "match": false
+    },
+    {
+      "koreanName": "긴다리부푼긴노벌레",
+      "mbrisScientificName": "Tortanus (Atortus) longipes",
+      "nibrScientificName": "Tortanus longipes",
+      "match": false
+    },
+    {
+      "koreanName": "긴대롱씨벌레",
+      "mbrisScientificName": "Conchoecia procera",
+      "nibrScientificName": "Proceroecia procera",
+      "match": false
+    },
+    {
+      "koreanName": "긴마디대나무갯지렁이",
+      "mbrisScientificName": "Lumbriclymene japonica",
+      "nibrScientificName": "Nicomache japonica",
+      "match": false
+    },
+    {
+      "koreanName": "긴목갈매기",
+      "mbrisScientificName": "Larus genei",
+      "nibrScientificName": "Chroicocephalus genei",
+      "match": false
+    },
+    {
+      "koreanName": "긴불룩배민챙이고둥",
+      "mbrisScientificName": "Vellicolla ooformis",
+      "nibrScientificName": "Limulatys ooformis",
+      "match": false
+    },
+    {
+      "koreanName": "긴뿔게",
+      "mbrisScientificName": "Hyastenus ducator",
+      "nibrScientificName": "Hyastenus pleione",
+      "match": false
+    },
+    {
+      "koreanName": "긴언덕고둥",
+      "mbrisScientificName": "Metajapelion adelphicus",
+      "nibrScientificName": "Japelion adelphicus",
+      "match": false
+    },
+    {
+      "koreanName": "긴자락송곳갯지렁이",
+      "mbrisScientificName": "Scoletoma longifolia",
+      "nibrScientificName": "Lumbrineris longifolia",
+      "match": false
+    },
+    {
+      "koreanName": "긴코줄고기",
+      "mbrisScientificName": "Sarritor leptorhynchus",
+      "nibrScientificName": "Leptagonus leptorhynchus",
+      "match": false
+    },
+    {
+      "koreanName": "긴털작은노벌레",
+      "mbrisScientificName": "Acartia (Acartia) negligens",
+      "nibrScientificName": "Acartia negligens",
+      "match": false
+    },
+    {
+      "koreanName": "긴팔거미불가사리",
+      "mbrisScientificName": "Amphiura (Fellaria) sinicola",
+      "nibrScientificName": "Amphiura sinicola",
+      "match": false
+    },
+    {
+      "koreanName": "길게",
+      "mbrisScientificName": "Macrophthalmus (Macrophthalmus) abbreviatus",
+      "nibrScientificName": "Macrophthalmus abbreviatus",
+      "match": false
+    },
+    {
+      "koreanName": "깃갯고사리살이고둥",
+      "mbrisScientificName": "Curveulima komaii",
+      "nibrScientificName": "Curveulima komai",
+      "match": false
+    },
+    {
+      "koreanName": "깃바늘뼈해면",
+      "mbrisScientificName": "Mycale (Zygomycale) parishii",
+      "nibrScientificName": "Mycale parishi",
+      "match": false
+    },
+    {
+      "koreanName": "까나리",
+      "mbrisScientificName": "Ammodytes japonicus",
+      "nibrScientificName": "Ammodytes personatus",
+      "match": false
+    },
+    {
+      "koreanName": "까지양태",
+      "mbrisScientificName": "Cociella crocodilus",
+      "nibrScientificName": "Cociella crocodila",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마가리맛조개",
+      "mbrisScientificName": "Azorinus chamasolen",
+      "nibrScientificName": "Azorinus coarctatus",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마갈매기",
+      "mbrisScientificName": "Larus minutus",
+      "nibrScientificName": "Hydrocoloeus minutus",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마갑오징어",
+      "mbrisScientificName": "Sepia appelloefi",
+      "nibrScientificName": "Sepia appellofi",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마군부",
+      "mbrisScientificName": "Rhyssoplax kurodai",
+      "nibrScientificName": "Chiton kurodai",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마긴눈집게",
+      "mbrisScientificName": "Areopaguristes hirsutimanus",
+      "nibrScientificName": "Areopaguristes nigroapiculus",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마도치",
+      "mbrisScientificName": "Eumicrotremus bergi",
+      "nibrScientificName": "Cyclopteropsis bergi",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마말발조개",
+      "mbrisScientificName": "Axinopsida subquadrata",
+      "nibrScientificName": "Axinopsida subqudrata",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마망둑",
+      "mbrisScientificName": "Inu koma",
+      "nibrScientificName": "Luciogobius koma",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마바구니밤고동",
+      "mbrisScientificName": "Vaceuchelus clathratus",
+      "nibrScientificName": "Vaceuchelus clathrata",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마바다반날개",
+      "mbrisScientificName": "Adota minuta",
+      "nibrScientificName": "Atheta (Badura) minuta",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마뾰족고둥",
+      "mbrisScientificName": "Pusillina plicosa",
+      "nibrScientificName": "Alvania plicosa",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마소쿠리조개",
+      "mbrisScientificName": "Acrosterigma maculosum maculosum",
+      "nibrScientificName": "Acrosterigma maculosum",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마오징어",
+      "mbrisScientificName": "Idiosepius paradoxus",
+      "nibrScientificName": "Idiosepius pygmaeus paradoxus",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마참집게",
+      "mbrisScientificName": "Lophopagurus (Australeremus) triserratus",
+      "nibrScientificName": "Lophopagurus triserratus",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마채찍해조숨이옆새우",
+      "mbrisScientificName": "Protohyale (Boreohyale) plumila",
+      "nibrScientificName": "Protohyale pumila",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마풀뿌리담치",
+      "mbrisScientificName": "Gregariella semigranata",
+      "nibrScientificName": "Gregariella semigranatus",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마학치",
+      "mbrisScientificName": "Kopua minima",
+      "nibrScientificName": "Aspasma minima",
+      "match": false
+    },
+    {
+      "koreanName": "꼬마흰눈고둥",
+      "mbrisScientificName": "Iredalea pygmaea",
+      "nibrScientificName": "Haedropleura pygmaea",
+      "match": false
+    },
+    {
+      "koreanName": "꼬인인두자절몸갯지렁이",
+      "mbrisScientificName": "Myrianida convoluta",
+      "nibrScientificName": "Myrianida convolutus",
+      "match": false
+    },
+    {
+      "koreanName": "꼬치동자개",
+      "mbrisScientificName": "Coreobagrus brevicorpus",
+      "nibrScientificName": "Pseudobagrus brevicorpus",
+      "match": false
+    },
+    {
+      "koreanName": "꼽새돔",
+      "mbrisScientificName": "Hapalogenys sennin",
+      "nibrScientificName": "Hapalogenys nigripinnis",
+      "match": false
+    },
+    {
+      "koreanName": "꽁치아재비",
+      "mbrisScientificName": "Tylosurus crocodilus",
+      "nibrScientificName": "Tylosurus crocodilus crocodilus",
+      "match": false
+    },
+    {
+      "koreanName": "꽃갑오징어",
+      "mbrisScientificName": "Metasepia tullbergi",
+      "nibrScientificName": "Sepia tullbergi",
+      "match": false
+    },
+    {
+      "koreanName": "꽃모자해파리",
+      "mbrisScientificName": "Olindias formosus",
+      "nibrScientificName": "Olindias formosa",
+      "match": false
+    },
+    {
+      "koreanName": "꾀붕장어",
+      "mbrisScientificName": "Ariosoma anago",
+      "nibrScientificName": "Anago anago",
+      "match": false
+    },
+    {
+      "koreanName": "꾸밈노벌레",
+      "mbrisScientificName": "Cosmocalanus darwinii darwinii",
+      "nibrScientificName": "Cosmocalanus darwinii",
+      "match": false
+    },
+    {
+      "koreanName": "나도비단풀",
+      "mbrisScientificName": "Yoneshiguea affine",
+      "nibrScientificName": "Ceramium affine",
+      "match": false
+    },
+    {
+      "koreanName": "나래수송나물",
+      "mbrisScientificName": "Salsola kali subsp. ruthenica",
+      "nibrScientificName": "Salsola tragus",
+      "match": false
+    },
+    {
+      "koreanName": "나망곰치",
+      "mbrisScientificName": "Gymnothorax minor",
+      "nibrScientificName": "Gymnothorax reticularis",
+      "match": false
+    },
+    {
+      "koreanName": "나무속살이조개",
+      "mbrisScientificName": "Xylophaga rikuzenica",
+      "nibrScientificName": "Neoxylophaga rikuzenica",
+      "match": false
+    },
+    {
+      "koreanName": "나뭇잎새우붙이",
+      "mbrisScientificName": "Phylladiorhynchus integrus",
+      "nibrScientificName": "Phylladiorhynchus pusillus",
+      "match": false
+    },
+    {
+      "koreanName": "나이카안경옆새우",
+      "mbrisScientificName": "Ampelisca naikaiensis",
+      "nibrScientificName": "Ampelisca naikaensis",
+      "match": false
+    },
+    {
+      "koreanName": "날치",
+      "mbrisScientificName": "Cheilopogon agoo",
+      "nibrScientificName": "Cypselurus agoo",
+      "match": false
+    },
+    {
+      "koreanName": "납서대",
+      "mbrisScientificName": "Heteromycteris japonicus",
+      "nibrScientificName": "Heteromycteris japonica",
+      "match": false
+    },
+    {
+      "koreanName": "납자루",
+      "mbrisScientificName": "Acheilognathus lanceolatus",
+      "nibrScientificName": "Acheilognathus lanceolata intermedia",
+      "match": false
+    },
+    {
+      "koreanName": "납작꼬마담치",
+      "mbrisScientificName": "Musculus nana",
+      "nibrScientificName": "Musculus nanus",
+      "match": false
+    },
+    {
+      "koreanName": "납작말굽삿갓조개",
+      "mbrisScientificName": "Hyalopatina planata",
+      "nibrScientificName": "Phenacolepas planata",
+      "match": false
+    },
+    {
+      "koreanName": "납작오리주둥이장어",
+      "mbrisScientificName": "Saurenchelys lateromaculata",
+      "nibrScientificName": "Saurenchelys lateromaculatus",
+      "match": false
+    },
+    {
+      "koreanName": "낭과쩍",
+      "mbrisScientificName": "Orthocarpa chejuense",
+      "nibrScientificName": "Orthocarpa chejuensis",
+      "match": false
+    },
+    {
+      "koreanName": "넓은붉갑오징어",
+      "mbrisScientificName": "Doratosepion tokioense",
+      "nibrScientificName": "Sepia tokioensis",
+      "match": false
+    },
+    {
+      "koreanName": "넓은입물레고둥",
+      "mbrisScientificName": "Volutopsius middendorffi",
+      "nibrScientificName": "Volutopsius middendorffi middendorffi",
+      "match": false
+    },
+    {
+      "koreanName": "넓은입배고둥붙이",
+      "mbrisScientificName": "Coriocella setoensis",
+      "nibrScientificName": "Lamellaria setoensis",
+      "match": false
+    },
+    {
+      "koreanName": "넓은총채유령갯지렁이",
+      "mbrisScientificName": "Pista brevibranchiata",
+      "nibrScientificName": "Pista shizugawaensis",
+      "match": false
+    },
+    {
+      "koreanName": "넓적다리붙은꼬리옆새우",
+      "mbrisScientificName": "Gammaropsis (Segamphopus) utinomii",
+      "nibrScientificName": "Gammaropsis utinomii",
+      "match": false
+    },
+    {
+      "koreanName": "넓적부리",
+      "mbrisScientificName": "Anas clypeata",
+      "nibrScientificName": "Spatula clypeata",
+      "match": false
+    },
+    {
+      "koreanName": "넓적부리도요",
+      "mbrisScientificName": "Eurynorhynchus pygmeus",
+      "nibrScientificName": "Calidris pygmaea",
+      "match": false
+    },
+    {
+      "koreanName": "넓적얼굴갯지렁이",
+      "mbrisScientificName": "Scolelepis (Parascolelepis) yamaguchii",
+      "nibrScientificName": "Scolelepis yamaguchii",
+      "match": false
+    },
+    {
+      "koreanName": "넓적침보라해면",
+      "mbrisScientificName": "Haliclona robustaspicula",
+      "nibrScientificName": "Haliclona robustapicula",
+      "match": false
+    },
+    {
+      "koreanName": "네마디안다리곤쟁이",
+      "mbrisScientificName": "Acanthomysis stelleri",
+      "nibrScientificName": "Exacanthomysis japonica",
+      "match": false
+    },
+    {
+      "koreanName": "네모참올챙이새우",
+      "mbrisScientificName": "Bodotria (Bodotria) carinata",
+      "nibrScientificName": "Bodotria carinata",
+      "match": false
+    },
+    {
+      "koreanName": "네톱니부채게",
+      "mbrisScientificName": "Pilumnopeus pearsei",
+      "nibrScientificName": "Benthopanope indica",
+      "match": false
+    },
+    {
+      "koreanName": "노랑거북복",
+      "mbrisScientificName": "Ostracion cubicum",
+      "nibrScientificName": "Ostracion cubicus",
+      "match": false
+    },
+    {
+      "koreanName": "노랑고리송곳고둥",
+      "mbrisScientificName": "Terebra anilis",
+      "nibrScientificName": "Cinguloterebra anilis",
+      "match": false
+    },
+    {
+      "koreanName": "노랑돌살이조개",
+      "mbrisScientificName": "Zemysina semiasperoides",
+      "nibrScientificName": "Cycladicama semiasperoides",
+      "match": false
+    },
+    {
+      "koreanName": "노랑띠눈퉁이",
+      "mbrisScientificName": "Osopsaron formosense",
+      "nibrScientificName": "Osopsaron formosensis",
+      "match": false
+    },
+    {
+      "koreanName": "노랑발도요",
+      "mbrisScientificName": "Heteroscelus brevipes",
+      "nibrScientificName": "Tringa brevipes",
+      "match": false
+    },
+    {
+      "koreanName": "노랑점무늬유전갱이",
+      "mbrisScientificName": "Ferdauia orthogrammus",
+      "nibrScientificName": "Carangoides orthogrammus",
+      "match": false
+    },
+    {
+      "koreanName": "노랑해변충",
+      "mbrisScientificName": "Loxophyllum pictus",
+      "nibrScientificName": "Litonotus pictus",
+      "match": false
+    },
+    {
+      "koreanName": "놀래기",
+      "mbrisScientificName": "Dermonema pulvinatum",
+      "nibrScientificName": "Halichoeres tenuispinis",
+      "match": false
+    },
+    {
+      "koreanName": "높은탑이색구슬우렁이",
+      "mbrisScientificName": "Neverita didyma hayashii",
+      "nibrScientificName": "Glossaulax didyma hayashii",
+      "match": false
+    },
+    {
+      "koreanName": "높은탑큰구슬우렁이",
+      "mbrisScientificName": "Neverita didyma ampla",
+      "nibrScientificName": "Glossaulax didyma ampla",
+      "match": false
+    },
+    {
+      "koreanName": "높은탑해삼",
+      "mbrisScientificName": "Phyllophorus (Phyllothuria) hypsipyrga",
+      "nibrScientificName": "Phyllophorus hypsipyrga",
+      "match": false
+    },
+    {
+      "koreanName": "누더기팥알고둥",
+      "mbrisScientificName": "Gigahomalopoma amussitatum",
+      "nibrScientificName": "Homalopoma amussitatum",
+      "match": false
+    },
+    {
+      "koreanName": "누렁이가는뿔조개",
+      "mbrisScientificName": "Rhabdus toyamaensis",
+      "nibrScientificName": "Laevidentalium toyamaense",
+      "match": false
+    },
+    {
+      "koreanName": "누른도요",
+      "mbrisScientificName": "Tryngites subruficollis",
+      "nibrScientificName": "Calidris subruficollis",
+      "match": false
+    },
+    {
+      "koreanName": "누리머리마디선충",
+      "mbrisScientificName": "Desmoscolex (Desmoscolex) cosmopolites",
+      "nibrScientificName": "Desmoscolex cosmopolites",
+      "match": false
+    },
+    {
+      "koreanName": "눈동자개",
+      "mbrisScientificName": "Tachysurus koreanus",
+      "nibrScientificName": "Pseudobagrus koreanus",
+      "match": false
+    },
+    {
+      "koreanName": "눈양태",
+      "mbrisScientificName": "Parabembras curta",
+      "nibrScientificName": "Parabembras curtus",
+      "match": false
+    },
+    {
+      "koreanName": "눈퉁멸",
+      "mbrisScientificName": "Etrumeus micropus",
+      "nibrScientificName": "Etrumeus teres",
+      "match": false
+    },
+    {
+      "koreanName": "눈해삼",
+      "mbrisScientificName": "Holothuria (Stauropora) pervicax",
+      "nibrScientificName": "Holothuria pervicax",
+      "match": false
+    },
+    {
+      "koreanName": "능성어",
+      "mbrisScientificName": "Hyporthodus septemfasciatus",
+      "nibrScientificName": "Epinephelus septemfasciatus",
+      "match": false
+    },
+    {
+      "koreanName": "다나작은노벌레",
+      "mbrisScientificName": "Acartia (Acartia) danae",
+      "nibrScientificName": "Acartia danae",
+      "match": false
+    },
+    {
+      "koreanName": "다핵이형급속하모충",
+      "mbrisScientificName": "Heterotachysoma multinucleatum",
+      "nibrScientificName": "Heterotachysoma multinucleata",
+      "match": false
+    },
+    {
+      "koreanName": "단단테히드라",
+      "mbrisScientificName": "Sertularella solidula",
+      "nibrScientificName": "Symplectoscyphus indivisus",
+      "match": false
+    },
+    {
+      "koreanName": "단박",
+      "mbrisScientificName": "Campylaephora boydenii",
+      "nibrScientificName": "Ceramium boydenii",
+      "match": false
+    },
+    {
+      "koreanName": "달걀민챙이고둥",
+      "mbrisScientificName": "Aliculastrum volvulina",
+      "nibrScientificName": "Nipponatys volvulina",
+      "match": false
+    },
+    {
+      "koreanName": "달백합",
+      "mbrisScientificName": "Cyclina lunulata",
+      "nibrScientificName": "Cyclinorbis lunulata",
+      "match": false
+    },
+    {
+      "koreanName": "닮은넓잡이뿔노벌레",
+      "mbrisScientificName": "Eurytemora affinis affinis",
+      "nibrScientificName": "Eurytemora affinis",
+      "match": false
+    },
+    {
+      "koreanName": "닻무늬길앞잡이",
+      "mbrisScientificName": "Cicindela (Sophiodela) anchoralis",
+      "nibrScientificName": "Cicindela (Abroscelis) anchoralis",
+      "match": false
+    },
+    {
+      "koreanName": "대강베도라치",
+      "mbrisScientificName": "Istiblennius edentulus",
+      "nibrScientificName": "Istiblennius enosimae",
+      "match": false
+    },
+    {
+      "koreanName": "대구턱벌레",
+      "mbrisScientificName": "Praeclavella irina",
+      "nibrScientificName": "Clavella irina",
+      "match": false
+    },
+    {
+      "koreanName": "대롱불레기말",
+      "mbrisScientificName": "Dactylosiphon wynnei",
+      "nibrScientificName": "Colpomenia phaeodactyla",
+      "match": false
+    },
+    {
+      "koreanName": "대륙종개",
+      "mbrisScientificName": "Barbatula nuda",
+      "nibrScientificName": "Orthrias nudus",
+      "match": false
+    },
+    {
+      "koreanName": "대복",
+      "mbrisScientificName": "Latona trifasciata",
+      "nibrScientificName": "Donax veneriformis",
+      "match": false
+    },
+    {
+      "koreanName": "대서양해만가리비",
+      "mbrisScientificName": "Argopecten irradians",
+      "nibrScientificName": "Argopecten irradians irradians",
+      "match": false
+    },
+    {
+      "koreanName": "대양칠게",
+      "mbrisScientificName": "Macrophthalmus (Mareotis) pacificus",
+      "nibrScientificName": "Macrophthalmus pacificus",
+      "match": false
+    },
+    {
+      "koreanName": "대칭이",
+      "mbrisScientificName": "Anemina arcaeformis",
+      "nibrScientificName": "Anemina acaeformis",
+      "match": false
+    },
+    {
+      "koreanName": "대합속살이게",
+      "mbrisScientificName": "Arcotheres cyclinus",
+      "nibrScientificName": "Pinnotheres cyclinus",
+      "match": false
+    },
+    {
+      "koreanName": "대황",
+      "mbrisScientificName": "Eisenia bicyclis",
+      "nibrScientificName": "Rheum rhabarbarum",
+      "match": false
+    },
+    {
+      "koreanName": "대황어",
+      "mbrisScientificName": "Pseudaspius brandtii",
+      "nibrScientificName": "Tribolodon brandti",
+      "match": false
+    },
+    {
+      "koreanName": "덕대",
+      "mbrisScientificName": "Pampus argenteus",
+      "nibrScientificName": "Pampus echinogaster",
+      "match": false
+    },
+    {
+      "koreanName": "덧니거미불가사리",
+      "mbrisScientificName": "Amphioplus (Amphichilus) trichoides",
+      "nibrScientificName": "Amphioplus trichoides",
+      "match": false
+    },
+    {
+      "koreanName": "덧니민꽃게",
+      "mbrisScientificName": "Charybdis (Charybdis) orientalis",
+      "nibrScientificName": "Charybdis orientalis",
+      "match": false
+    },
+    {
+      "koreanName": "덮인배꼽큰구슬우렁이",
+      "mbrisScientificName": "Neverita didyma hosoyai",
+      "nibrScientificName": "Glossaulax didyma hosoyai",
+      "match": false
+    },
+    {
+      "koreanName": "도끼조개",
+      "mbrisScientificName": "Parvasolenaia triangularis",
+      "nibrScientificName": "Solenaia triangularis",
+      "match": false
+    },
+    {
+      "koreanName": "도약옆새우",
+      "mbrisScientificName": "Demaorchestia joi",
+      "nibrScientificName": "Platorchestia joi",
+      "match": false
+    },
+    {
+      "koreanName": "도자감펭",
+      "mbrisScientificName": "Parapterois heterurus",
+      "nibrScientificName": "Parapterois heterura",
+      "match": false
+    },
+    {
+      "koreanName": "도치",
+      "mbrisScientificName": "Eumicrotremus taranetzi",
+      "nibrScientificName": "Eumicrotremus orbis",
+      "match": false
+    },
+    {
+      "koreanName": "도화양태",
+      "mbrisScientificName": "Synchiropus altivelis",
+      "nibrScientificName": "Foetorepus altivelis",
+      "match": false
+    },
+    {
+      "koreanName": "돌가자미",
+      "mbrisScientificName": "Platichthys bicoloratus",
+      "nibrScientificName": "Kareius bicoloratus",
+      "match": false
+    },
+    {
+      "koreanName": "돌구멍쩍",
+      "mbrisScientificName": "Spongites colliculosum",
+      "nibrScientificName": "Spongites colliculosus",
+      "match": false
+    },
+    {
+      "koreanName": "돌기넓적얼굴갯지렁이",
+      "mbrisScientificName": "Scolelepis (Parascolelepis) papillosa",
+      "nibrScientificName": "Scolelepis papillosa",
+      "match": false
+    },
+    {
+      "koreanName": "돌말",
+      "mbrisScientificName": "Fucus distichus subsp. evanescens",
+      "nibrScientificName": "Fucus evanescens",
+      "match": false
+    },
+    {
+      "koreanName": "돌살이담치",
+      "mbrisScientificName": "Adula schmidtii",
+      "nibrScientificName": "Adula schmidti",
+      "match": false
+    },
+    {
+      "koreanName": "돌속살이조개",
+      "mbrisScientificName": "Petricola lapicida",
+      "nibrScientificName": "Petricola lapcida",
+      "match": false
+    },
+    {
+      "koreanName": "돌조개",
+      "mbrisScientificName": "Lamarcka avellana",
+      "nibrScientificName": "Arca patriarchalis",
+      "match": false
+    },
+    {
+      "koreanName": "돔턱벌레",
+      "mbrisScientificName": "Alella pagelli",
+      "nibrScientificName": "Alella macrotrachelus",
+      "match": false
+    },
+    {
+      "koreanName": "동갈돗돔",
+      "mbrisScientificName": "Hapalogenys nigripinnis",
+      "nibrScientificName": "Hapalogenys nitens",
+      "match": false
+    },
+    {
+      "koreanName": "동강연치",
+      "mbrisScientificName": "Cubiceps whiteleggii",
+      "nibrScientificName": "Cubiceps squamiceps",
+      "match": false
+    },
+    {
+      "koreanName": "동경가리비",
+      "mbrisScientificName": "Mizuhopecten tokyoensis tokyoensis",
+      "nibrScientificName": "Patinopecten tokyoensis",
+      "match": false
+    },
+    {
+      "koreanName": "동동갈치",
+      "mbrisScientificName": "Evoxymetopon taeniatum",
+      "nibrScientificName": "Evoxymetopon taeniatus",
+      "match": false
+    },
+    {
+      "koreanName": "동자개",
+      "mbrisScientificName": "Tachysurus sinensis",
+      "nibrScientificName": "Pseudobagrus fulvidraco",
+      "match": false
+    },
+    {
+      "koreanName": "동해갈파래",
+      "mbrisScientificName": "Ulva sublitoralis",
+      "nibrScientificName": "Ulva sublittoralis",
+      "match": false
+    },
+    {
+      "koreanName": "동해큰눈볼락",
+      "mbrisScientificName": "Hozukius emblemarius",
+      "nibrScientificName": "Hozukius emblemarinus",
+      "match": false
+    },
+    {
+      "koreanName": "동해홑파래",
+      "mbrisScientificName": "Monostroma alitorale",
+      "nibrScientificName": "Monostroma alittorale",
+      "match": false
+    },
+    {
+      "koreanName": "두갈래딱정노벌레",
+      "mbrisScientificName": "Dilatatiocauda bipartita",
+      "nibrScientificName": "Dilatatiocauda bipartia",
+      "match": false
+    },
+    {
+      "koreanName": "두동가리돔",
+      "mbrisScientificName": "Heniochus macrolepidotus",
+      "nibrScientificName": "Heniochus acuminatus",
+      "match": false
+    },
+    {
+      "koreanName": "두동갈얼게비늘",
+      "mbrisScientificName": "Apogonichthyoides cathetogramma",
+      "nibrScientificName": "Apogon taeniatus",
+      "match": false
+    },
+    {
+      "koreanName": "두드럭옆올챙이새우",
+      "mbrisScientificName": "Cumella (Cumella) glaberata",
+      "nibrScientificName": "Cumella glaberata",
+      "match": false
+    },
+    {
+      "koreanName": "두드럭조개",
+      "mbrisScientificName": "Lamprotula coreana",
+      "nibrScientificName": "Aculamprotula coreana",
+      "match": false
+    },
+    {
+      "koreanName": "두이빨넓적얼굴갯지렁이",
+      "mbrisScientificName": "Scolelepis (Scolelepis) kudenovi",
+      "nibrScientificName": "Scolelepis kudenovi",
+      "match": false
+    },
+    {
+      "koreanName": "두점박이민꽃게",
+      "mbrisScientificName": "Charybdis (Gonioneptunus) bimaculata",
+      "nibrScientificName": "Charybdis bimaculata",
+      "match": false
+    },
+    {
+      "koreanName": "두점잠쟁이",
+      "mbrisScientificName": "Pododesmus macrochisma",
+      "nibrScientificName": "Pododesmus macroschisma",
+      "match": false
+    },
+    {
+      "koreanName": "두줄곰보옆올챙이새우",
+      "mbrisScientificName": "Cumella (Cumella) alveata",
+      "nibrScientificName": "Cumella alveata",
+      "match": false
+    },
+    {
+      "koreanName": "두줄박이참갯지렁이",
+      "mbrisScientificName": "Alitta succinea",
+      "nibrScientificName": "Neanthes succinea",
+      "match": false
+    },
+    {
+      "koreanName": "두줄벤자리",
+      "mbrisScientificName": "Diploprion bifasciatus",
+      "nibrScientificName": "Diploprion bifasciatum",
+      "match": false
+    },
+    {
+      "koreanName": "두줄참올챙이새우",
+      "mbrisScientificName": "Bodotria (Bodotria) parva",
+      "nibrScientificName": "Bodotria parva",
+      "match": false
+    },
+    {
+      "koreanName": "두툼납작조개",
+      "mbrisScientificName": "Pandora carinata",
+      "nibrScientificName": "Pandorella carinata",
+      "match": false
+    },
+    {
+      "koreanName": "둑중개",
+      "mbrisScientificName": "Cottus poecilopus",
+      "nibrScientificName": "Cottus koreanus",
+      "match": false
+    },
+    {
+      "koreanName": "둔한팽이돌산호",
+      "mbrisScientificName": "Balanophyllia (Balanophyllia) vanderhorsti",
+      "nibrScientificName": "Balanophyllia vanderhorsti",
+      "match": false
+    },
+    {
+      "koreanName": "둥근붙은꼬리옆새우",
+      "mbrisScientificName": "Guernea (Prinassus) terelamina",
+      "nibrScientificName": "Guernea terelamina",
+      "match": false
+    },
+    {
+      "koreanName": "둥근실꾸리고둥",
+      "mbrisScientificName": "Glabriscala bullata",
+      "nibrScientificName": "Glabriscala bullatum",
+      "match": false
+    },
+    {
+      "koreanName": "둥근입고둥",
+      "mbrisScientificName": "Liotinaria semiclathratula",
+      "nibrScientificName": "Liotina semiclathratula",
+      "match": false
+    },
+    {
+      "koreanName": "둥근입술고둥",
+      "mbrisScientificName": "Ovirissoa elegans",
+      "nibrScientificName": "Onoba elegans",
+      "match": false
+    },
+    {
+      "koreanName": "둥근큰고리고둥",
+      "mbrisScientificName": "Leucotina casta",
+      "nibrScientificName": "Leucotina dianae",
+      "match": false
+    },
+    {
+      "koreanName": "둥근흰개오지붙이",
+      "mbrisScientificName": "Carpiscula bullata",
+      "nibrScientificName": "Prionovolva bulla",
+      "match": false
+    },
+    {
+      "koreanName": "둥근흰바탕무늬조개",
+      "mbrisScientificName": "Nipponolimopsis azumana",
+      "nibrScientificName": "Limopsis azumana",
+      "match": false
+    },
+    {
+      "koreanName": "둥글깃히드라",
+      "mbrisScientificName": "Antennellopsis integerrima",
+      "nibrScientificName": "Antennella integerrima",
+      "match": false
+    },
+    {
+      "koreanName": "둥지큰코르크해면",
+      "mbrisScientificName": "Laxosuberites nestus",
+      "nibrScientificName": "Protosuberites nestus",
+      "match": false
+    },
+    {
+      "koreanName": "뒷목가시각관윤충",
+      "mbrisScientificName": "Mytilina mucronata",
+      "nibrScientificName": "Mytilina mucronata mucronata",
+      "match": false
+    },
+    {
+      "koreanName": "등색회오리고둥",
+      "mbrisScientificName": "Styloptygma luteum",
+      "nibrScientificName": "Styloptygma lutea",
+      "match": false
+    },
+    {
+      "koreanName": "등줄숭어",
+      "mbrisScientificName": "Planiliza lauvergnii",
+      "nibrScientificName": "Chelon affinis",
+      "match": false
+    },
+    {
+      "koreanName": "등줄조개",
+      "mbrisScientificName": "Tridonta elliptica",
+      "nibrScientificName": "Astarte alaskensis",
+      "match": false
+    },
+    {
+      "koreanName": "떠돌이노벌레",
+      "mbrisScientificName": "Dermatomyzon nigripes nigripes",
+      "nibrScientificName": "Dermatomyzon nigripes",
+      "match": false
+    },
+    {
+      "koreanName": "또아리모자고둥",
+      "mbrisScientificName": "Neoiphinoe unicarinata lata",
+      "nibrScientificName": "Neoiphinoe unicarinata latus",
+      "match": false
+    },
+    {
+      "koreanName": "뚱뚱납작숨이",
+      "mbrisScientificName": "Doropygus pulex pinguis",
+      "nibrScientificName": "Doropygus pinguis",
+      "match": false
+    },
+    {
+      "koreanName": "뜸부기",
+      "mbrisScientificName": "Silvetia siliquosa",
+      "nibrScientificName": "Gallicrex cinerea",
+      "match": false
+    },
+    {
+      "koreanName": "띠자리돔",
+      "mbrisScientificName": "Chromis tingting",
+      "nibrScientificName": "Chromis mirationis",
+      "match": false
+    },
+    {
+      "koreanName": "띠줄언청이고둥",
+      "mbrisScientificName": "Inquisitor tuberosus",
+      "nibrScientificName": "Brachytoma tuberosa",
+      "match": false
+    },
+    {
+      "koreanName": "렙토물벼룩",
+      "mbrisScientificName": "Leptodora kindti",
+      "nibrScientificName": "Leptodora kindtii",
+      "match": false
+    },
+    {
+      "koreanName": "룻즐러육질실해면",
+      "mbrisScientificName": "Sarcotragus ruetzleri",
+      "nibrScientificName": "Sarcotragus rutzleri",
+      "match": false
+    },
+    {
+      "koreanName": "만두토끼고둥",
+      "mbrisScientificName": "Aclyvolva coarctata",
+      "nibrScientificName": "Hiatavolva coarctata",
+      "match": false
+    },
+    {
+      "koreanName": "말굽삿갓조개",
+      "mbrisScientificName": "Zacalantica unguiformis",
+      "nibrScientificName": "Phenacolepas unguiformis",
+      "match": false
+    },
+    {
+      "koreanName": "말다래조개",
+      "mbrisScientificName": "Isognomon isognomum",
+      "nibrScientificName": "Isognomon isognomon",
+      "match": false
+    },
+    {
+      "koreanName": "말조개",
+      "mbrisScientificName": "Nodularia douglasiae",
+      "nibrScientificName": "Unio douglasiae",
+      "match": false
+    },
+    {
+      "koreanName": "매끈이고리매",
+      "mbrisScientificName": "Hapterophycus canaliculatus",
+      "nibrScientificName": "Scytosiphon canaliculatus",
+      "match": false
+    },
+    {
+      "koreanName": "매끈이딱총새우",
+      "mbrisScientificName": "Stenalpheops koreanus",
+      "nibrScientificName": "Stenalpheops anacanthus",
+      "match": false
+    },
+    {
+      "koreanName": "매끈이방석고둥",
+      "mbrisScientificName": "Akoya haliarchus",
+      "nibrScientificName": "Tristichotrochus haliarchus",
+      "match": false
+    },
+    {
+      "koreanName": "매끈이접시조개",
+      "mbrisScientificName": "Pseudocadella lubrica",
+      "nibrScientificName": "Cadella lubrica",
+      "match": false
+    },
+    {
+      "koreanName": "매끈이회오리고둥",
+      "mbrisScientificName": "Tiberia pulchella",
+      "nibrScientificName": "Orinella pulchella",
+      "match": false
+    },
+    {
+      "koreanName": "매물고둥",
+      "mbrisScientificName": "Neptunea despecta",
+      "nibrScientificName": "Neptunea despecta despecta",
+      "match": false
+    },
+    {
+      "koreanName": "매미상어물이",
+      "mbrisScientificName": "Achtheinus oblongus",
+      "nibrScientificName": "Perissopus oblongus",
+      "match": false
+    },
+    {
+      "koreanName": "매부리구멍삿갓조개",
+      "mbrisScientificName": "Puncturella pelex",
+      "nibrScientificName": "Cranopsis pelex",
+      "match": false
+    },
+    {
+      "koreanName": "먹얼게비늘",
+      "mbrisScientificName": "Apogonichthyoides niger",
+      "nibrScientificName": "Apogon niger",
+      "match": false
+    },
+    {
+      "koreanName": "먹테얼게비늘",
+      "mbrisScientificName": "Jaydia carinata",
+      "nibrScientificName": "Apogon carinatus",
+      "match": false
+    },
+    {
+      "koreanName": "명주개량조개",
+      "mbrisScientificName": "Mactra antiquata",
+      "nibrScientificName": "Coelomactra antiquata",
+      "match": false
+    },
+    {
+      "koreanName": "명주고둥",
+      "mbrisScientificName": "Tegula kusairo",
+      "nibrScientificName": "Chlorostoma xanthostigma",
+      "match": false
+    },
+    {
+      "koreanName": "명주담치",
+      "mbrisScientificName": "Modiolatus hanleyi",
+      "nibrScientificName": "Modiolus hanleyi",
+      "match": false
+    },
+    {
+      "koreanName": "명태",
+      "mbrisScientificName": "Gadus chalcogrammus",
+      "nibrScientificName": "Theragra chalcogramma",
+      "match": false
+    },
+    {
+      "koreanName": "모난어깨긴뿔고둥",
+      "mbrisScientificName": "Goniofusus spectrum",
+      "nibrScientificName": "Fusinus spectrum",
+      "match": false
+    },
+    {
+      "koreanName": "모듬실타래갯지렁이",
+      "mbrisScientificName": "Timarete antarcticus",
+      "nibrScientificName": "Protocirrineris antarctica",
+      "match": false
+    },
+    {
+      "koreanName": "모래지치",
+      "mbrisScientificName": "Argusia sibirica",
+      "nibrScientificName": "Tournefortia sibirica",
+      "match": false
+    },
+    {
+      "koreanName": "모서리관극성게",
+      "mbrisScientificName": "Goniocidaris (Petalocidaris) biserialis",
+      "nibrScientificName": "Goniocidaris biserialis",
+      "match": false
+    },
+    {
+      "koreanName": "모조리상어",
+      "mbrisScientificName": "Squalus brevirostris",
+      "nibrScientificName": "Squalus megalops",
+      "match": false
+    },
+    {
+      "koreanName": "모진어깨회오리고둥",
+      "mbrisScientificName": "Asmunda metula",
+      "nibrScientificName": "Chrysallida metula",
+      "match": false
+    },
+    {
+      "koreanName": "목도리도요",
+      "mbrisScientificName": "Philomachus pugnax",
+      "nibrScientificName": "Calidris pugnax",
+      "match": false
+    },
+    {
+      "koreanName": "목탁가오리",
+      "mbrisScientificName": "Platyrhina tangi",
+      "nibrScientificName": "Platyrhina sinensis",
+      "match": false
+    },
+    {
+      "koreanName": "목포점등에모기",
+      "mbrisScientificName": "Culicoides miharai",
+      "nibrScientificName": "Culicoides (Oecacta) miharai",
+      "match": false
+    },
+    {
+      "koreanName": "무늬깃히드라",
+      "mbrisScientificName": "Kirchenpaueria halecioides",
+      "nibrScientificName": "Kirchenpaueria helecioides",
+      "match": false
+    },
+    {
+      "koreanName": "무늬쥐치",
+      "mbrisScientificName": "Canthidermis maculata",
+      "nibrScientificName": "Canthidermis maculatus",
+      "match": false
+    },
+    {
+      "koreanName": "무륵",
+      "mbrisScientificName": "Pardalinops testudinarius",
+      "nibrScientificName": "Pardalinops testudinaria",
+      "match": false
+    },
+    {
+      "koreanName": "무명천비자고둥",
+      "mbrisScientificName": "Punctacteon teramachii",
+      "nibrScientificName": "Acteon teramachii",
+      "match": false
+    },
+    {
+      "koreanName": "무우코르크해면",
+      "mbrisScientificName": "Suberites virgultosus",
+      "nibrScientificName": "Suberites virgultosa",
+      "match": false
+    },
+    {
+      "koreanName": "무지개놀래기",
+      "mbrisScientificName": "Stethojulis terina",
+      "nibrScientificName": "Stethojulis interrupta terina",
+      "match": false
+    },
+    {
+      "koreanName": "문주란",
+      "mbrisScientificName": "Crinum asiaticum L. var. japonicum",
+      "nibrScientificName": "Crinum asiaticum var. japonicum",
+      "match": false
+    },
+    {
+      "koreanName": "문치가자미",
+      "mbrisScientificName": "Pseudopleuronectes yokohamae",
+      "nibrScientificName": "Pleuronectes yokohamae",
+      "match": false
+    },
+    {
+      "koreanName": "물결대롱씨벌레",
+      "mbrisScientificName": "Conchoecia rotundata",
+      "nibrScientificName": "Metaconchoecia rotundata",
+      "match": false
+    },
+    {
+      "koreanName": "물고기거머리",
+      "mbrisScientificName": "Limnotrachelobdella okae",
+      "nibrScientificName": "Limnotrachelobdella sinensis",
+      "match": false
+    },
+    {
+      "koreanName": "물미거지",
+      "mbrisScientificName": "Crystallias matsushimae",
+      "nibrScientificName": "Crystallichthys matsushimae",
+      "match": false
+    },
+    {
+      "koreanName": "물잔디",
+      "mbrisScientificName": "Ceratodictyon variabile",
+      "nibrScientificName": "Pseudoraphis sordida",
+      "match": false
+    },
+    {
+      "koreanName": "미끈만두멍게",
+      "mbrisScientificName": "Aplidium glabrum",
+      "nibrScientificName": "Amaroucium glabrum",
+      "match": false
+    },
+    {
+      "koreanName": "미끈이해면",
+      "mbrisScientificName": "Phorbas tokushima",
+      "nibrScientificName": "Phorbas tocushima",
+      "match": false
+    },
+    {
+      "koreanName": "미남송곳고둥",
+      "mbrisScientificName": "Terebra lima",
+      "nibrScientificName": "Cinguloterebra lima",
+      "match": false
+    },
+    {
+      "koreanName": "미늘전갱이",
+      "mbrisScientificName": "Carangichthys dinema",
+      "nibrScientificName": "Carangoides dinema",
+      "match": false
+    },
+    {
+      "koreanName": "미역실",
+      "mbrisScientificName": "Planosiphon zosterifolius",
+      "nibrScientificName": "Petalonia zosterifolia",
+      "match": false
+    },
+    {
+      "koreanName": "미역치",
+      "mbrisScientificName": "Paracentropogon rubripinnis",
+      "nibrScientificName": "Hypodytes rubripinnis",
+      "match": false
+    },
+    {
+      "koreanName": "미호종개",
+      "mbrisScientificName": "Iksookimia choii",
+      "nibrScientificName": "Cobitis choii",
+      "match": false
+    },
+    {
+      "koreanName": "민가시붙은꼬리옆새우",
+      "mbrisScientificName": "Guernea (Prinassus) nullispina",
+      "nibrScientificName": "Guernea nullispina",
+      "match": false
+    },
+    {
+      "koreanName": "민꽃게",
+      "mbrisScientificName": "Charybdis (Charybdis) japonica",
+      "nibrScientificName": "Charybdis japonica",
+      "match": false
+    },
+    {
+      "koreanName": "민두마디참올챙이새우",
+      "mbrisScientificName": "Bodotria (Atlantobodotria) incarinata",
+      "nibrScientificName": "Bodotria incarinata",
+      "match": false
+    },
+    {
+      "koreanName": "민베도라치",
+      "mbrisScientificName": "Zoarchias major",
+      "nibrScientificName": "Zoarchias glaber",
+      "match": false
+    },
+    {
+      "koreanName": "민양태",
+      "mbrisScientificName": "Draculo mirabilis",
+      "nibrScientificName": "Eleutherochir mirabilis",
+      "match": false
+    },
+    {
+      "koreanName": "민자루다홍풀",
+      "mbrisScientificName": "Dasysiphonia sessilis",
+      "nibrScientificName": "Dasya sessilis",
+      "match": false
+    },
+    {
+      "koreanName": "민조개삿갓",
+      "mbrisScientificName": "Lepas (Anatifa) anatifera",
+      "nibrScientificName": "Lepas anatifera",
+      "match": false
+    },
+    {
+      "koreanName": "민줄가시횟대",
+      "mbrisScientificName": "Icelus rastrinoides",
+      "nibrScientificName": "Icelus toyamensis",
+      "match": false
+    },
+    {
+      "koreanName": "민챙이",
+      "mbrisScientificName": "Bullacta caurina",
+      "nibrScientificName": "Bullacta exarata",
+      "match": false
+    },
+    {
+      "koreanName": "민태",
+      "mbrisScientificName": "Johnius grypotus",
+      "nibrScientificName": "Johnius belengerii",
+      "match": false
+    },
+    {
+      "koreanName": "민털거미줄",
+      "mbrisScientificName": "Herposiphonia jejuinsula",
+      "nibrScientificName": "Herposiphonia nuda",
+      "match": false
+    },
+    {
+      "koreanName": "민통구멍",
+      "mbrisScientificName": "Uranoscopus oligolepis",
+      "nibrScientificName": "Uranoscopus chinensis",
+      "match": false
+    },
+    {
+      "koreanName": "밀사초",
+      "mbrisScientificName": "Carex boottiana",
+      "nibrScientificName": "Carex wahuensis var. robusta",
+      "match": false
+    },
+    {
+      "koreanName": "바늘비단풀",
+      "mbrisScientificName": "Pseudoceramium paniculatum",
+      "nibrScientificName": "Ceramium paniculatum",
+      "match": false
+    },
+    {
+      "koreanName": "바늘산호",
+      "mbrisScientificName": "Melithaea harbereri",
+      "nibrScientificName": "Melithaea habereri",
+      "match": false
+    },
+    {
+      "koreanName": "바다방석고둥",
+      "mbrisScientificName": "Tegula pfeifferi pfeifferi",
+      "nibrScientificName": "Omphalius pfeifferi pfeifferi",
+      "match": false
+    },
+    {
+      "koreanName": "바다뱀",
+      "mbrisScientificName": "Hydrophis platurus",
+      "nibrScientificName": "Pelamis platura",
+      "match": false
+    },
+    {
+      "koreanName": "바다제비",
+      "mbrisScientificName": "Oceanodroma monorhis",
+      "nibrScientificName": "Hydrobates monorhis",
+      "match": false
+    },
+    {
+      "koreanName": "바다조름",
+      "mbrisScientificName": "Pennatula fimbriata",
+      "nibrScientificName": "Pennatula fimbriatus",
+      "match": false
+    },
+    {
+      "koreanName": "바위대마디말",
+      "mbrisScientificName": "Rama rupestris",
+      "nibrScientificName": "Cladophora rupestris",
+      "match": false
+    },
+    {
+      "koreanName": "반다리미갑갯지렁이",
+      "mbrisScientificName": "Hemipodia yenourensis",
+      "nibrScientificName": "Hemipodus yenourensis",
+      "match": false
+    },
+    {
+      "koreanName": "반딧불매오징어",
+      "mbrisScientificName": "Enoploteuthis chunii",
+      "nibrScientificName": "Enoploteuthis chuni",
+      "match": false
+    },
+    {
+      "koreanName": "반자이칠게",
+      "mbrisScientificName": "Macrophthalmus (Mareotis) banzai",
+      "nibrScientificName": "Macrophthalmus banzai",
+      "match": false
+    },
+    {
+      "koreanName": "반질이뿔조개",
+      "mbrisScientificName": "Antalis tibana",
+      "nibrScientificName": "Antalis tibanum",
+      "match": false
+    },
+    {
+      "koreanName": "반짝줄자노벌레",
+      "mbrisScientificName": "Metridia lucens",
+      "nibrScientificName": "Metridia lucens lucens",
+      "match": false
+    },
+    {
+      "koreanName": "반투명꼬마가리비",
+      "mbrisScientificName": "Parvamussium intuscostatum",
+      "nibrScientificName": "Parvamussium intuscostatus",
+      "match": false
+    },
+    {
+      "koreanName": "발구지",
+      "mbrisScientificName": "Anas querquedula",
+      "nibrScientificName": "Spatula querquedula",
+      "match": false
+    },
+    {
+      "koreanName": "밤색꼬마언청이고둥",
+      "mbrisScientificName": "Etrema gainesii",
+      "nibrScientificName": "Etremopa gainesii",
+      "match": false
+    },
+    {
+      "koreanName": "밤색단풍고둥",
+      "mbrisScientificName": "Inquisitor chocolatus",
+      "nibrScientificName": "Inquisitor chocolata",
+      "match": false
+    },
+    {
+      "koreanName": "방울벌레",
+      "mbrisScientificName": "Barentsia discreta",
+      "nibrScientificName": "Meloimorpha japonica japonica",
+      "match": false
+    },
+    {
+      "koreanName": "배꼽투명누렁꼬마고둥",
+      "mbrisScientificName": "Cingula matusimana",
+      "nibrScientificName": "Cingula matsusimana",
+      "match": false
+    },
+    {
+      "koreanName": "배리보회전꼬리섬모충",
+      "mbrisScientificName": "Cyclidium varibonnet",
+      "nibrScientificName": "Cyclidium​ varibonneti",
+      "match": false
+    },
+    {
+      "koreanName": "배불뚝낫벌레",
+      "mbrisScientificName": "Ergasilus ventriosus",
+      "nibrScientificName": "Ergasilus ventricosus",
+      "match": false
+    },
+    {
+      "koreanName": "배불뚝이옆줄갯고둥붙이",
+      "mbrisScientificName": "Seila japonica",
+      "nibrScientificName": "Paraseila japonica",
+      "match": false
+    },
+    {
+      "koreanName": "백새치",
+      "mbrisScientificName": "Istiompax indica",
+      "nibrScientificName": "Makaira indica",
+      "match": false
+    },
+    {
+      "koreanName": "버뮤다만두멍게",
+      "mbrisScientificName": "Aplidium bermudae",
+      "nibrScientificName": "Amaroucium bermudae",
+      "match": false
+    },
+    {
+      "koreanName": "버선조개",
+      "mbrisScientificName": "Mactrella striatula",
+      "nibrScientificName": "Mactrinula striatula",
+      "match": false
+    },
+    {
+      "koreanName": "버퀴스트모래해면",
+      "mbrisScientificName": "Psammocinia bergquistae",
+      "nibrScientificName": "Psammocinia bergquisti",
+      "match": false
+    },
+    {
+      "koreanName": "범굴착벌레",
+      "mbrisScientificName": "Peniculus fistula fistula",
+      "nibrScientificName": "Peniculus fistula",
+      "match": false
+    },
+    {
+      "koreanName": "벚꽃뱅어",
+      "mbrisScientificName": "Salanx prognathus",
+      "nibrScientificName": "Hemisalanx prognathus",
+      "match": false
+    },
+    {
+      "koreanName": "별만두멍게",
+      "mbrisScientificName": "Aplidium constellatum",
+      "nibrScientificName": "Amaroucium constellatum",
+      "match": false
+    },
+    {
+      "koreanName": "별우럭",
+      "mbrisScientificName": "Epinephelus longispinis",
+      "nibrScientificName": "Epinephelus fario",
+      "match": false
+    },
+    {
+      "koreanName": "별해면",
+      "mbrisScientificName": "Stelletta misakensis",
+      "nibrScientificName": "Stelletta misakiensis",
+      "match": false
+    },
+    {
+      "koreanName": "병어",
+      "mbrisScientificName": "Pampus punctatissimus",
+      "nibrScientificName": "Pampus argenteus",
+      "match": false
+    },
+    {
+      "koreanName": "병어코도둑노벌레",
+      "mbrisScientificName": "Megacolax insolitus",
+      "nibrScientificName": "Naricolax insolitus",
+      "match": false
+    },
+    {
+      "koreanName": "병정매끈장수노벌레",
+      "mbrisScientificName": "Lourinia armata",
+      "nibrScientificName": "Lourinia armata armata",
+      "match": false
+    },
+    {
+      "koreanName": "보구치",
+      "mbrisScientificName": "Pennahia argentata",
+      "nibrScientificName": "Argyrosomus argentatus",
+      "match": false
+    },
+    {
+      "koreanName": "보라문어",
+      "mbrisScientificName": "Tremoctopus gracilis",
+      "nibrScientificName": "Tremoctopus violaceus gracialis",
+      "match": false
+    },
+    {
+      "koreanName": "보라색우무털",
+      "mbrisScientificName": "Symphyocolax koreanus",
+      "nibrScientificName": "Symphyocolax koreana",
+      "match": false
+    },
+    {
+      "koreanName": "보름달물해파리",
+      "mbrisScientificName": "Aurelia coerulea",
+      "nibrScientificName": "Aurelia aurita",
+      "match": false
+    },
+    {
+      "koreanName": "보말고둥",
+      "mbrisScientificName": "Tegula rustica",
+      "nibrScientificName": "Omphalius rusticus",
+      "match": false
+    },
+    {
+      "koreanName": "보슈마나무돌산호",
+      "mbrisScientificName": "Dendrophyllia boschmai",
+      "nibrScientificName": "Dendrophyllia boschmai boschmai",
+      "match": false
+    },
+    {
+      "koreanName": "복어돌기턱벌레",
+      "mbrisScientificName": "Parabrachiella hugu",
+      "nibrScientificName": "Neobrachiella hugu",
+      "match": false
+    },
+    {
+      "koreanName": "볼록손참옆새우",
+      "mbrisScientificName": "Ampithoe valida valida",
+      "nibrScientificName": "Ampithoe valida",
+      "match": false
+    },
+    {
+      "koreanName": "부세",
+      "mbrisScientificName": "Larimichthys crocea",
+      "nibrScientificName": "Pseudosciaena crocea",
+      "match": false
+    },
+    {
+      "koreanName": "부시리",
+      "mbrisScientificName": "Seriola aureovittata",
+      "nibrScientificName": "Seriola lalandi",
+      "match": false
+    },
+    {
+      "koreanName": "부채돌산호",
+      "mbrisScientificName": "Flabellum (Flabellum) pavoninum",
+      "nibrScientificName": "Flabellum pavoninum",
+      "match": false
+    },
+    {
+      "koreanName": "부채뿔산호",
+      "mbrisScientificName": "Melithaea flabellifera flabellifera",
+      "nibrScientificName": "Melithaea japonica",
+      "match": false
+    },
+    {
+      "koreanName": "북방긴뿔반날개",
+      "mbrisScientificName": "Bledius (Hesperophilus) yezoensis",
+      "nibrScientificName": "Bledius (Bledius) yezoensis",
+      "match": false
+    },
+    {
+      "koreanName": "북방종개",
+      "mbrisScientificName": "Cobitis pacifica",
+      "nibrScientificName": "Iksookimia pacifica",
+      "match": false
+    },
+    {
+      "koreanName": "북방줄군부",
+      "mbrisScientificName": "Tripoplax albrechtii",
+      "nibrScientificName": "Trioplax albrechtii",
+      "match": false
+    },
+    {
+      "koreanName": "분홍북방대양조개",
+      "mbrisScientificName": "Macoma petalum",
+      "nibrScientificName": "Limecola petalum",
+      "match": false
+    },
+    {
+      "koreanName": "분홍이끼벌레",
+      "mbrisScientificName": "Akatopora tincta",
+      "nibrScientificName": "Antropora tincta",
+      "match": false
+    },
+    {
+      "koreanName": "불꽃갯민숭이",
+      "mbrisScientificName": "Ceratodoris hiroi",
+      "nibrScientificName": "Okenia hiroi",
+      "match": false
+    },
+    {
+      "koreanName": "불룩배민챙이고둥",
+      "mbrisScientificName": "Vellicolla constricta",
+      "nibrScientificName": "Limulatys constrictus",
+      "match": false
+    },
+    {
+      "koreanName": "붉돔",
+      "mbrisScientificName": "Evynnis tumifrons",
+      "nibrScientificName": "Evynnis japonica",
+      "match": false
+    },
+    {
+      "koreanName": "붉은넓적얼굴갯지렁이",
+      "mbrisScientificName": "Scolelepis (Scolelepis) daphoinos",
+      "nibrScientificName": "Scolelepis daphoinos",
+      "match": false
+    },
+    {
+      "koreanName": "붉은마수감펭",
+      "mbrisScientificName": "Lythrichthys longimanus",
+      "nibrScientificName": "Setarches longimanus",
+      "match": false
+    },
+    {
+      "koreanName": "붉은바다표고",
+      "mbrisScientificName": "Agissea harveyana",
+      "nibrScientificName": "Peyssonnelia conchicola",
+      "match": false
+    },
+    {
+      "koreanName": "붉은발슴새",
+      "mbrisScientificName": "Puffinus carneipes",
+      "nibrScientificName": "Ardenna carneipes",
+      "match": false
+    },
+    {
+      "koreanName": "붉은부리갈매기",
+      "mbrisScientificName": "Larus ridibundus",
+      "nibrScientificName": "Chroicocephalus ridibundus",
+      "match": false
+    },
+    {
+      "koreanName": "붉은부리큰제비갈매기",
+      "mbrisScientificName": "Sterna caspia",
+      "nibrScientificName": "Hydroprogne caspia",
+      "match": false
+    },
+    {
+      "koreanName": "붉은쌍열충",
+      "mbrisScientificName": "Diaxonella pseudorubra",
+      "nibrScientificName": "Diaxonella pseudorubra pseudorubra",
+      "match": false
+    },
+    {
+      "koreanName": "붉은작은노벌레",
+      "mbrisScientificName": "Acartia (Odontacartia) erythraea erythraea",
+      "nibrScientificName": "Acartia erythraea",
+      "match": false
+    },
+    {
+      "koreanName": "붉은점가리비",
+      "mbrisScientificName": "Mimachlamys cloacata",
+      "nibrScientificName": "Chlamys asperulata",
+      "match": false
+    },
+    {
+      "koreanName": "비단배꼽고둥",
+      "mbrisScientificName": "Sericominolia stearnsii",
+      "nibrScientificName": "Ethminolia stearnsii",
+      "match": false
+    },
+    {
+      "koreanName": "비단풀",
+      "mbrisScientificName": "Campylaephora kondoi",
+      "nibrScientificName": "Ceramium kondoi",
+      "match": false
+    },
+    {
+      "koreanName": "비대칭부푼긴노벌레",
+      "mbrisScientificName": "Tortanus (Eutortanus) vermiculus",
+      "nibrScientificName": "Tortanus vermiculus",
+      "match": false
+    },
+    {
+      "koreanName": "비로드국자조개",
+      "mbrisScientificName": "Soyomya Kurohijii",
+      "nibrScientificName": "Soyomya kurohijii",
+      "match": false
+    },
+    {
+      "koreanName": "비로드긴꼬리담치",
+      "mbrisScientificName": "Adula californiensis",
+      "nibrScientificName": "Adula cariforniensis",
+      "match": false
+    },
+    {
+      "koreanName": "빗줄혹단풍고둥",
+      "mbrisScientificName": "Leptadrillia cinereopellis",
+      "nibrScientificName": "Inquisitor cinereopelis",
+      "match": false
+    },
+    {
+      "koreanName": "빛단풍돌산호",
+      "mbrisScientificName": "Montipora trabeculata",
+      "nibrScientificName": "Montipora efflorescens",
+      "match": false
+    },
+    {
+      "koreanName": "빨간애기불가사리",
+      "mbrisScientificName": "Henricia sanguinolenta",
+      "nibrScientificName": "Henricia saguinolenta",
+      "match": false
+    },
+    {
+      "koreanName": "빨강오징어",
+      "mbrisScientificName": "Ommastrephes bartramii",
+      "nibrScientificName": "Ommastrephes bartrami",
+      "match": false
+    },
+    {
+      "koreanName": "빨강울타리고둥",
+      "mbrisScientificName": "Clanculus gemmulifer",
+      "nibrScientificName": "Clanculus gemmulifer gemmulifer",
+      "match": false
+    },
+    {
+      "koreanName": "빨갱이",
+      "mbrisScientificName": "Paratrypauchen microcephalus",
+      "nibrScientificName": "Ctenotrypauchen microcephalus",
+      "match": false
+    },
+    {
+      "koreanName": "뾰족꽁무니조개윤충",
+      "mbrisScientificName": "Colurella adriatica",
+      "nibrScientificName": "Colurella adriatica adriatica",
+      "match": false
+    },
+    {
+      "koreanName": "뾰족니턱뱀거미불가사리",
+      "mbrisScientificName": "Amphiura (Amphiura) digitula",
+      "nibrScientificName": "Amphiura digitula",
+      "match": false
+    },
+    {
+      "koreanName": "뾰족말발조개",
+      "mbrisScientificName": "Thyasira kawamurai",
+      "nibrScientificName": "Parathyasira kawamurai",
+      "match": false
+    },
+    {
+      "koreanName": "뾰족탑대추귀고둥",
+      "mbrisScientificName": "Melampus taeniolatus",
+      "nibrScientificName": "Melampus taeniolus",
+      "match": false
+    },
+    {
+      "koreanName": "뿔가시거미불가사리",
+      "mbrisScientificName": "Amphioplus (Amphioplus) ancistrotus",
+      "nibrScientificName": "Amphioplus ancistrotus",
+      "match": false
+    },
+    {
+      "koreanName": "뿔럭지삿갓조개",
+      "mbrisScientificName": "Tugalina gigas",
+      "nibrScientificName": "Scelidotoma gigas",
+      "match": false
+    },
+    {
+      "koreanName": "뿔말",
+      "mbrisScientificName": "Zannichellia palustris subsp. pedicellata",
+      "nibrScientificName": "Zannichellia palustris",
+      "match": false
+    },
+    {
+      "koreanName": "뿔물맞이게",
+      "mbrisScientificName": "Scyra ferox",
+      "nibrScientificName": "Scyra quadridens",
+      "match": false
+    },
+    {
+      "koreanName": "뿔이삭풀",
+      "mbrisScientificName": "Parapholis incurva",
+      "nibrScientificName": "Parapholis incurve",
+      "match": false
+    },
+    {
+      "koreanName": "뿔줄노벌레",
+      "mbrisScientificName": "Rhincalanus cornutus cornutus",
+      "nibrScientificName": "Rhincalanus cornatus",
+      "match": false
+    },
+    {
+      "koreanName": "사각톱니부채돌산호",
+      "mbrisScientificName": "Flabellum (Ulocyathus) deludens",
+      "nibrScientificName": "Flabellum deludens",
+      "match": false
+    },
+    {
+      "koreanName": "사도먹갈치",
+      "mbrisScientificName": "Petroschmidtia teraoi",
+      "nibrScientificName": "Lycodes sadoensis",
+      "match": false
+    },
+    {
+      "koreanName": "사루기",
+      "mbrisScientificName": "Thymallus yaluensis",
+      "nibrScientificName": "Thymallus arcticus yaluensis",
+      "match": false
+    },
+    {
+      "koreanName": "사메아대추멍게",
+      "mbrisScientificName": "Ascidia samea",
+      "nibrScientificName": "Ascidia sydneiensis samea",
+      "match": false
+    },
+    {
+      "koreanName": "산갈치",
+      "mbrisScientificName": "Regalecus russellii",
+      "nibrScientificName": "Regalecus russelii",
+      "match": false
+    },
+    {
+      "koreanName": "산골조개",
+      "mbrisScientificName": "Euglesa coreana",
+      "nibrScientificName": "Pisidium coreanum",
+      "match": false
+    },
+    {
+      "koreanName": "산조풀",
+      "mbrisScientificName": "Calamagrostis epigejos",
+      "nibrScientificName": "Calamagrostis epigeios",
+      "match": false
+    },
+    {
+      "koreanName": "산천어/송어",
+      "mbrisScientificName": "Oncorhynchus masou",
+      "nibrScientificName": "Oncorhynchus masou masou",
+      "match": false
+    },
+    {
+      "koreanName": "산팥알고둥",
+      "mbrisScientificName": "Gigahomalopoma sangarense",
+      "nibrScientificName": "Homalopoma sangarense",
+      "match": false
+    },
+    {
+      "koreanName": "살자리돔",
+      "mbrisScientificName": "Plectroglyphidodon altus",
+      "nibrScientificName": "Stegastes altus",
+      "match": false
+    },
+    {
+      "koreanName": "삼각산골조개",
+      "mbrisScientificName": "Sphaerium lacustre",
+      "nibrScientificName": "Musculium lacustre",
+      "match": false
+    },
+    {
+      "koreanName": "상어껍질별벌레",
+      "mbrisScientificName": "Phascolosoma (Phascolosoma) scolops",
+      "nibrScientificName": "Phascolosoma scolops",
+      "match": false
+    },
+    {
+      "koreanName": "상어지옥",
+      "mbrisScientificName": "Echthrogaleus coleoptratus",
+      "nibrScientificName": "Ecthrogaleus coleoptratus",
+      "match": false
+    },
+    {
+      "koreanName": "색시조개",
+      "mbrisScientificName": "Melliteryx puncticulata",
+      "nibrScientificName": "Melliteryx pucticulata",
+      "match": false
+    },
+    {
+      "koreanName": "색줄멸",
+      "mbrisScientificName": "Doboatherina valenciennei",
+      "nibrScientificName": "Hypoatherina valenciennei",
+      "match": false
+    },
+    {
+      "koreanName": "섬기린초",
+      "mbrisScientificName": "Phedimus takesimensis",
+      "nibrScientificName": "Sedum takesimense",
+      "match": false
+    },
+    {
+      "koreanName": "세갈래꼬리투구옆새우",
+      "mbrisScientificName": "Synopia (Telsosynopia) trifidilla",
+      "nibrScientificName": "Synopia trifidilla",
+      "match": false
+    },
+    {
+      "koreanName": "세동가리돔",
+      "mbrisScientificName": "Roa modesta",
+      "nibrScientificName": "Chaetodon modestus",
+      "match": false
+    },
+    {
+      "koreanName": "세로줄뿔조개",
+      "mbrisScientificName": "Striodentalium tosaense",
+      "nibrScientificName": "Antalis tosaensis",
+      "match": false
+    },
+    {
+      "koreanName": "세로턱벌레",
+      "mbrisScientificName": "Praeclavella parva",
+      "nibrScientificName": "Clavella parva",
+      "match": false
+    },
+    {
+      "koreanName": "세마디날개노벌레",
+      "mbrisScientificName": "Sewellopontius trimerus",
+      "nibrScientificName": "Pteropontius trimerus",
+      "match": false
+    },
+    {
+      "koreanName": "세모손해조숨이옆새우",
+      "mbrisScientificName": "Protohyale (Boreohyale) triangulata",
+      "nibrScientificName": "Protohyale triangulata",
+      "match": false
+    },
+    {
+      "koreanName": "세방가시이끼벌레",
+      "mbrisScientificName": "Tricellaria inopinata",
+      "nibrScientificName": "Tricellaria occidentalis",
+      "match": false
+    },
+    {
+      "koreanName": "세잎부푼긴노벌레",
+      "mbrisScientificName": "Tortanus (Eutortanus) dextrilobatus",
+      "nibrScientificName": "Tortanus dextrilobatus",
+      "match": false
+    },
+    {
+      "koreanName": "세줄얼게비늘",
+      "mbrisScientificName": "Ostorhinchus doederleini",
+      "nibrScientificName": "Apogon doederleini",
+      "match": false
+    },
+    {
+      "koreanName": "세줄회오리고둥",
+      "mbrisScientificName": "Pseudocingulina triarata",
+      "nibrScientificName": "Paracingulina triarata",
+      "match": false
+    },
+    {
+      "koreanName": "센옆젓꼭지노벌레",
+      "mbrisScientificName": "Pleuromamma robusta robusta",
+      "nibrScientificName": "Pleuromamma robusta",
+      "match": false
+    },
+    {
+      "koreanName": "센털긴배검물벼룩",
+      "mbrisScientificName": "Oithona setigera setigera",
+      "nibrScientificName": "Oithona setigera",
+      "match": false
+    },
+    {
+      "koreanName": "소라",
+      "mbrisScientificName": "Turbo sazae ",
+      "nibrScientificName": "Turbo cornutus",
+      "match": false
+    },
+    {
+      "koreanName": "솔머리긴민물긴노벌레",
+      "mbrisScientificName": "Pseudodiaptomus inopinus inopinus",
+      "nibrScientificName": "Pseudodiaptomus inopinus",
+      "match": false
+    },
+    {
+      "koreanName": "솜털별난가시갯지렁이",
+      "mbrisScientificName": "Aricidea (Acmira) assimilis",
+      "nibrScientificName": "Aricidea assimilis",
+      "match": false
+    },
+    {
+      "koreanName": "송곳고둥",
+      "mbrisScientificName": "Duplicaria spectabilis",
+      "nibrScientificName": "Terebra spectabilis",
+      "match": false
+    },
+    {
+      "koreanName": "송곳부리도요",
+      "mbrisScientificName": "Limicola falcinellus",
+      "nibrScientificName": "Calidris falcinellus",
+      "match": false
+    },
+    {
+      "koreanName": "송곳횟대",
+      "mbrisScientificName": "Taurocottus bergii",
+      "nibrScientificName": "Taurocottus bergi",
+      "match": false
+    },
+    {
+      "koreanName": "쇄개량조개",
+      "mbrisScientificName": "Raeta pulchella",
+      "nibrScientificName": "Raetella pulchella",
+      "match": false
+    },
+    {
+      "koreanName": "쇄팥알고둥",
+      "mbrisScientificName": "Neocollonia pilula",
+      "nibrScientificName": "Bothropoma pilula",
+      "match": false
+    },
+    {
+      "koreanName": "쇠뜸부기",
+      "mbrisScientificName": "Porzana pusilla",
+      "nibrScientificName": "Zapornia pusilla",
+      "match": false
+    },
+    {
+      "koreanName": "쇠뜸부기사촌",
+      "mbrisScientificName": "Porzana fusca",
+      "nibrScientificName": "Zapornia fusca",
+      "match": false
+    },
+    {
+      "koreanName": "쇠보리",
+      "mbrisScientificName": "Ischaemum aristatum L. var. glaucum",
+      "nibrScientificName": "Ischaemum aristatum var. glaucum",
+      "match": false
+    },
+    {
+      "koreanName": "쇠부리슴새",
+      "mbrisScientificName": "Puffinus tenuirostris",
+      "nibrScientificName": "Ardenna tenuirostris",
+      "match": false
+    },
+    {
+      "koreanName": "쇠재두루미",
+      "mbrisScientificName": "Anthropoides virgo",
+      "nibrScientificName": "Grus virgo",
+      "match": false
+    },
+    {
+      "koreanName": "쇠제비갈매기",
+      "mbrisScientificName": "Sterna albifrons",
+      "nibrScientificName": "Sternula albifrons",
+      "match": false
+    },
+    {
+      "koreanName": "순수대롱씨벌레",
+      "mbrisScientificName": "Porrecia parthenoda",
+      "nibrScientificName": "Parthenoecia parthenoda",
+      "match": false
+    },
+    {
+      "koreanName": "순양거미불가사리",
+      "mbrisScientificName": "Amphioplus (Lymanella) japonicus",
+      "nibrScientificName": "Amphioplus japonicus",
+      "match": false
+    },
+    {
+      "koreanName": "슈렌크군부",
+      "mbrisScientificName": "Mopalia schrencki",
+      "nibrScientificName": "Mopalia schrenck",
+      "match": false
+    },
+    {
+      "koreanName": "스튜어작은노벌레",
+      "mbrisScientificName": "Acartia (Acanthacartia) steueri",
+      "nibrScientificName": "Acartia steueri",
+      "match": false
+    },
+    {
+      "koreanName": "시베리아흰두루미",
+      "mbrisScientificName": "Grus leucogeranus",
+      "nibrScientificName": "Leucogeranus leucogeranus",
+      "match": false
+    },
+    {
+      "koreanName": "신지작은노벌레",
+      "mbrisScientificName": "Acartia (Acanthacartia) sinjiensis",
+      "nibrScientificName": "Acartia sinjiensis",
+      "match": false
+    },
+    {
+      "koreanName": "실망둑",
+      "mbrisScientificName": "Myersina filifer",
+      "nibrScientificName": "Cryptocentrus filifer",
+      "match": false
+    },
+    {
+      "koreanName": "실산호",
+      "mbrisScientificName": "Euplexaura mitsukurii",
+      "nibrScientificName": "Euplexaura mitsukuri",
+      "match": false
+    },
+    {
+      "koreanName": "실양태",
+      "mbrisScientificName": "Repomucenus valenciennei",
+      "nibrScientificName": "Callionymus valenciennei",
+      "match": false
+    },
+    {
+      "koreanName": "실참갯지렁이",
+      "mbrisScientificName": "Tylorrhynchus heterochetus",
+      "nibrScientificName": "Tylorrhynchus heterochaetus",
+      "match": false
+    },
+    {
+      "koreanName": "십자긴수지맨드라미",
+      "mbrisScientificName": "Dendronephthya decussatospinosa",
+      "nibrScientificName": "Dendronephthya decussatospinota",
+      "match": false
+    },
+    {
+      "koreanName": "십자무늬민꽃게",
+      "mbrisScientificName": "Charybdis (Charybdis) feriata",
+      "nibrScientificName": "Charybdis feriata",
+      "match": false
+    },
+    {
+      "koreanName": "싸리버섯갯지렁이",
+      "mbrisScientificName": "Owenia fusiformis",
+      "nibrScientificName": "Owenia gomsoni",
+      "match": false
+    },
+    {
+      "koreanName": "쌍가르마꽃잎조개",
+      "mbrisScientificName": "Divalucina soyoae",
+      "nibrScientificName": "Divaricella soyoae",
+      "match": false
+    },
+    {
+      "koreanName": "쌍가시육각복",
+      "mbrisScientificName": "Tetrosomus concatenatus",
+      "nibrScientificName": "Ostracion concatenatus",
+      "match": false
+    },
+    {
+      "koreanName": "쌍동가리",
+      "mbrisScientificName": "Parapercis sexfasciata",
+      "nibrScientificName": "Parapercis sexfasciatus",
+      "match": false
+    },
+    {
+      "koreanName": "쌍창땅지네",
+      "mbrisScientificName": "Pachymerium ferrugineum",
+      "nibrScientificName": "Pachymerinum ferrugineum",
+      "match": false
+    },
+    {
+      "koreanName": "쏠종개",
+      "mbrisScientificName": "Plotosus japonicus",
+      "nibrScientificName": "Plotosus lineatus",
+      "match": false
+    },
+    {
+      "koreanName": "쑤가루몸갯지렁이",
+      "mbrisScientificName": "Imajimaea tsugara",
+      "nibrScientificName": "Imajimaea tsugarus",
+      "match": false
+    },
+    {
+      "koreanName": "아기삼각조개",
+      "mbrisScientificName": "Latona semisulcata semigranosa",
+      "nibrScientificName": "Donax semigranosus",
+      "match": false
+    },
+    {
+      "koreanName": "아기팔거미불가사리",
+      "mbrisScientificName": "Amphiura (Ophiopeltis) aestuarii",
+      "nibrScientificName": "Amphiura aestuarii",
+      "match": false
+    },
+    {
+      "koreanName": "아메리카홍머리오리",
+      "mbrisScientificName": "Anas americana",
+      "nibrScientificName": "Mareca americana",
+      "match": false
+    },
+    {
+      "koreanName": "아비씨긴바늘산호",
+      "mbrisScientificName": "Melithaea modesta abyssicola",
+      "nibrScientificName": "Melithaea modesta",
+      "match": false
+    },
+    {
+      "koreanName": "아시아고깔갯지렁이",
+      "mbrisScientificName": "Phylo felix asiatica",
+      "nibrScientificName": "Phylo felix asiaticus",
+      "match": false
+    },
+    {
+      "koreanName": "아프리카깃히드라",
+      "mbrisScientificName": "Antennella quadriaurita",
+      "nibrScientificName": "Antennella africana",
+      "match": false
+    },
+    {
+      "koreanName": "악어가죽팥알고둥",
+      "mbrisScientificName": "Squamahomalopoma granuliferum",
+      "nibrScientificName": "Homalopoma granuliferum",
+      "match": false
+    },
+    {
+      "koreanName": "악어굴",
+      "mbrisScientificName": "Dendostrea folium",
+      "nibrScientificName": "Dendostrea folia",
+      "match": false
+    },
+    {
+      "koreanName": "안경민꽃게",
+      "mbrisScientificName": "Charybdis (Charybdis) miles",
+      "nibrScientificName": "Charybdis miles",
+      "match": false
+    },
+    {
+      "koreanName": "알락오리",
+      "mbrisScientificName": "Anas strepera",
+      "nibrScientificName": "Mareca strepera",
+      "match": false
+    },
+    {
+      "koreanName": "알락우럭",
+      "mbrisScientificName": "Epinephelus quoyanus",
+      "nibrScientificName": "Epinephelus megachir",
+      "match": false
+    },
+    {
+      "koreanName": "알래스카비단가리비",
+      "mbrisScientificName": "Parvamussium alaskense",
+      "nibrScientificName": "Parvamussium alaskensis",
+      "match": false
+    },
+    {
+      "koreanName": "애기가시덤불",
+      "mbrisScientificName": "Caulacanthus okamurae",
+      "nibrScientificName": "Caulacanthus ustulatus",
+      "match": false
+    },
+    {
+      "koreanName": "애기갑오징어",
+      "mbrisScientificName": "Doratosepion kobiense",
+      "nibrScientificName": "Sepia kobiensis",
+      "match": false
+    },
+    {
+      "koreanName": "애기두드럭배말",
+      "mbrisScientificName": "Lottia kogamogai",
+      "nibrScientificName": "Patelloida pygmaea",
+      "match": false
+    },
+    {
+      "koreanName": "애기밤고둥",
+      "mbrisScientificName": "Tegula nigerrima",
+      "nibrScientificName": "Omphalius nigerrimus",
+      "match": false
+    },
+    {
+      "koreanName": "애기털다리게",
+      "mbrisScientificName": "Holthuija cognata",
+      "nibrScientificName": "Holthuija miersii",
+      "match": false
+    },
+    {
+      "koreanName": "야마지만두멍게",
+      "mbrisScientificName": "Aplidium yamazii",
+      "nibrScientificName": "Amaroucium yamazii",
+      "match": false
+    },
+    {
+      "koreanName": "얇은반달조개",
+      "mbrisScientificName": "Megayoldia japonica",
+      "nibrScientificName": "Portletia japonica",
+      "match": false
+    },
+    {
+      "koreanName": "얇은수랑",
+      "mbrisScientificName": "Buccinum nipponkaiense lymnaeforme",
+      "nibrScientificName": "Volutharpa ampullacea limnaeformis",
+      "match": false
+    },
+    {
+      "koreanName": "양가죽도박",
+      "mbrisScientificName": "Turnerella pennyi",
+      "nibrScientificName": "Turnerella mertensiana",
+      "match": false
+    },
+    {
+      "koreanName": "양편거미불가사리",
+      "mbrisScientificName": "Amphiodia cyclaspis",
+      "nibrScientificName": "Amphiodia cyclalspis",
+      "match": false
+    },
+    {
+      "koreanName": "어긋물린새꼬막",
+      "mbrisScientificName": "Anadara inaequivalvis",
+      "nibrScientificName": "Scapharca inaequivalvis",
+      "match": false
+    },
+    {
+      "koreanName": "어깨꼬마언청이고둥",
+      "mbrisScientificName": "Etrema royi",
+      "nibrScientificName": "Etremopa royi",
+      "match": false
+    },
+    {
+      "koreanName": "어렝놀래기",
+      "mbrisScientificName": "Pteragogus aurigarius",
+      "nibrScientificName": "Pteragogus flagellifer",
+      "match": false
+    },
+    {
+      "koreanName": "어리물맞이게",
+      "mbrisScientificName": "Scyra bidentata",
+      "nibrScientificName": "Pisoides bidentatus",
+      "match": false
+    },
+    {
+      "koreanName": "언청이삿갓조개",
+      "mbrisScientificName": "Emarginella incisura",
+      "nibrScientificName": "Emarginella incisula",
+      "match": false
+    },
+    {
+      "koreanName": "얼룩고둥",
+      "mbrisScientificName": "Cantharidus callichrous",
+      "nibrScientificName": "Cantharidus callichroa",
+      "match": false
+    },
+    {
+      "koreanName": "얼룩긴수지갯민숭이",
+      "mbrisScientificName": "Dendronotus robilliardi",
+      "nibrScientificName": "Dendronotus frondosus",
+      "match": false
+    },
+    {
+      "koreanName": "얼룩민꽃게",
+      "mbrisScientificName": "Charybdis (Charybdis) sagamiensis",
+      "nibrScientificName": "Charybdis sagamiensis",
+      "match": false
+    },
+    {
+      "koreanName": "얼룩방석고둥",
+      "mbrisScientificName": "Calliostoma crossleyae",
+      "nibrScientificName": "Tristichotrochus crossleyae",
+      "match": false
+    },
+    {
+      "koreanName": "얼비늘치",
+      "mbrisScientificName": "Dasyscopelus asper",
+      "nibrScientificName": "Myctophum asperum",
+      "match": false
+    },
+    {
+      "koreanName": "엄지도치",
+      "mbrisScientificName": "Eumicrotremus uenoi",
+      "nibrScientificName": "Lethotremus awae",
+      "match": false
+    },
+    {
+      "koreanName": "에드워드유령갯지렁이",
+      "mbrisScientificName": "Neoamphitrite edwardsii",
+      "nibrScientificName": "Neoamphitrite edwardsi",
+      "match": false
+    },
+    {
+      "koreanName": "에시솔츠심해컵해파리",
+      "mbrisScientificName": "Abylopsis eschscholtzii",
+      "nibrScientificName": "Abylopsis eschscholtzi",
+      "match": false
+    },
+    {
+      "koreanName": "에위니아제비갈매기",
+      "mbrisScientificName": "Sterna anaethetus",
+      "nibrScientificName": "Onychoprion anaethetus",
+      "match": false
+    },
+    {
+      "koreanName": "연녹색민챙이고둥",
+      "mbrisScientificName": "Vellicolla muscaria",
+      "nibrScientificName": "Limulatys muscarius",
+      "match": false
+    },
+    {
+      "koreanName": "연안거미불가사리",
+      "mbrisScientificName": "Amphiura (Fellaria) vadicola",
+      "nibrScientificName": "Amphiura vadicola",
+      "match": false
+    },
+    {
+      "koreanName": "연안화살벌레",
+      "mbrisScientificName": "Aidanosagitta crassa",
+      "nibrScientificName": "Aidanosagitta crassa crassa",
+      "match": false
+    },
+    {
+      "koreanName": "연어장님물이",
+      "mbrisScientificName": "Lepeophtheirus salmonis salmonis",
+      "nibrScientificName": "Lepeophtheirus salmonis",
+      "match": false
+    },
+    {
+      "koreanName": "열동가리돔",
+      "mbrisScientificName": "Jaydia lineata",
+      "nibrScientificName": "Apogon lineatus",
+      "match": false
+    },
+    {
+      "koreanName": "열쌍동가리",
+      "mbrisScientificName": "Parapercis multifasciata",
+      "nibrScientificName": "Parapercis multifasciatus",
+      "match": false
+    },
+    {
+      "koreanName": "엷은재첩",
+      "mbrisScientificName": "Corbicula (Corbiculina) papyracea",
+      "nibrScientificName": "Corbicula papyracea",
+      "match": false
+    },
+    {
+      "koreanName": "옆길게",
+      "mbrisScientificName": "Tritodynamia rathbuni",
+      "nibrScientificName": "Tritodynamia rathbunae",
+      "match": false
+    },
+    {
+      "koreanName": "옆줄민챙이고둥",
+      "mbrisScientificName": "Vellicolla okamotoi",
+      "nibrScientificName": "Limulatys okamotoi",
+      "match": false
+    },
+    {
+      "koreanName": "옆줄회오리고둥",
+      "mbrisScientificName": "Pseudocingulina terebra",
+      "nibrScientificName": "Paracingulina terebra",
+      "match": false
+    },
+    {
+      "koreanName": "예쁜이부푼긴노벌레",
+      "mbrisScientificName": "Tortanus (Eutortanus) komachi",
+      "nibrScientificName": "Tortanus komachi",
+      "match": false
+    },
+    {
+      "koreanName": "오각광삼",
+      "mbrisScientificName": "Eupentacta quinquesemita",
+      "nibrScientificName": "Eupentacta quiquesemita",
+      "match": false
+    },
+    {
+      "koreanName": "오모리작은노벌레",
+      "mbrisScientificName": "Acartia (Acartiura) omorii",
+      "nibrScientificName": "Acartia omorii",
+      "match": false
+    },
+    {
+      "koreanName": "오목손해조숨이옆새우",
+      "mbrisScientificName": "Protohyale (Boreohyale) kajiharai",
+      "nibrScientificName": "Protohyale kajiharai",
+      "match": false
+    },
+    {
+      "koreanName": "오세안새공멍게",
+      "mbrisScientificName": "Symplegma brakenhielmi",
+      "nibrScientificName": "Symplegma oceania",
+      "match": false
+    },
+    {
+      "koreanName": "오츠카작은노벌레",
+      "mbrisScientificName": "Acartia (Odontacartia) ohtsukai",
+      "nibrScientificName": "Acartia ohtsukai",
+      "match": false
+    },
+    {
+      "koreanName": "옥두놀래기",
+      "mbrisScientificName": "Iniistius dea",
+      "nibrScientificName": "Xyrichtys dea",
+      "match": false
+    },
+    {
+      "koreanName": "왓스긴코별난가시갯지렁이",
+      "mbrisScientificName": "Aricidea (Aricidea) wassi",
+      "nibrScientificName": "Aricidea wassi",
+      "match": false
+    },
+    {
+      "koreanName": "왕관불가사리",
+      "mbrisScientificName": "Coronaster volsellatus",
+      "nibrScientificName": "Coronaster volsellata",
+      "match": false
+    },
+    {
+      "koreanName": "왕좁쌀무늬고둥",
+      "mbrisScientificName": "Nassarius festivus",
+      "nibrScientificName": "Reticunassa festiva",
+      "match": false
+    },
+    {
+      "koreanName": "왕질경이",
+      "mbrisScientificName": "Plantago major L. var. japonica",
+      "nibrScientificName": "Plantago major",
+      "match": false
+    },
+    {
+      "koreanName": "왜미끈망둑",
+      "mbrisScientificName": "Inu saikaiensis",
+      "nibrScientificName": "Luciogobius saikaiensis",
+      "match": false
+    },
+    {
+      "koreanName": "왜풀망둑",
+      "mbrisScientificName": "Acanthogobius elongatus",
+      "nibrScientificName": "Acanthogobius elongata",
+      "match": false
+    },
+    {
+      "koreanName": "왜홍합",
+      "mbrisScientificName": "Vignadula atrata",
+      "nibrScientificName": "Xenostrobus atratus",
+      "match": false
+    },
+    {
+      "koreanName": "외발톱기생바다거미",
+      "mbrisScientificName": "Nymphon uniunguiculatum",
+      "nibrScientificName": "Nymphon uniunguiculataum",
+      "match": false
+    },
+    {
+      "koreanName": "외쪽거미줄",
+      "mbrisScientificName": "Herposiphonia sparsa",
+      "nibrScientificName": "Herposiphonia secunda",
+      "match": false
+    },
+    {
+      "koreanName": "용가자미",
+      "mbrisScientificName": "Cleisthenes pinetorum",
+      "nibrScientificName": "Hippoglossoides pinetorum",
+      "match": false
+    },
+    {
+      "koreanName": "용치놀래기",
+      "mbrisScientificName": "Parajulis poecilepterus",
+      "nibrScientificName": "Halichoeres poecilepterus",
+      "match": false
+    },
+    {
+      "koreanName": "우각바리",
+      "mbrisScientificName": "Plectranthias kelloggi",
+      "nibrScientificName": "Plectranthias kelloggi azumanus",
+      "match": false
+    },
+    {
+      "koreanName": "우릉성치",
+      "mbrisScientificName": "Eumicrotremus asperrimus",
+      "nibrScientificName": "Eumicrotremus birulai",
+      "match": false
+    },
+    {
+      "koreanName": "윌리아살파",
+      "mbrisScientificName": "Weelia cylindrica",
+      "nibrScientificName": "Iasis cylindrica",
+      "match": false
+    },
+    {
+      "koreanName": "유두돌기갑옷선충",
+      "mbrisScientificName": "Enoplus mammillatus",
+      "nibrScientificName": "Enoplus mammaillatus",
+      "match": false
+    },
+    {
+      "koreanName": "유리세줄회오리고둥",
+      "mbrisScientificName": "Pseudocingulina onzikuensis",
+      "nibrScientificName": "Paracingulina onzikuensis",
+      "match": false
+    },
+    {
+      "koreanName": "유사보라해면",
+      "mbrisScientificName": "Haliclona permollisimilis",
+      "nibrScientificName": "Haliclona permollismilis",
+      "match": false
+    },
+    {
+      "koreanName": "유사수려장수노벌레",
+      "mbrisScientificName": "Nitocra californica",
+      "nibrScientificName": "Nitocra affinis californicus",
+      "match": false
+    },
+    {
+      "koreanName": "유사태평양도약옆새우",
+      "mbrisScientificName": "Demaorchestia parapacifica",
+      "nibrScientificName": "Platorchestia parapacifica",
+      "match": false
+    },
+    {
+      "koreanName": "유전갱이",
+      "mbrisScientificName": "Turrum coeruleopinnatus",
+      "nibrScientificName": "Carangoides uii",
+      "match": false
+    },
+    {
+      "koreanName": "육손이별벌레",
+      "mbrisScientificName": "Themiste (Themiste) pyroides",
+      "nibrScientificName": "Themiste pyroides",
+      "match": false
+    },
+    {
+      "koreanName": "은밀복",
+      "mbrisScientificName": "Lagocephalus spadiceus",
+      "nibrScientificName": "Lagocephalus wheeleri",
+      "match": false
+    },
+    {
+      "koreanName": "의염통성게",
+      "mbrisScientificName": "Nacospatangus altus",
+      "nibrScientificName": "Nacospatangus alta",
+      "match": false
+    },
+    {
+      "koreanName": "이랑무늬고둥",
+      "mbrisScientificName": "Reticunassa hiradoensis",
+      "nibrScientificName": "Nassarius fratercula hiradoensis",
+      "match": false
+    },
+    {
+      "koreanName": "이부르침멍게",
+      "mbrisScientificName": "Boltenia iburi",
+      "nibrScientificName": "Boltenia echinata iburi",
+      "match": false
+    },
+    {
+      "koreanName": "이빨뿔조개",
+      "mbrisScientificName": "Siphonodentalium isaotakii",
+      "nibrScientificName": "Sphonodentalium isaotakii",
+      "match": false
+    },
+    {
+      "koreanName": "이쁜이삿갓조개",
+      "mbrisScientificName": "Montfortia pulchra",
+      "nibrScientificName": "Montfortula pulchra",
+      "match": false
+    },
+    {
+      "koreanName": "이예쁜이비늘갯지렁이",
+      "mbrisScientificName": "Lepidonotus (Lepidonotus) dentatus",
+      "nibrScientificName": "Lepidonotus dentatus",
+      "match": false
+    },
+    {
+      "koreanName": "인규비단풀",
+      "mbrisScientificName": "Pseudoceramium inkyui",
+      "nibrScientificName": "Ceramium inkyuii",
+      "match": false
+    },
+    {
+      "koreanName": "인도쩍",
+      "mbrisScientificName": "Roseolithon crispatum",
+      "nibrScientificName": "Lithothamnion crispatum",
+      "match": false
+    },
+    {
+      "koreanName": "입술무늬갑오징어",
+      "mbrisScientificName": "Acanthosepion lycidas",
+      "nibrScientificName": "Sepia lycidas",
+      "match": false
+    },
+    {
+      "koreanName": "자루마디선충",
+      "mbrisScientificName": "Desmoscolex (Desmolorenzenia) pedunculus",
+      "nibrScientificName": "Desmoscolex pedunculus",
+      "match": false
+    },
+    {
+      "koreanName": "자패",
+      "mbrisScientificName": "Hiatula boeddinghausi",
+      "nibrScientificName": "Soletellina boeddinghausi",
+      "match": false
+    },
+    {
+      "koreanName": "작은가시뿔고둥",
+      "mbrisScientificName": "Murexsul interserratus",
+      "nibrScientificName": "Muricopsis interserrata",
+      "match": false
+    },
+    {
+      "koreanName": "작은검은갯지렁이",
+      "mbrisScientificName": "Arenicola brasiliensis",
+      "nibrScientificName": "Arenicola brasilliensis",
+      "match": false
+    },
+    {
+      "koreanName": "작은곤쟁이",
+      "mbrisScientificName": "Anisomysis (Paranisomysis) ijimai",
+      "nibrScientificName": "Anisomysis ijimai",
+      "match": false
+    },
+    {
+      "koreanName": "작은곰보옆올챙이새우",
+      "mbrisScientificName": "Cumella (Cumella) rigida",
+      "nibrScientificName": "Cumella rigida",
+      "match": false
+    },
+    {
+      "koreanName": "작은괴도라치",
+      "mbrisScientificName": "Chirolophis saitonis",
+      "nibrScientificName": "Chirolophis saitone",
+      "match": false
+    },
+    {
+      "koreanName": "작은꽃부채게",
+      "mbrisScientificName": "Microcassiope orientalis",
+      "nibrScientificName": "Macromedaeus orientalis",
+      "match": false
+    },
+    {
+      "koreanName": "작은나무무늬히드라",
+      "mbrisScientificName": "Hydrodendron caciniformis",
+      "nibrScientificName": "Hydrodendron mirabile",
+      "match": false
+    },
+    {
+      "koreanName": "작은대양조개",
+      "mbrisScientificName": "Semelangulus tokubeii",
+      "nibrScientificName": "Semelangulus tokubei",
+      "match": false
+    },
+    {
+      "koreanName": "작은대칭이",
+      "mbrisScientificName": "Buldowskia flavotincta",
+      "nibrScientificName": "Buldowskia falvotincta",
+      "match": false
+    },
+    {
+      "koreanName": "작은모래톱물땡땡이",
+      "mbrisScientificName": "Cercyon (Cercyon) algarum",
+      "nibrScientificName": "Cercyon algarum",
+      "match": false
+    },
+    {
+      "koreanName": "작은물레고둥",
+      "mbrisScientificName": "Buccinum striatissimum senshumaruae",
+      "nibrScientificName": "Buccinum senshumaruae",
+      "match": false
+    },
+    {
+      "koreanName": "작은배꼽고둥",
+      "mbrisScientificName": "Haloceras japonicum",
+      "nibrScientificName": "Haloceras japonica",
+      "match": false
+    },
+    {
+      "koreanName": "작은뿔럭지삿갓조개",
+      "mbrisScientificName": "Tugalina vadososinuata",
+      "nibrScientificName": "Scelidotoma vadososinuata",
+      "match": false
+    },
+    {
+      "koreanName": "작은사슴갯지렁이",
+      "mbrisScientificName": "Ampharete finmarchica",
+      "nibrScientificName": "Ampharete arctica",
+      "match": false
+    },
+    {
+      "koreanName": "작은새붉은실",
+      "mbrisScientificName": "Melanothamnus simplex",
+      "nibrScientificName": "Neosiphonia simplex",
+      "match": false
+    },
+    {
+      "koreanName": "작은팽이돌산호",
+      "mbrisScientificName": "Balanophyllia (Balanophyllia) cumingii",
+      "nibrScientificName": "Balanophyllia cumingii",
+      "match": false
+    },
+    {
+      "koreanName": "작은흰바탕무늬조개",
+      "mbrisScientificName": "Aspalima crenata",
+      "nibrScientificName": "Limopsis crenata",
+      "match": false
+    },
+    {
+      "koreanName": "잔가시지붕거미불가사리",
+      "mbrisScientificName": "Amphiophiura sculpta",
+      "nibrScientificName": "Stegophiura sculpta",
+      "match": false
+    },
+    {
+      "koreanName": "잔가시투성참올챙이새우",
+      "mbrisScientificName": "Bodotria (Bodotria) paraspinifera",
+      "nibrScientificName": "Bodotria paraspinifera",
+      "match": false
+    },
+    {
+      "koreanName": "잔가지비단풀",
+      "mbrisScientificName": "Ceramothamnion pacificum",
+      "nibrScientificName": "Ceramium pacificum",
+      "match": false
+    },
+    {
+      "koreanName": "잔고리긴깨고둥붙이",
+      "mbrisScientificName": "Pseudonoba yendoi",
+      "nibrScientificName": "Iravadia yendoi",
+      "match": false
+    },
+    {
+      "koreanName": "잔무늬얼룩고둥",
+      "mbrisScientificName": "Iwakawatrochus urbanus",
+      "nibrScientificName": "Cantharidus urbanus",
+      "match": false
+    },
+    {
+      "koreanName": "잔주름갈색띠회오리고둥",
+      "mbrisScientificName": "Bacteridium macilentum",
+      "nibrScientificName": "Ebala striatula",
+      "match": false
+    },
+    {
+      "koreanName": "잔줄고기",
+      "mbrisScientificName": "Brachyopsis segaliensis",
+      "nibrScientificName": "Brachyopsis rostratus",
+      "match": false
+    },
+    {
+      "koreanName": "잔줄무늬무새흰삿갓조개",
+      "mbrisScientificName": "Lepeta kuragiensis",
+      "nibrScientificName": "Cryptobranchia kuragiensis",
+      "match": false
+    },
+    {
+      "koreanName": "장갱이",
+      "mbrisScientificName": "Dinogunellus grigorjewi",
+      "nibrScientificName": "Stichaeus grigorjewi",
+      "match": false
+    },
+    {
+      "koreanName": "장다리나물",
+      "mbrisScientificName": "Corispermum puberulum Iljin var. lissocarpum",
+      "nibrScientificName": "Corispermum puberulum var. lissocarpum",
+      "match": false
+    },
+    {
+      "koreanName": "장미굴",
+      "mbrisScientificName": "Dendostrea rosacea",
+      "nibrScientificName": "Pretostrea rosacea",
+      "match": false
+    },
+    {
+      "koreanName": "장미수풀산호",
+      "mbrisScientificName": "Villogorgia alternans",
+      "nibrScientificName": "Villogorgia alterans",
+      "match": false
+    },
+    {
+      "koreanName": "장미옥두놀래기",
+      "mbrisScientificName": "Iniistius verrens",
+      "nibrScientificName": "Xyrichtys verrens",
+      "match": false
+    },
+    {
+      "koreanName": "장승가시돌잎",
+      "mbrisScientificName": "Porolithon craspedium",
+      "nibrScientificName": "Hydrolithon craspedium",
+      "match": false
+    },
+    {
+      "koreanName": "장식도롱이갯민숭이",
+      "mbrisScientificName": "Tenellia ornata",
+      "nibrScientificName": "Trinchesia ornata",
+      "match": false
+    },
+    {
+      "koreanName": "재갈매기",
+      "mbrisScientificName": "Larus argentatus",
+      "nibrScientificName": "Larus vegae",
+      "match": false
+    },
+    {
+      "koreanName": "재석굴",
+      "mbrisScientificName": "Saccostrea cuccullata",
+      "nibrScientificName": "Saccostrea cucullata",
+      "match": false
+    },
+    {
+      "koreanName": "재첩",
+      "mbrisScientificName": "Corbicula (Corbiculina) fluminea",
+      "nibrScientificName": "Corbicula fluminea",
+      "match": false
+    },
+    {
+      "koreanName": "전력날치",
+      "mbrisScientificName": "Cheilopogon doederleinii",
+      "nibrScientificName": "Cheilopogon heterurus",
+      "match": false
+    },
+    {
+      "koreanName": "점가자미",
+      "mbrisScientificName": "Pseudopleuronectes schrenki",
+      "nibrScientificName": "Pleuronectes schrenki",
+      "match": false
+    },
+    {
+      "koreanName": "점동갈돔",
+      "mbrisScientificName": "Ostorhinchus notatus",
+      "nibrScientificName": "Apogon notatus",
+      "match": false
+    },
+    {
+      "koreanName": "점줄구슬우렁이",
+      "mbrisScientificName": "Natica alapapilionis",
+      "nibrScientificName": "Naticarius alapapilionsis",
+      "match": false
+    },
+    {
+      "koreanName": "점차관골뱅이",
+      "mbrisScientificName": "Japonactaeon nipponensis",
+      "nibrScientificName": "Japanacteon nipponensis",
+      "match": false
+    },
+    {
+      "koreanName": "점촉수",
+      "mbrisScientificName": "Parupeneus heptacantha",
+      "nibrScientificName": "Parupeneus heptacanthus",
+      "match": false
+    },
+    {
+      "koreanName": "점퉁돔",
+      "mbrisScientificName": "Lutjanus russellii",
+      "nibrScientificName": "Lutjanus russelli",
+      "match": false
+    },
+    {
+      "koreanName": "점해삼",
+      "mbrisScientificName": "Holothuria (Lessonothuria) pardalis",
+      "nibrScientificName": "Holothuria pardalis",
+      "match": false
+    },
+    {
+      "koreanName": "정어리",
+      "mbrisScientificName": "Sardinops sagax",
+      "nibrScientificName": "Sardinops melanostictus",
+      "match": false
+    },
+    {
+      "koreanName": "정향돌산호",
+      "mbrisScientificName": "Caryophyllia (Caryophyllia) japonica",
+      "nibrScientificName": "Caryophyllia japonica",
+      "match": false
+    },
+    {
+      "koreanName": "제주나사고둥",
+      "mbrisScientificName": "Turritella saishuensis",
+      "nibrScientificName": "Turritella saishiuensis",
+      "match": false
+    },
+    {
+      "koreanName": "제주모치망둑",
+      "mbrisScientificName": "Mugilogobius notospilus",
+      "nibrScientificName": "Mugilogobius fontinalis",
+      "match": false
+    },
+    {
+      "koreanName": "제주예소옆새우",
+      "mbrisScientificName": "Jesogammarus (Jesogammarus) hinumensis",
+      "nibrScientificName": "Jesogammarus hinumensis",
+      "match": false
+    },
+    {
+      "koreanName": "제주우뭇가사리",
+      "mbrisScientificName": "Gelidium jejuense",
+      "nibrScientificName": "Gelidium jejuensis",
+      "match": false
+    },
+    {
+      "koreanName": "제주조무래기따개비",
+      "mbrisScientificName": "Hexechamaesipho pilsbryi",
+      "nibrScientificName": "Euraphia pilsbryi",
+      "match": false
+    },
+    {
+      "koreanName": "제주참올챙이새우",
+      "mbrisScientificName": "Bodotria (Bodotria) jejuensis",
+      "nibrScientificName": "Bodotria jejuensis",
+      "match": false
+    },
+    {
+      "koreanName": "조개삿갓",
+      "mbrisScientificName": "Lepas (Anatifa) anserifera",
+      "nibrScientificName": "Lepas anserifera",
+      "match": false
+    },
+    {
+      "koreanName": "족자염주발갯지렁이",
+      "mbrisScientificName": "Typosyllis aciculata orientalis",
+      "nibrScientificName": "Syllis aciculata orientalis",
+      "match": false
+    },
+    {
+      "koreanName": "족집게부푼긴노벌레",
+      "mbrisScientificName": "Tortanus (Tortanus) forcipatus",
+      "nibrScientificName": "Tortanus forcipatus",
+      "match": false
+    },
+    {
+      "koreanName": "좁쌀거북고둥",
+      "mbrisScientificName": "Telodiacria quadridentata",
+      "nibrScientificName": "Diacria quadridentata",
+      "match": false
+    },
+    {
+      "koreanName": "좁은개가리비",
+      "mbrisScientificName": "Ctenoides annulatus",
+      "nibrScientificName": "Ctenoides annulata",
+      "match": false
+    },
+    {
+      "koreanName": "좁은해홍나물",
+      "mbrisScientificName": "Suaeda salsa",
+      "nibrScientificName": "Suaeda heteroptera",
+      "match": false
+    },
+    {
+      "koreanName": "종개",
+      "mbrisScientificName": "Barbatula toni",
+      "nibrScientificName": "Orthrias toni",
+      "match": false
+    },
+    {
+      "koreanName": "종다리조개",
+      "mbrisScientificName": "Modiolus traillii",
+      "nibrScientificName": "Modiolus trailli",
+      "match": false
+    },
+    {
+      "koreanName": "주둥이분홍멍게",
+      "mbrisScientificName": "Herdmania japonica",
+      "nibrScientificName": "Herdmania momus siphonalis",
+      "match": false
+    },
+    {
+      "koreanName": "주름공조개",
+      "mbrisScientificName": "Pegophysema bialata",
+      "nibrScientificName": "Anodontia stearnsiana",
+      "match": false
+    },
+    {
+      "koreanName": "주름만두멍게",
+      "mbrisScientificName": "Aplidium multiplicatum",
+      "nibrScientificName": "Amaroucium multiplicatum",
+      "match": false
+    },
+    {
+      "koreanName": "주름이쁜이삿갓조개",
+      "mbrisScientificName": "Montfortia picta",
+      "nibrScientificName": "Montfortula picta",
+      "match": false
+    },
+    {
+      "koreanName": "주홍감펭",
+      "mbrisScientificName": "Scorpaenodes evides",
+      "nibrScientificName": "Scorpaenodes littoralis",
+      "match": false
+    },
+    {
+      "koreanName": "줄도화돔",
+      "mbrisScientificName": "Ostorhinchus semilineatus",
+      "nibrScientificName": "Apogon semilineatus",
+      "match": false
+    },
+    {
+      "koreanName": "줄동갈돔",
+      "mbrisScientificName": "Ostorhinchus endekataenia",
+      "nibrScientificName": "Apogon endekataenia",
+      "match": false
+    },
+    {
+      "koreanName": "줄무늬주둥치",
+      "mbrisScientificName": "Aurigequula fasciata",
+      "nibrScientificName": "Leiognathus fasciatus",
+      "match": false
+    },
+    {
+      "koreanName": "줄무늬쥐치",
+      "mbrisScientificName": "Thamnaconus multilineatus",
+      "nibrScientificName": "Cantherhines multilineatus",
+      "match": false
+    },
+    {
+      "koreanName": "줄별벌레",
+      "mbrisScientificName": "Sipunculus (Sipunculus) nudus",
+      "nibrScientificName": "Sipunculus nudus",
+      "match": false
+    },
+    {
+      "koreanName": "줄주둥치",
+      "mbrisScientificName": "Equulites lineolatus",
+      "nibrScientificName": "Leiognathus lineolatus",
+      "match": false
+    },
+    {
+      "koreanName": "줄칼송곳고둥",
+      "mbrisScientificName": "Terebra fenestrata",
+      "nibrScientificName": "Triplostephanus fenestratus",
+      "match": false
+    },
+    {
+      "koreanName": "줄판조개",
+      "mbrisScientificName": "Frigidocardium nomurai",
+      "nibrScientificName": "Trifaricardium nomurai",
+      "match": false
+    },
+    {
+      "koreanName": "줄후악치",
+      "mbrisScientificName": "Opistognathus flavidus",
+      "nibrScientificName": "Opistognathus hongkongiensis",
+      "match": false
+    },
+    {
+      "koreanName": "중국민숭참갯지렁이",
+      "mbrisScientificName": "Sinonereis heteropoda",
+      "nibrScientificName": "Nicon sinica",
+      "match": false
+    },
+    {
+      "koreanName": "중백로",
+      "mbrisScientificName": "Egretta intermedia",
+      "nibrScientificName": "Ardea intermedia",
+      "match": false
+    },
+    {
+      "koreanName": "지채",
+      "mbrisScientificName": "Triglochin maritima",
+      "nibrScientificName": "Triglochin maritimum",
+      "match": false
+    },
+    {
+      "koreanName": "지팡이작은노벌레",
+      "mbrisScientificName": "Acartia (Acanthacartia) tsuensis",
+      "nibrScientificName": "Acartia tsuensis",
+      "match": false
+    },
+    {
+      "koreanName": "진도사각고리선충",
+      "mbrisScientificName": "Tricoma (Quadricoma) jindoensis",
+      "nibrScientificName": "Tricoma jindoensis",
+      "match": false
+    },
+    {
+      "koreanName": "짝짝이석공조개",
+      "mbrisScientificName": "Netastoma japonicum",
+      "nibrScientificName": "Nettastomella japonica",
+      "match": false
+    },
+    {
+      "koreanName": "짝짝이작은조개",
+      "mbrisScientificName": "Varicorbula rotalis",
+      "nibrScientificName": "Corbula rotalis",
+      "match": false
+    },
+    {
+      "koreanName": "짝짝이콩조개",
+      "mbrisScientificName": "Varicorbula yokoyamai",
+      "nibrScientificName": "Corbula yokoyamai",
+      "match": false
+    },
+    {
+      "koreanName": "짧은가시거미불가사리",
+      "mbrisScientificName": "Ophiothrix (Ophiothrix) exigua",
+      "nibrScientificName": "Ophiothrix exigua",
+      "match": false
+    },
+    {
+      "koreanName": "짧은꼬리곤쟁이",
+      "mbrisScientificName": "Erythrops nanus",
+      "nibrScientificName": "Erythrops nana",
+      "match": false
+    },
+    {
+      "koreanName": "짧은꼬리실고기",
+      "mbrisScientificName": "Microphis brachyurus",
+      "nibrScientificName": "Microphis brachyurus brachyurus",
+      "match": false
+    },
+    {
+      "koreanName": "짧은다리송곳갯지렁이",
+      "mbrisScientificName": "Scoletoma nipponica",
+      "nibrScientificName": "Lumbrineris nipponica",
+      "match": false
+    },
+    {
+      "koreanName": "짧은목새알벌레",
+      "mbrisScientificName": "Difflugia litophila",
+      "nibrScientificName": "Difflugia lithophila",
+      "match": false
+    },
+    {
+      "koreanName": "짧은수염대구",
+      "mbrisScientificName": "Guttigadus nana",
+      "nibrScientificName": "Laemonema nana",
+      "match": false
+    },
+    {
+      "koreanName": "짧은얼룩염주발갯지렁이",
+      "mbrisScientificName": "Trypanosyllis taeniaeformis",
+      "nibrScientificName": "Trypanosyllis taeniaformis",
+      "match": false
+    },
+    {
+      "koreanName": "차극유가시불가사리",
+      "mbrisScientificName": "Nearchaster (Nearchaster) pedicellaris",
+      "nibrScientificName": "Nearchaster pedicellaris",
+      "match": false
+    },
+    {
+      "koreanName": "차양부채게",
+      "mbrisScientificName": "Neoxanthops truncatus",
+      "nibrScientificName": "Cycloxanthops truncatus",
+      "match": false
+    },
+    {
+      "koreanName": "참가자미",
+      "mbrisScientificName": "Pseudopleuronectes herzensteini",
+      "nibrScientificName": "Pleuronectes herzensteini",
+      "match": false
+    },
+    {
+      "koreanName": "참굴마타일포자충",
+      "mbrisScientificName": "Marteilioides chungmuensis",
+      "nibrScientificName": "Marteiloides chungmuensis",
+      "match": false
+    },
+    {
+      "koreanName": "참꼴뚜기",
+      "mbrisScientificName": "Loliolus beka",
+      "nibrScientificName": "Loligo beka",
+      "match": false
+    },
+    {
+      "koreanName": "참홍어",
+      "mbrisScientificName": "Beringraja pulchra",
+      "nibrScientificName": "Raja pulchra",
+      "match": false
+    },
+    {
+      "koreanName": "창꼴뚜기",
+      "mbrisScientificName": "Uroteuthis (Photololigo) edulis",
+      "nibrScientificName": "Uroteuthis edulis",
+      "match": false
+    },
+    {
+      "koreanName": "채찍유전갱이",
+      "mbrisScientificName": "Carangichthys oblongus",
+      "nibrScientificName": "Carangoides oblongus",
+      "match": false
+    },
+    {
+      "koreanName": "철갑둥어",
+      "mbrisScientificName": "Monocentris japonica",
+      "nibrScientificName": "Monocentris japonicus",
+      "match": false
+    },
+    {
+      "koreanName": "청각비단풀",
+      "mbrisScientificName": "Ceramothamnion codii",
+      "nibrScientificName": "Ceramium codii",
+      "match": false
+    },
+    {
+      "koreanName": "청돔",
+      "mbrisScientificName": "Rhabdosargus sarba",
+      "nibrScientificName": "Sparus sarba",
+      "match": false
+    },
+    {
+      "koreanName": "청록망상어",
+      "mbrisScientificName": "Ditrema viride",
+      "nibrScientificName": "Ditrema viridis",
+      "match": false
+    },
+    {
+      "koreanName": "청머리오리",
+      "mbrisScientificName": "Anas falcata",
+      "nibrScientificName": "Mareca falcata",
+      "match": false
+    },
+    {
+      "koreanName": "청밀복",
+      "mbrisScientificName": "Lagocephalus lagocephalus",
+      "nibrScientificName": "Lagocephalus lagocephalus oceanicus",
+      "match": false
+    },
+    {
+      "koreanName": "청복",
+      "mbrisScientificName": "Canthigaster rivulata",
+      "nibrScientificName": "Canthigaster rivulatus",
+      "match": false
+    },
+    {
+      "koreanName": "청새치",
+      "mbrisScientificName": "Kajikia audax",
+      "nibrScientificName": "Tetrapturus audax",
+      "match": false
+    },
+    {
+      "koreanName": "청자갈치",
+      "mbrisScientificName": "Bothrocara hollandi",
+      "nibrScientificName": "Allolepis hollandi",
+      "match": false
+    },
+    {
+      "koreanName": "측구염주발갯지렁이",
+      "mbrisScientificName": "Parasphaerosyllis ezoensis",
+      "nibrScientificName": "Parasphaerosyllis ezonsis",
+      "match": false
+    },
+    {
+      "koreanName": "측긴맵시산호",
+      "mbrisScientificName": "Echinogorgia praelonga",
+      "nibrScientificName": "Menella praelonga",
+      "match": false
+    },
+    {
+      "koreanName": "층거리가자미",
+      "mbrisScientificName": "Myzopsetta punctatissima",
+      "nibrScientificName": "Pleuronectes punctatissima",
+      "match": false
+    },
+    {
+      "koreanName": "칠게",
+      "mbrisScientificName": "Macrophthalmus (Mareotis) japonicus",
+      "nibrScientificName": "Macrophthalmus japonicus",
+      "match": false
+    },
+    {
+      "koreanName": "칠성갈치",
+      "mbrisScientificName": "Lycodes toyamensis",
+      "nibrScientificName": "Petroschmidtia toyamensis",
+      "match": false
+    },
+    {
+      "koreanName": "칠성장어",
+      "mbrisScientificName": "Lethenteron camtschaticum",
+      "nibrScientificName": "Lethenteron japonicus",
+      "match": false
+    },
+    {
+      "koreanName": "침해면맨드라미",
+      "mbrisScientificName": "Chromonephthea serratospiculata",
+      "nibrScientificName": "Scleronephthya spiculosa",
+      "match": false
+    },
+    {
+      "koreanName": "캐나다기러기",
+      "mbrisScientificName": "Branta canadensis",
+      "nibrScientificName": "Branta hutchinsii",
+      "match": false
+    },
+    {
+      "koreanName": "코쟁이국자조개",
+      "mbrisScientificName": "Cardiomya behringensis",
+      "nibrScientificName": "Cardiomya behringgenis behringgenis",
+      "match": false
+    },
+    {
+      "koreanName": "쿠릴별벌레",
+      "mbrisScientificName": "Phascolosoma (Phascolosoma) agassizii kurilense",
+      "nibrScientificName": "Phascolosoma agassizii kurilense",
+      "match": false
+    },
+    {
+      "koreanName": "쿠릴염주발갯지렁이",
+      "mbrisScientificName": "Typosyllis adamanteus kurilensis",
+      "nibrScientificName": "Syllis adamantea kurilensis",
+      "match": false
+    },
+    {
+      "koreanName": "큰검은머리갈매기",
+      "mbrisScientificName": "Larus ichthyaetus",
+      "nibrScientificName": "Ichthyaetus ichthyaetus",
+      "match": false
+    },
+    {
+      "koreanName": "큰곰보옆올챙이새우",
+      "mbrisScientificName": "Cumella (Cumella) sadoensis",
+      "nibrScientificName": "Cumella sadoensis",
+      "match": false
+    },
+    {
+      "koreanName": "큰관고둥",
+      "mbrisScientificName": "Mnestia japonica",
+      "nibrScientificName": "Adamnestia japonica",
+      "match": false
+    },
+    {
+      "koreanName": "큰긴눈자루게",
+      "mbrisScientificName": "Moloha major",
+      "nibrScientificName": "Moloha majora",
+      "match": false
+    },
+    {
+      "koreanName": "큰눈양태",
+      "mbrisScientificName": "Insidiator meerdervoortii",
+      "nibrScientificName": "Suggrundus meerdervoortii",
+      "match": false
+    },
+    {
+      "koreanName": "큰눈장갱이",
+      "mbrisScientificName": "Dinogunellus nozawae",
+      "nibrScientificName": "Stichaeus nozawae",
+      "match": false
+    },
+    {
+      "koreanName": "큰눈해조숨이옆새우",
+      "mbrisScientificName": "Protohyale (Boreohyale) magnaocularis",
+      "nibrScientificName": "Protohyale magnaocularis",
+      "match": false
+    },
+    {
+      "koreanName": "큰대나무갯지렁이",
+      "mbrisScientificName": "Nicomache (Nicomache) minor",
+      "nibrScientificName": "Nicomache minor",
+      "match": false
+    },
+    {
+      "koreanName": "큰머리게속살이",
+      "mbrisScientificName": "Octolasmis orthogonia",
+      "nibrScientificName": "Dichelaspis orthogonia",
+      "match": false
+    },
+    {
+      "koreanName": "큰부리제비갈매기",
+      "mbrisScientificName": "Sterna nilotica",
+      "nibrScientificName": "Gelochelidon nilotica",
+      "match": false
+    },
+    {
+      "koreanName": "큰비늘숭어",
+      "mbrisScientificName": "Planiliza macrolepis",
+      "nibrScientificName": "Chelon macrolepis",
+      "match": false
+    },
+    {
+      "koreanName": "큰세고리물레고둥",
+      "mbrisScientificName": "Buccinum verkruezeni",
+      "nibrScientificName": "Buccinum verkruzeni",
+      "match": false
+    },
+    {
+      "koreanName": "큰안경무늬군소",
+      "mbrisScientificName": "Aplysia dactylomela",
+      "nibrScientificName": "Aplysia argus",
+      "match": false
+    },
+    {
+      "koreanName": "큰열매붉은실",
+      "mbrisScientificName": "Bryocladia atlantica",
+      "nibrScientificName": "Polysiphonia atlantica",
+      "match": false
+    },
+    {
+      "koreanName": "큰열매실말",
+      "mbrisScientificName": "Pylaiella varia",
+      "nibrScientificName": "Pylaiella macrocarpa",
+      "match": false
+    },
+    {
+      "koreanName": "큰옥매듭풀",
+      "mbrisScientificName": "Polygonum bellardii",
+      "nibrScientificName": "Polygonum fusco-ochreatum",
+      "match": false
+    },
+    {
+      "koreanName": "큰위형자라하모충",
+      "mbrisScientificName": "Euplotidium smalli",
+      "nibrScientificName": "Gastrocirrhus smalli",
+      "match": false
+    },
+    {
+      "koreanName": "큰이랑피조개",
+      "mbrisScientificName": "Anadara satowi",
+      "nibrScientificName": "Scapharca satowi",
+      "match": false
+    },
+    {
+      "koreanName": "큰제비갈매기",
+      "mbrisScientificName": "Sterna bergii",
+      "nibrScientificName": "Thalasseus bergii",
+      "match": false
+    },
+    {
+      "koreanName": "큰줄얼게비늘",
+      "mbrisScientificName": "Ostorhinchus kiensis",
+      "nibrScientificName": "Apogon kiensis",
+      "match": false
+    },
+    {
+      "koreanName": "큰털구멍벌레",
+      "mbrisScientificName": "Kelleria andamanensis",
+      "nibrScientificName": "Kelleria grandisetiger",
+      "match": false
+    },
+    {
+      "koreanName": "큰흰붕장어",
+      "mbrisScientificName": "Ariosoma majus",
+      "nibrScientificName": "Ariosoma major",
+      "match": false
+    },
+    {
+      "koreanName": "클라우스긴뿔노벌레",
+      "mbrisScientificName": "Mecynocera clausi",
+      "nibrScientificName": "Mecynocera clausii",
+      "match": false
+    },
+    {
+      "koreanName": "타카하시흡충",
+      "mbrisScientificName": "Metagonimus takahashi",
+      "nibrScientificName": "Metagonimus takahashii",
+      "match": false
+    },
+    {
+      "koreanName": "태생굴",
+      "mbrisScientificName": "Ostrea circumpicta",
+      "nibrScientificName": "Striostrea circumpicta",
+      "match": false
+    },
+    {
+      "koreanName": "태안큰날치",
+      "mbrisScientificName": "Cheilopogon japonicus",
+      "nibrScientificName": "Cheilopogon pinnatibarbatus japonicus",
+      "match": false
+    },
+    {
+      "koreanName": "태양폴립산호",
+      "mbrisScientificName": "Primnoa reseda pacifica",
+      "nibrScientificName": "Primnoa pacifica",
+      "match": false
+    },
+    {
+      "koreanName": "태평양꽃해변말미잘",
+      "mbrisScientificName": "Anthopleura pacifica",
+      "nibrScientificName": "Anthopleura nigrescens",
+      "match": false
+    },
+    {
+      "koreanName": "태평양별난가시갯지렁이",
+      "mbrisScientificName": "Aricidea (Aedicira) pacifica",
+      "nibrScientificName": "Aricidea pacifica",
+      "match": false
+    },
+    {
+      "koreanName": "태평작은노벌레",
+      "mbrisScientificName": "Acartia (Odontacartia) pacifica",
+      "nibrScientificName": "Acartia pacifica",
+      "match": false
+    },
+    {
+      "koreanName": "턱이빨참갯지렁이",
+      "mbrisScientificName": "Composetia hircinicola",
+      "nibrScientificName": "Ceratonereis hircinicola",
+      "match": false
+    },
+    {
+      "koreanName": "털비단풀",
+      "mbrisScientificName": "Pseudoceramium tenerrimum",
+      "nibrScientificName": "Ceramium tenerrimum",
+      "match": false
+    },
+    {
+      "koreanName": "털탑고둥",
+      "mbrisScientificName": "Brunneifusus ternatanus",
+      "nibrScientificName": "Hemifusus ternatanus",
+      "match": false
+    },
+    {
+      "koreanName": "털해면따개비",
+      "mbrisScientificName": "Euacasta dofleini",
+      "nibrScientificName": "Acasta dofleini",
+      "match": false
+    },
+    {
+      "koreanName": "톡소포자충",
+      "mbrisScientificName": "Toxoplasma gondi",
+      "nibrScientificName": "Toxoplasma gondii",
+      "match": false
+    },
+    {
+      "koreanName": "톱니가시곤쟁이",
+      "mbrisScientificName": "Erythrops minutus",
+      "nibrScientificName": "Erythrops minuta",
+      "match": false
+    },
+    {
+      "koreanName": "톱수슬대나무갯지렁이",
+      "mbrisScientificName": "Metasychis disparidentatus",
+      "nibrScientificName": "Asychis disparidentata",
+      "match": false
+    },
+    {
+      "koreanName": "통통이갈색갯고둥붙이",
+      "mbrisScientificName": "Joculator marileutes",
+      "nibrScientificName": "Cerithiopsis marileutes",
+      "match": false
+    },
+    {
+      "koreanName": "통통이담치",
+      "mbrisScientificName": "Solamen columbianum",
+      "nibrScientificName": "Solamen columbiana",
+      "match": false
+    },
+    {
+      "koreanName": "통통이얇은담치",
+      "mbrisScientificName": "Solamen spectabile",
+      "nibrScientificName": "Solamen spectabilis",
+      "match": false
+    },
+    {
+      "koreanName": "투구고둥",
+      "mbrisScientificName": "Neoiphinoe unicarinata",
+      "nibrScientificName": "Neoiphinoe unicarinatus",
+      "match": false
+    },
+    {
+      "koreanName": "투명만두멍게",
+      "mbrisScientificName": "Aplidium translucidum",
+      "nibrScientificName": "Amaroucium translucidum",
+      "match": false
+    },
+    {
+      "koreanName": "투명점줄네모작은민챙이",
+      "mbrisScientificName": "Hermania rubrata",
+      "nibrScientificName": "Philine rubrata",
+      "match": false
+    },
+    {
+      "koreanName": "투명점줄작은민챙이",
+      "mbrisScientificName": "Hermania orca",
+      "nibrScientificName": "Philine orca",
+      "match": false
+    },
+    {
+      "koreanName": "파래날씬이갯민숭붙이",
+      "mbrisScientificName": "Elysia ornata",
+      "nibrScientificName": "Elysia marginata",
+      "match": false
+    },
+    {
+      "koreanName": "팥알고둥",
+      "mbrisScientificName": "Gigahomalopoma nocturnum",
+      "nibrScientificName": "Homalopoma nocturnum",
+      "match": false
+    },
+    {
+      "koreanName": "팽이고둥",
+      "mbrisScientificName": "Tegula pfeifferi carpenteri",
+      "nibrScientificName": "Omphalius pfeifferi carpenteri",
+      "match": false
+    },
+    {
+      "koreanName": "팽이옆주름고둥",
+      "mbrisScientificName": "Nucella freycinetii",
+      "nibrScientificName": "Nucella freycineti",
+      "match": false
+    },
+    {
+      "koreanName": "펄조개",
+      "mbrisScientificName": "Sinanodonta woodiana",
+      "nibrScientificName": "Anodonta woodiana",
+      "match": false
+    },
+    {
+      "koreanName": "페니깃히드라",
+      "mbrisScientificName": "Plumularia pennycuikae",
+      "nibrScientificName": "Plumularia pennycuikai",
+      "match": false
+    },
+    {
+      "koreanName": "편자말굽삿갓조개",
+      "mbrisScientificName": "Plesiothyreus newtoni",
+      "nibrScientificName": "Phenacolepas newtoni",
+      "match": false
+    },
+    {
+      "koreanName": "포도고둥",
+      "mbrisScientificName": "Haloa japonica",
+      "nibrScientificName": "Haminoea japonica",
+      "match": false
+    },
+    {
+      "koreanName": "포목무늬돌살이조개",
+      "mbrisScientificName": "Petricola aequistriata",
+      "nibrScientificName": "Petricola aequistriatus",
+      "match": false
+    },
+    {
+      "koreanName": "푸른갯골풀",
+      "mbrisScientificName": "Juncus setchuensis",
+      "nibrScientificName": "Juncus setchuensis var. effusoides",
+      "match": false
+    },
+    {
+      "koreanName": "풀망둑",
+      "mbrisScientificName": "Acanthogobius hasta",
+      "nibrScientificName": "Synechogobius hasta",
+      "match": false
+    },
+    {
+      "koreanName": "풍선신낫벌레",
+      "mbrisScientificName": "Neoergasilus squaliobarbi",
+      "nibrScientificName": "Neoergasilus inflatus",
+      "match": false
+    },
+    {
+      "koreanName": "피조개",
+      "mbrisScientificName": "Anadara broughtonii",
+      "nibrScientificName": "Scapharca broughtonii",
+      "match": false
+    },
+    {
+      "koreanName": "필립흙무굴치",
+      "mbrisScientificName": "Parascombrops philippinensis",
+      "nibrScientificName": "Synagrops philippinensis",
+      "match": false
+    },
+    {
+      "koreanName": "하구별따개비",
+      "mbrisScientificName": "Striatobalanus cristatus",
+      "nibrScientificName": "Striatobalanus cristata",
+      "match": false
+    },
+    {
+      "koreanName": "한국가는몸용선충",
+      "mbrisScientificName": "Tenuidraconema koreensis",
+      "nibrScientificName": "Tenuidraconema koreense",
+      "match": false
+    },
+    {
+      "koreanName": "한국단경흡충",
+      "mbrisScientificName": "Microphallus koreanus",
+      "nibrScientificName": "Microphallus koreana",
+      "match": false
+    },
+    {
+      "koreanName": "한국뜸부기",
+      "mbrisScientificName": "Porzana paykullii",
+      "nibrScientificName": "Zapornia paykullii",
+      "match": false
+    },
+    {
+      "koreanName": "한국머리마디선충",
+      "mbrisScientificName": "Desmoscolex (Desmolorenzenia) coreensis",
+      "nibrScientificName": "Desmoscolex coreensis",
+      "match": false
+    },
+    {
+      "koreanName": "한국버퀴스트해면",
+      "mbrisScientificName": "Bergquistia coreana",
+      "nibrScientificName": "Bergquistia coreanus",
+      "match": false
+    },
+    {
+      "koreanName": "한국새뱅이",
+      "mbrisScientificName": "Neocaridina koreana",
+      "nibrScientificName": "Neocaridina heteropoda koreana",
+      "match": false
+    },
+    {
+      "koreanName": "한줄곰보참올챙이새우",
+      "mbrisScientificName": "Bodotria (Bodotria) pseudomaculosa",
+      "nibrScientificName": "Bodotria pseudomaculosa",
+      "match": false
+    },
+    {
+      "koreanName": "한줄참올챙이새우",
+      "mbrisScientificName": "Bodotria (Bodotria) similis",
+      "nibrScientificName": "Bodotria similis",
+      "match": false
+    },
+    {
+      "koreanName": "항알치",
+      "mbrisScientificName": "Tylosurus melanotus",
+      "nibrScientificName": "Tylosurus acus melanotus",
+      "match": false
+    },
+    {
+      "koreanName": "해변모래풍뎅이붙이",
+      "mbrisScientificName": "Hypocaccus varians",
+      "nibrScientificName": "Hypocaccus (Baeckmanniolus) varians varians",
+      "match": false
+    },
+    {
+      "koreanName": "해변반날개",
+      "mbrisScientificName": "Phucobius pectoralis",
+      "nibrScientificName": "Phucobius simulator",
+      "match": false
+    },
+    {
+      "koreanName": "허드슨작은노벌레",
+      "mbrisScientificName": "Acartia (Acartiura) hudsonica",
+      "nibrScientificName": "Acartia hudsonica",
+      "match": false
+    },
+    {
+      "koreanName": "혀돌기넓적얼굴갯지렁이",
+      "mbrisScientificName": "Scolelepis (Scolelepis) lingulata",
+      "nibrScientificName": "Scolelepis lingulata",
+      "match": false
+    },
+    {
+      "koreanName": "호수가자미",
+      "mbrisScientificName": "Liopsetta pinnifasciata",
+      "nibrScientificName": "Pleuronectes pinnifasciatus",
+      "match": false
+    },
+    {
+      "koreanName": "혹등손해조숨이옆새우",
+      "mbrisScientificName": "Protohyale (Boreohyale) latimana",
+      "nibrScientificName": "Protohyale latimana",
+      "match": false
+    },
+    {
+      "koreanName": "혹등참올챙이새우",
+      "mbrisScientificName": "Bodotria (Bodotria) ovalis",
+      "nibrScientificName": "Bodotria ovalis",
+      "match": false
+    },
+    {
+      "koreanName": "혹부채발갯지렁이",
+      "mbrisScientificName": "Mysta ornata",
+      "nibrScientificName": "Eteone ornata",
+      "match": false
+    },
+    {
+      "koreanName": "혹쩍",
+      "mbrisScientificName": "Boreolithothamnion lemoineae",
+      "nibrScientificName": "Lithothamnion lemoineae",
+      "match": false
+    },
+    {
+      "koreanName": "홀쭉참노벌레",
+      "mbrisScientificName": "Eucalanus bungii",
+      "nibrScientificName": "Eucalanus bungii bungii",
+      "match": false
+    },
+    {
+      "koreanName": "홍도해변해면",
+      "mbrisScientificName": "Halichondria hongdoenesis",
+      "nibrScientificName": "Halichondria hongdoensis",
+      "match": false
+    },
+    {
+      "koreanName": "홍머리오리",
+      "mbrisScientificName": "Anas penelope",
+      "nibrScientificName": "Mareca penelope",
+      "match": false
+    },
+    {
+      "koreanName": "홍색민꽃게",
+      "mbrisScientificName": "Charybdis (Charybdis) acuta",
+      "nibrScientificName": "Charybdis acuta",
+      "match": false
+    },
+    {
+      "koreanName": "홍송어",
+      "mbrisScientificName": "Salvelinus leucomaenis",
+      "nibrScientificName": "Salvelinus leucomaenis leucomaenis",
+      "match": false
+    },
+    {
+      "koreanName": "홍작은노벌레",
+      "mbrisScientificName": "Acartia (Acartiura) hongi",
+      "nibrScientificName": "Acartia hongi",
+      "match": false
+    },
+    {
+      "koreanName": "홍합",
+      "mbrisScientificName": "Mytilus coruscus",
+      "nibrScientificName": "Mytilus unguiculatus",
+      "match": false
+    },
+    {
+      "koreanName": "화살촉넓적얼굴갯지렁이",
+      "mbrisScientificName": "Scolelepis (Scolelepis) sagittaria",
+      "nibrScientificName": "Scolelepis sagittaria",
+      "match": false
+    },
+    {
+      "koreanName": "황금더덕갯지렁이",
+      "mbrisScientificName": "Bradabyssa villosa",
+      "nibrScientificName": "Brada villosa",
+      "match": false
+    },
+    {
+      "koreanName": "황돔",
+      "mbrisScientificName": "Dentex hypselosomus",
+      "nibrScientificName": "Dentex tumifrons",
+      "match": false
+    },
+    {
+      "koreanName": "황등어",
+      "mbrisScientificName": "Paracaesio xanthurus",
+      "nibrScientificName": "Paracaesio xanthura",
+      "match": false
+    },
+    {
+      "koreanName": "황어",
+      "mbrisScientificName": "Pseudaspius hakonensis",
+      "nibrScientificName": "Tribolodon hakonensis",
+      "match": false
+    },
+    {
+      "koreanName": "황해참올챙이새우",
+      "mbrisScientificName": "Bodotria (Bodotria) hwanghaensis",
+      "nibrScientificName": "Bodotria hwanghaensis",
+      "match": false
+    },
+    {
+      "koreanName": "휘어진사기바늘고둥",
+      "mbrisScientificName": "Melanella major",
+      "nibrScientificName": "Eulima major",
+      "match": false
+    },
+    {
+      "koreanName": "흐린갈색띠회오리고둥",
+      "mbrisScientificName": "Tiberia ebarana",
+      "nibrScientificName": "Orinella ebarana",
+      "match": false
+    },
+    {
+      "koreanName": "흐린띠좁쌀띠줄고둥",
+      "mbrisScientificName": "Mastonia undata",
+      "nibrScientificName": "Monophorus testaceus",
+      "match": false
+    },
+    {
+      "koreanName": "흑갈색긴고둥",
+      "mbrisScientificName": "Marmorofusus tuberosus",
+      "nibrScientificName": "Fusinus tuberosus",
+      "match": false
+    },
+    {
+      "koreanName": "흑밀복",
+      "mbrisScientificName": "Lagocephalus cheesemanii",
+      "nibrScientificName": "Lagocephalus gloveri",
+      "match": false
+    },
+    {
+      "koreanName": "흑색반점기수우렁이",
+      "mbrisScientificName": "Stenothyra edogawensis",
+      "nibrScientificName": "Stenothyra edogawaensis",
+      "match": false
+    },
+    {
+      "koreanName": "흑전갱이",
+      "mbrisScientificName": "Ferdauia ferdau",
+      "nibrScientificName": "Carangoides fredau",
+      "match": false
+    },
+    {
+      "koreanName": "흘림도다리",
+      "mbrisScientificName": "Pleuronichthys lighti",
+      "nibrScientificName": "Pleuronichthys japonicus",
+      "match": false
+    },
+    {
+      "koreanName": "흰긴수지갯민숭이",
+      "mbrisScientificName": "Dendronotus frondosus",
+      "nibrScientificName": "Dendronotus robilliardi",
+      "match": false
+    },
+    {
+      "koreanName": "흰꼬리자리돔",
+      "mbrisScientificName": "Pycnochromis margaritifer",
+      "nibrScientificName": "Chromis margaritifer",
+      "match": false
+    },
+    {
+      "koreanName": "흰눈썹뜸부기",
+      "mbrisScientificName": "Rallus aquaticus",
+      "nibrScientificName": "Rallus indicus",
+      "match": false
+    },
+    {
+      "koreanName": "흰눈썹물떼새",
+      "mbrisScientificName": "Charadrius morinellus",
+      "nibrScientificName": "Eudromias morinellus",
+      "match": false
+    },
+    {
+      "koreanName": "흰바늘고둥",
+      "mbrisScientificName": "Hypermastus castus",
+      "nibrScientificName": "Hypermastus casta",
+      "match": false
+    },
+    {
+      "koreanName": "흰배고둥",
+      "mbrisScientificName": "Desmaulus morbidus",
+      "nibrScientificName": "Calyptraea morbida",
+      "match": false
+    },
+    {
+      "koreanName": "흰비늘가자미",
+      "mbrisScientificName": "Laeops parviceps",
+      "nibrScientificName": "Laeops kitaharae",
+      "match": false
+    },
+    {
+      "koreanName": "흰빨판이",
+      "mbrisScientificName": "Remora albescens",
+      "nibrScientificName": "Remorina albescens",
+      "match": false
+    },
+    {
+      "koreanName": "흰뺨검둥오리",
+      "mbrisScientificName": "Anas poecilorhyncha",
+      "nibrScientificName": "Anas zonorhyncha",
+      "match": false
+    },
+    {
+      "koreanName": "흰수마자",
+      "mbrisScientificName": "Gobiobotia nakdongensis",
+      "nibrScientificName": "Gobiobotia naktongensis",
+      "match": false
+    },
+    {
+      "koreanName": "흰애기개오지",
+      "mbrisScientificName": "Sulcerato pellucida",
+      "nibrScientificName": "Proterato pura",
+      "match": false
+    },
+    {
+      "koreanName": "흰점박이도롱이갯민숭이",
+      "mbrisScientificName": "Coryphella athadona",
+      "nibrScientificName": "Occidenthella athadona",
+      "match": false
+    },
+    {
+      "koreanName": "흰점양태",
+      "mbrisScientificName": "Callionymus leucopoecilus",
+      "nibrScientificName": "Repomucenus leucopoecilus",
+      "match": false
+    },
+    {
+      "koreanName": "흰팥알고둥",
+      "mbrisScientificName": "Argalista amakusaensis",
+      "nibrScientificName": "Collonista amakusaensis",
+      "match": false
+    },
+    {
+      "koreanName": "히메치",
+      "mbrisScientificName": "Hime japonica",
+      "nibrScientificName": "Hime japonicus",
+      "match": false
+    }
+  ]
+}

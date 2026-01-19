@@ -1,0 +1,203 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* 글래스모피즘 효과 */
+  .glass {
+    background: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15) !important;
+  }
+  
+  .glass-dark {
+    background: rgba(17, 24, 39, 0.85) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3) !important;
+  }
+  
+  /* 해양 그라데이션 배경 with 해양생물 패턴 */
+  .ocean-bg {
+    background: 
+      url("data:image/svg+xml,%3Csvg width='600' height='600' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cpattern id='marine' x='0' y='0' width='300' height='300' patternUnits='userSpaceOnUse'%3E%3C!-- 큰 물고기 --%3E%3Cpath d='M50 50c15 0 30 10 30 25s-15 25-30 25c-5 0-10-5-10-5v10l-15-15l15-15v10s5-5 10-5c10 0 20-10 20-20s-10-20-20-20' fill='%231E88E5' opacity='0.15'/%3E%3C!-- 해초 --%3E%3Cpath d='M150 100Q160 50 150 20Q140 50 150 100' stroke='%2343A047' stroke-width='3' fill='none' opacity='0.2'/%3E%3Cpath d='M160 100Q170 60 160 30Q150 60 160 100' stroke='%2366BB6A' stroke-width='2' fill='none' opacity='0.2'/%3E%3C!-- 작은 물고기 떼 --%3E%3Ccircle cx='220' cy='80' r='4' fill='%2364B5F6' opacity='0.3'/%3E%3Ccircle cx='230' cy='85' r='4' fill='%2364B5F6' opacity='0.3'/%3E%3Ccircle cx='225' cy='90' r='4' fill='%2364B5F6' opacity='0.3'/%3E%3C!-- 불가사리 --%3E%3Cpath d='M100 200l10 20l20-5l-5 20l20 10l-20 10l5 20l-20-5l-10 20l-10-20l-20 5l5-20l-20-10l20-10l-5-20l20 5z' fill='%23FF7043' opacity='0.15'/%3E%3C!-- 산호 --%3E%3Ccircle cx='250' cy='250' r='8' fill='%23EC407A' opacity='0.2'/%3E%3Ccircle cx='245' cy='245' r='6' fill='%23EC407A' opacity='0.2'/%3E%3Ccircle cx='255' cy='245' r='6' fill='%23EC407A' opacity='0.2'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='100%25' height='100%25' fill='url(%23marine)'/%3E%3C/svg%3E"),
+      linear-gradient(135deg, #e3f2fd 0%, #bbdefb 50%, #90caf9 100%);
+    background-size: 600px 600px, cover;
+    background-position: 0 0, center;
+    min-height: 100vh;
+    position: relative;
+    animation: gentle-drift 40s ease-in-out infinite;
+  }
+  
+  @keyframes gentle-drift {
+    0%, 100% { background-position: 0 0, center; }
+    25% { background-position: 100px 50px, center; }
+    50% { background-position: 50px 100px, center; }
+    75% { background-position: -50px 50px, center; }
+  }
+  
+  /* 해양생물 장식 요소 */
+  .marine-decoration::before {
+    content: '🐟';
+    position: absolute;
+    font-size: 2rem;
+    opacity: 0.1;
+    animation: swim 20s ease-in-out infinite;
+  }
+  
+  .marine-decoration::after {
+    content: '🐠';
+    position: absolute;
+    font-size: 1.5rem;
+    opacity: 0.1;
+    top: 50%;
+    right: 10%;
+    animation: swim-reverse 25s ease-in-out infinite;
+  }
+  
+  @keyframes swim {
+    0%, 100% { transform: translateX(0) translateY(0) rotate(0deg); }
+    25% { transform: translateX(30px) translateY(-10px) rotate(5deg); }
+    50% { transform: translateX(60px) translateY(10px) rotate(-5deg); }
+    75% { transform: translateX(30px) translateY(-5px) rotate(3deg); }
+  }
+  
+  @keyframes swim-reverse {
+    0%, 100% { transform: translateX(0) translateY(0) rotate(0deg) scaleX(-1); }
+    25% { transform: translateX(-30px) translateY(10px) rotate(-5deg) scaleX(-1); }
+    50% { transform: translateX(-60px) translateY(-10px) rotate(5deg) scaleX(-1); }
+    75% { transform: translateX(-30px) translateY(5px) rotate(-3deg) scaleX(-1); }
+  }
+  
+  /* 부드러운 애니메이션 */
+  .smooth-hover {
+    transition: all 0.3s ease;
+  }
+
+  .smooth-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.2) !important;
+  }
+
+  /* 탭 네비게이션 - 라이트 모드 (컨테이너 분리) */
+  [role="tablist"] {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 4px;
+    gap: 8px;
+  }
+
+  [role="tab"] {
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    color: #64748b;
+    transition: all 0.2s ease;
+  }
+
+  [role="tab"]:hover {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: rgba(59, 130, 246, 0.3);
+    color: #475569;
+  }
+
+  [role="tab"][data-state="active"] {
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgb(59, 130, 246);
+    color: rgb(37, 99, 235);
+    font-weight: 500;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+  .dark {
+    --background: 222 47% 7%;
+    --foreground: 0 0% 98%;
+    --card: 217 33% 14%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

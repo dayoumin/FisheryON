@@ -1,0 +1,153 @@
+{
+  "request": {
+    "scientificName": "Paralichthys olivaceus",
+    "synonyms": [
+      "Hippoglossus olivaceus"
+    ],
+    "sources": [
+      "bhl",
+      "semantic"
+    ],
+    "maxResults": 10
+  },
+  "result": {
+    "scientificName": "Paralichthys olivaceus",
+    "totalFound": 5,
+    "items": [
+      {
+        "id": "semantic_35bf2dc1c96dac5eefae35860343ea1bda1b7dec",
+        "source": "semantic",
+        "title": "Fish Welfare-Related Issues and Their Relevance in Land-Based Olive Flounder (Paralichthys olivaceus) Farms in Korea",
+        "authors": [
+          "Seoyeon Oh",
+          "Seunghyung Lee"
+        ],
+        "year": 2024,
+        "journal": "Animals : an Open Access Journal from MDPI",
+        "volume": "14",
+        "doi": "10.3390/ani14111693",
+        "url": "https://www.semanticscholar.org/paper/35bf2dc1c96dac5eefae35860343ea1bda1b7dec",
+        "pdfUrl": "https://www.mdpi.com/2076-2615/14/11/1693/pdf?version=1717590904",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "Simple Summary The welfare of farmed fish is crucial in aquaculture, requiring demanding attention to ensure their health and safety throughout the farming process. Stress and pain experienced by fish have profound implications for their overall well-being, highlighting the importance of mitigating ",
+        "relevanceScore": 0.76,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "semantic_2fd4bfbdd4044bb0b4804236203ad5a5a43d864b",
+        "source": "semantic",
+        "title": "Draft genome sequence of multiple antibiotic-resistant Vibrio harveyi isolated from diseased olive flounder (Paralichthys olivaceus) farmed in South Korea",
+        "authors": [
+          "Yusun Kang",
+          "Nameun Kim",
+          "Yoonhang Lee",
+          "Jiyeon Park",
+          "Hyo‐Young Kang",
+          "Ju-Yeop Lee",
+          "Soo Ji Woo",
+          "A. Kim",
+          "Soo-Jin Kim",
+          "Myoung-Sug Kim",
+          "Miyoung Cho",
+          "Do‐Hyung Kim"
+        ],
+        "year": 2024,
+        "journal": "Microbiology Resource Announcements",
+        "volume": "13",
+        "doi": "10.1128/mra.00886-23",
+        "url": "https://www.semanticscholar.org/paper/2fd4bfbdd4044bb0b4804236203ad5a5a43d864b",
+        "pdfUrl": "https://doi.org/10.1128/mra.00886-23",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "ABSTRACT Vibrio harveyi strain 22FBVib0145 was isolated from a diseased olive flounder farmed in Jeju, Korea. Here, we report the draft genome sequence of this strain. It is 6,238,277 bp in length with a G + C content of 44.8%.",
+        "relevanceScore": 0.72,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "semantic_1aa3acda05254a96f47669d53806f16d04e4e81d",
+        "source": "semantic",
+        "title": "Comprehensive surveillance and molecular profiling of viral infections in cultured olive flounder (Paralichthys olivaceus) across Jeju Island, South Korea",
+        "authors": [
+          "Yeong Eun Oh",
+          "Y. Kim",
+          "Young Juhn Lee",
+          "Eung Jun Lee",
+          "L. Jun",
+          "Joon Bum Jeong"
+        ],
+        "year": 2024,
+        "journal": "Aquaculture",
+        "doi": "10.1016/j.aquaculture.2024.741088",
+        "url": "https://www.semanticscholar.org/paper/1aa3acda05254a96f47669d53806f16d04e4e81d",
+        "pdfUrl": "",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.55,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "semantic_719978338acaaa7e39caf74149e8a8e96e4f79f4",
+        "source": "semantic",
+        "title": "Maturity and Spawning of the Olive Flounder, Paralichthys olivaceus at the Costal Waters of Goseong in Gangwon-do, Korea",
+        "authors": [
+          "Hyun-Ji Yu",
+          "S. Song",
+          "Jeong-Ik Baek",
+          "PyungKwan Kim",
+          "J. Yang"
+        ],
+        "year": 2024,
+        "journal": "Korean Journal of Ichthyology",
+        "doi": "10.35399/isk.36.4.9",
+        "url": "https://www.semanticscholar.org/paper/719978338acaaa7e39caf74149e8a8e96e4f79f4",
+        "pdfUrl": "",
+        "searchedName": "Paralichthys olivaceus",
+        "relevanceScore": 0.5,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "semantic_ee0c78aeeea249386f8f71d5ee159f04715fac43",
+        "source": "semantic",
+        "title": "Effects of Dietary Gamma-Aminobutyric Acid (GABA) Inclusion on Acute Temperature Stress Responses in Juvenile Olive Flounder (Paralichthys olivaceus)",
+        "authors": [
+          "Abayomi Oladimeji Ogun",
+          "Haham Kim",
+          "Sooa Yoon",
+          "Suhyun Lee",
+          "Hyuncheol Jeon",
+          "Deni Aulia",
+          "Junhyeok Hur",
+          "Seunghyung Lee"
+        ],
+        "year": 2025,
+        "journal": "Animals : an Open Access Journal from MDPI",
+        "volume": "15",
+        "doi": "10.3390/ani15060809",
+        "url": "https://www.semanticscholar.org/paper/ee0c78aeeea249386f8f71d5ee159f04715fac43",
+        "pdfUrl": "",
+        "searchedName": "Paralichthys olivaceus",
+        "snippet": "Simple Summary The rapid warming of South Korean waters due to climate change presents a significant threat to marine aquaculture. As temperature stress becomes an increasing concern, nutritional strategies play a vital role in mitigating its impact on farmed species. While dietary gamma-aminobutyri",
+        "relevanceScore": 0.54,
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": [
+      {
+        "source": "bhl",
+        "error": "Unexpected end of JSON input"
+      },
+      {
+        "source": "bhl",
+        "error": "Unexpected end of JSON input"
+      },
+      {
+        "source": "semantic",
+        "error": "Semantic Scholar API error: 429 - {\"message\": \"Too Many Requests. Please wait and try again or apply for a key for higher rate limits. https://www.semanticscholar.org/product/api#api-key-form\", \"code\": \"429\"}"
+      }
+    ]
+  },
+  "searchedAt": "2026-01-14T02:57:51.861Z"
+}

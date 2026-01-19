@@ -1,0 +1,487 @@
+/* Web App Dark Mode Styles */
+
+/* 웹 앱 전용 다크 모드 스타일 */
+html.dark,
+html.dark body,
+.dark,
+.dark body {
+  color-scheme: dark;
+  background: #0f172a !important;
+  background-color: #0f172a !important;
+  background-image: none !important;
+}
+
+/* 루트 및 앱 컨테이너 */
+html.dark #__next,
+html.dark #root,
+html.dark .app,
+.dark #__next,
+.dark #root,
+.dark .app {
+  background: #0f172a !important;
+  background-color: #0f172a !important;
+}
+
+/* 메인 컨테이너 배경 */
+.dark main,
+.dark .container,
+.dark .main-content,
+html.dark main,
+html.dark .container,
+html.dark .main-content {
+  background: #0f172a !important;
+  background-color: #0f172a !important;
+}
+
+/* 최상위 div 요소들 - 투명하게 */
+.dark body > div:not([class*="card"]):not([class*="modal"]),
+html.dark body > div:not([class*="card"]):not([class*="modal"]) {
+  background: transparent !important;
+}
+
+/* 카드 컴포넌트 */
+.dark .card,
+.dark [class*="card"] {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+.dark .card:hover,
+.dark [class*="card"]:hover {
+  border-color: #475569 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* 입력 필드 */
+.dark input[type="text"],
+.dark input[type="email"],
+.dark input[type="password"],
+.dark input[type="search"],
+.dark input[type="number"],
+.dark input[type="url"],
+.dark textarea {
+  background: #1e293b;
+  border-color: #475569;
+  color: #f1f5f9;
+}
+
+.dark input:focus,
+.dark textarea:focus {
+  background: #1e293b;
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #64748b;
+}
+
+/* 버튼 */
+.dark button {
+  background: #334155;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+.dark button:hover {
+  background: #475569;
+  border-color: #64748b;
+}
+
+.dark button[type="submit"],
+.dark button.primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  border-color: transparent;
+  color: white;
+}
+
+.dark button[type="submit"]:hover,
+.dark button.primary:hover {
+  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+}
+
+.dark button:disabled {
+  background: #1e293b;
+  border-color: #334155;
+  color: #475569;
+  opacity: 0.6;
+}
+
+/* 테이블 */
+.dark table {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.dark thead {
+  background: #1e293b;
+}
+
+.dark th {
+  background: #1e293b;
+  border-color: #475569;
+  color: #f1f5f9;
+  font-weight: 600;
+}
+
+.dark td {
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+.dark tbody tr:hover {
+  background: #1e293b;
+}
+
+.dark tbody tr:nth-child(even) {
+  background: rgba(30, 41, 59, 0.3);
+}
+
+/* 탭 네비게이션 - 컨테이너 분리 스타일 */
+.dark [role="tablist"] {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 4px;
+  gap: 8px;
+}
+
+.dark [role="tab"] {
+  color: #94a3b8;
+  background: rgba(30, 41, 59, 0.3);
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.dark [role="tab"]:hover {
+  background: rgba(51, 65, 85, 0.5);
+  color: #cbd5e1;
+  border-color: rgba(71, 85, 105, 0.5);
+}
+
+.dark [role="tab"][data-state="active"] {
+  background: rgba(59, 130, 246, 0.2);
+  color: rgb(147, 197, 253);
+  border: 1px solid rgb(59, 130, 246);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+  font-weight: 500;
+}
+
+/* 데이터베이스 선택 영역 - 대비 개선 */
+.dark .glass {
+  background: rgba(15, 23, 42, 0.7) !important;
+  backdrop-filter: blur(12px);
+  border-color: rgba(71, 85, 105, 0.4) !important;
+}
+
+/* 라디오 그룹 선택 항목 */
+.dark [role="radiogroup"] > div {
+  transition: all 0.2s ease;
+}
+
+.dark [role="radiogroup"] > div:hover {
+  background: rgba(51, 65, 85, 0.3);
+  border-radius: 8px;
+  padding: 4px;
+}
+
+/* 선택된 라디오 버튼 강조 */
+.dark [role="radio"][data-state="checked"] {
+  border-color: rgb(59, 130, 246) !important;
+  background: rgba(59, 130, 246, 0.2) !important;
+}
+
+/* 드롭다운 메뉴 */
+.dark [role="menu"] {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+}
+
+.dark [role="menuitem"] {
+  color: #e2e8f0;
+}
+
+.dark [role="menuitem"]:hover {
+  background: #334155;
+  color: #f1f5f9;
+}
+
+/* 알림/에러 메시지 */
+.dark .alert {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+.dark .alert-error {
+  background: #7f1d1d;
+  border-color: #991b1b;
+  color: #fca5a5;
+}
+
+.dark .alert-warning {
+  background: #78350f;
+  border-color: #92400e;
+  color: #fcd34d;
+}
+
+.dark .alert-success {
+  background: #065f46;
+  border-color: #047857;
+  color: #a7f3d0;
+}
+
+/* 모달 */
+.dark .modal-overlay {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.dark .modal-content {
+  background: #1e293b;
+  border-color: #475569;
+  color: #f1f5f9;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8);
+}
+
+/* 툴팁 */
+.dark [role="tooltip"] {
+  background: #334155;
+  color: #f1f5f9;
+  border-color: #475569;
+}
+
+/* 진행 표시줄 */
+.dark .progress {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark .progress-bar {
+  background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+}
+
+/* 배지 */
+.dark .badge {
+  background: #334155;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+.dark .badge-success {
+  background: #065f46;
+  color: #a7f3d0;
+}
+
+.dark .badge-error {
+  background: #7f1d1d;
+  color: #fca5a5;
+}
+
+.dark .badge-warning {
+  background: #78350f;
+  color: #fcd34d;
+}
+
+.dark .badge-info {
+  background: #1e3a8a;
+  color: #93c5fd;
+}
+
+/* 스크롤바 */
+.dark ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0f172a;
+  border-radius: 6px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 6px;
+  border: 2px solid #0f172a;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+.dark * {
+  scrollbar-color: #475569 #0f172a;
+  scrollbar-width: thin;
+}
+
+/* 링크 */
+.dark a {
+  color: #60a5fa;
+}
+
+.dark a:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}
+
+/* 선택 텍스트 */
+.dark ::selection {
+  background: #3b82f6;
+  color: white;
+}
+
+/* 포커스 아웃라인 */
+.dark button:focus-visible,
+.dark input:focus-visible,
+.dark textarea:focus-visible,
+.dark select:focus-visible,
+.dark a:focus-visible,
+.dark [tabindex]:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+/* 체크박스와 라디오 버튼 */
+.dark input[type="checkbox"],
+.dark input[type="radio"] {
+  background: #1e293b;
+  border-color: #475569;
+}
+
+.dark input[type="checkbox"]:checked,
+.dark input[type="radio"]:checked {
+  background: #3b82f6;
+  border-color: #3b82f6;
+}
+
+/* Select 드롭다운 */
+.dark select {
+  background: #1e293b;
+  border-color: #475569;
+  color: #f1f5f9;
+}
+
+.dark select option {
+  background: #1e293b;
+  color: #f1f5f9;
+}
+
+/* 파일 업로드 영역 */
+.dark .dropzone {
+  background: #1e293b;
+  border: 2px dashed #475569;
+  color: #e2e8f0;
+}
+
+.dark .dropzone:hover {
+  background: #334155;
+  border-color: #64748b;
+}
+
+.dark .dropzone.active {
+  background: #1e3a8a;
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.2);
+}
+
+/* 텍스트 색상 계층 */
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4,
+.dark h5,
+.dark h6 {
+  color: #f1f5f9;
+}
+
+.dark p {
+  color: #cbd5e1;
+}
+
+.dark .text-muted {
+  color: #64748b !important;
+}
+
+.dark .text-secondary {
+  color: #94a3b8 !important;
+}
+
+.dark label {
+  color: #cbd5e1;
+}
+
+/* Tailwind 클래스 오버라이드 */
+.dark .bg-white {
+  background-color: #1e293b !important;
+}
+
+.dark .bg-gray-50 {
+  background-color: #0f172a !important;
+}
+
+.dark .bg-gray-100 {
+  background-color: #1e293b !important;
+}
+
+.dark .bg-background {
+  background-color: #0f172a !important;
+}
+
+.dark .bg-card {
+  background-color: #1e293b !important;
+}
+
+/* 배경 그라데이션 및 색상 오버라이드 */
+html.dark .bg-gradient-to-b,
+html.dark .bg-gradient-to-t,
+html.dark .bg-gradient-to-r,
+html.dark .bg-gradient-to-l,
+.dark .bg-gradient-to-b,
+.dark .bg-gradient-to-t,
+.dark .bg-gradient-to-r,
+.dark .bg-gradient-to-l {
+  background-image: none !important;
+  background: #0f172a !important;
+}
+
+/* 페이지 전체 배경 강제 변경 */
+html.dark {
+  background: #0f172a !important;
+  min-height: 100vh;
+}
+
+html.dark body {
+  background: #0f172a !important;
+  min-height: 100vh;
+}
+
+/* Next.js 앱 래퍼 */
+html.dark body > div:first-child {
+  background: #0f172a !important;
+  min-height: 100vh;
+}
+
+.dark .text-gray-900 {
+  color: #f1f5f9 !important;
+}
+
+.dark .text-gray-700 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-gray-600 {
+  color: #94a3b8 !important;
+}
+
+.dark .text-gray-500 {
+  color: #64748b !important;
+}
+
+.dark .border-gray-200 {
+  border-color: #334155 !important;
+}
+
+.dark .border-gray-300 {
+  border-color: #475569 !important;
+}

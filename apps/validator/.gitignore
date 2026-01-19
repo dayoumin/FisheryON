@@ -1,0 +1,98 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+scripts/lpsn-sync/node_modules/
+scripts/lpsn-sync/package-lock.json
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Electron 빌드 결과물
+dist/
+dist-minimal/
+release/
+*.exe
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+*.snap
+*.nupkg
+
+# 빌드 관련 파일
+build-package.json
+build.js
+electron-packager-build.js
+minimal-build.js
+debug-build.bat
+temp-build/
+
+# Tauri 빌드 결과물
+src-tauri/target/
+src-tauri/gen/
+
+# 임시 파일
+npm-list.json
+npm-list-test.json
+package-lock.json.backup
+public/favicon_io (1)/
+
+# 테스트 파일 및 디버그 파일
+test-*.js
+test-*.html
+debug-*.js
+*.png
+!public/**/*.png
+!docs/**/*.png
+
+# 임시 Excel 샘플 파일
+파일_*.xlsx
+학명_*.xlsx
+
+# 문서 파일 (README 제외)
+*.md
+!README.md
+
+# dashboard standalone project
+dashboard-standalone/
+dashboard-standalone/
+
+# 내 비밀 코드 (GitHub에 업로드 안됨)
+app/lib/my-secrets/
+scripts/my-private/
+
+# 시스템 분석 문서 (GitHub 업로드 제외)
+오타검증시스템_동작원리.md
+
+# 대용량 데이터 파일들 (CoL 180만 학명 데이터)
+public/data/col-typo-index.json
+public/data/col-species.db
+public/data/col-species-optimized.db
+*.db
+
+# Re-include CoL typo index for deployment (override previous ignore)
+!public/data/col-typo-index.json
+
+.env*.local
+# Test commit after feedback-check removal

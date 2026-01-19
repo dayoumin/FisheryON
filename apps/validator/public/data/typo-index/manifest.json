@@ -1,0 +1,168 @@
+{
+  "version": "2.0",
+  "algorithm": "primary(3+3) + secondary(5) for buckets >= 100",
+  "createdAt": "2025-11-11T05:01:11.654Z",
+  "source": "CoL (Catalogue of Life)",
+  "totalSpecies": 1559649,
+  "totalKeys": 336126,
+  "flatKeys": 334591,
+  "nestedKeys": 1535,
+  "alphabet": {
+    "a": {
+      "keys": 35697,
+      "species": 162723,
+      "fileSize": 4986754,
+      "url": "/data/typo-index/a.json"
+    },
+    "b": {
+      "keys": 15417,
+      "species": 58323,
+      "fileSize": 1875531,
+      "url": "/data/typo-index/b.json"
+    },
+    "c": {
+      "keys": 28583,
+      "species": 179663,
+      "fileSize": 5268265,
+      "url": "/data/typo-index/c.json"
+    },
+    "d": {
+      "keys": 15989,
+      "species": 70683,
+      "fileSize": 2200857,
+      "url": "/data/typo-index/d.json"
+    },
+    "e": {
+      "keys": 21361,
+      "species": 89534,
+      "fileSize": 2781121,
+      "url": "/data/typo-index/e.json"
+    },
+    "f": {
+      "keys": 6585,
+      "species": 19194,
+      "fileSize": 669394,
+      "url": "/data/typo-index/f.json"
+    },
+    "g": {
+      "keys": 12471,
+      "species": 44680,
+      "fileSize": 1453697,
+      "url": "/data/typo-index/g.json"
+    },
+    "h": {
+      "keys": 15484,
+      "species": 82223,
+      "fileSize": 2493500,
+      "url": "/data/typo-index/h.json"
+    },
+    "i": {
+      "keys": 8140,
+      "species": 22132,
+      "fileSize": 768957,
+      "url": "/data/typo-index/i.json"
+    },
+    "j": {
+      "keys": 2711,
+      "species": 5280,
+      "fileSize": 207925,
+      "url": "/data/typo-index/j.json"
+    },
+    "k": {
+      "keys": 5772,
+      "species": 10662,
+      "fileSize": 438111,
+      "url": "/data/typo-index/k.json"
+    },
+    "l": {
+      "keys": 17364,
+      "species": 81764,
+      "fileSize": 2496655,
+      "url": "/data/typo-index/l.json"
+    },
+    "m": {
+      "keys": 19454,
+      "species": 108400,
+      "fileSize": 3240618,
+      "url": "/data/typo-index/m.json"
+    },
+    "n": {
+      "keys": 12376,
+      "species": 51626,
+      "fileSize": 1657128,
+      "url": "/data/typo-index/n.json"
+    },
+    "o": {
+      "keys": 15556,
+      "species": 51344,
+      "fileSize": 1698096,
+      "url": "/data/typo-index/o.json"
+    },
+    "p": {
+      "keys": 28452,
+      "species": 215557,
+      "fileSize": 6311129,
+      "url": "/data/typo-index/p.json"
+    },
+    "q": {
+      "keys": 740,
+      "species": 2082,
+      "fileSize": 76142,
+      "url": "/data/typo-index/q.json"
+    },
+    "r": {
+      "keys": 10446,
+      "species": 37960,
+      "fileSize": 1239217,
+      "url": "/data/typo-index/r.json"
+    },
+    "s": {
+      "keys": 24989,
+      "species": 123414,
+      "fileSize": 3783031,
+      "url": "/data/typo-index/s.json"
+    },
+    "t": {
+      "keys": 18918,
+      "species": 91970,
+      "fileSize": 2825698,
+      "url": "/data/typo-index/t.json"
+    },
+    "u": {
+      "keys": 3542,
+      "species": 9098,
+      "fileSize": 322617,
+      "url": "/data/typo-index/u.json"
+    },
+    "v": {
+      "keys": 4540,
+      "species": 12537,
+      "fileSize": 435182,
+      "url": "/data/typo-index/v.json"
+    },
+    "w": {
+      "keys": 2621,
+      "species": 4851,
+      "fileSize": 202621,
+      "url": "/data/typo-index/w.json"
+    },
+    "x": {
+      "keys": 2810,
+      "species": 10942,
+      "fileSize": 350636,
+      "url": "/data/typo-index/x.json"
+    },
+    "y": {
+      "keys": 1317,
+      "species": 2090,
+      "fileSize": 91064,
+      "url": "/data/typo-index/y.json"
+    },
+    "z": {
+      "keys": 4791,
+      "species": 10689,
+      "fileSize": 398261,
+      "url": "/data/typo-index/z.json"
+    }
+  }
+}

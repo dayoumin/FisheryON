@@ -1,0 +1,22 @@
+{
+  "request": {
+    "scientificName": "Sebastes schlegelii",
+    "synonyms": [],
+    "sources": [
+      "bhl"
+    ],
+    "maxResults": 5
+  },
+  "result": {
+    "scientificName": "Sebastes schlegelii",
+    "totalFound": 0,
+    "items": [],
+    "errors": [
+      {
+        "source": "bhl",
+        "error": "Unexpected end of JSON input"
+      }
+    ]
+  },
+  "searchedAt": "2026-01-14T02:17:18.519Z"
+}

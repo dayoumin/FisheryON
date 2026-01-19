@@ -1,0 +1,307 @@
+{
+  "request": {
+    "scientificName": "Lateolabrax japonicus",
+    "synonyms": [],
+    "maxResults": 20,
+    "searchStrategy": "both"
+  },
+  "result": {
+    "scientificName": "Lateolabrax japonicus",
+    "totalFound": 20,
+    "items": [
+      {
+        "id": "cinii_1390009226626310400_27",
+        "source": "cinii",
+        "title": "魚類の所謂血合の糖原量に就て",
+        "authors": [
+          "荻須 廉"
+        ],
+        "year": 1937,
+        "journal": "動物学雑誌",
+        "volume": "49",
+        "pages": "251-255",
+        "url": "https://cir.nii.ac.jp/crid/1390009226626310400",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_2",
+        "source": "jstage",
+        "title": "Growth of Japanese Principal Fish\n      日本産主要魚類の成長",
+        "authors": [],
+        "year": 1950,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/16/6/16_6_256/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/16/6/16_6_256/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1572543024118271104_1",
+        "source": "cinii",
+        "title": "Growth of Japanese principal fish II Lateolabrax japonicus",
+        "authors": [
+          "YASUDA H."
+        ],
+        "year": 1950,
+        "journal": "Nippon Suisan Gakkaishi",
+        "volume": "16",
+        "pages": "256-258",
+        "url": "https://cir.nii.ac.jp/crid/1572543024118271104",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206408331008_41",
+        "source": "cinii",
+        "title": "魚類筋線維の比較組織學的研究",
+        "authors": [
+          "植松 平馬"
+        ],
+        "year": 1951,
+        "journal": "Ａｒｃｈｉｖｕｍ　ｈｉｓｔｏｌｏｇｉｃｕｍ　ｊａｐｏｎｉｃｕｍ",
+        "volume": "3",
+        "pages": "1-9",
+        "url": "https://cir.nii.ac.jp/crid/1390001206408331008",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_1",
+        "source": "jstage",
+        "title": "On the Senses of Food-searching in Lateolabrax Japonicus (TEMMINCK &amp; SHLEGEL)\n      ススキ幼魚の攝餌感覺",
+        "authors": [],
+        "year": 1952,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/17/10/17_10_296/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/17/10/17_10_296/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390282681392770560_25",
+        "source": "cinii",
+        "title": "ススキ幼魚の攝餌感覺",
+        "authors": [
+          "田村 保"
+        ],
+        "year": 1952,
+        "journal": "日本水産学会誌",
+        "volume": "17",
+        "pages": "296-300",
+        "url": "https://cir.nii.ac.jp/crid/1390282681392770560",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_7",
+        "source": "jstage",
+        "title": "On the Two New Myxosporidia, Chloromyxum musculoliquefaciens sp. nov. and Neochloromyxum cruciformum gen. et sp. nov., From the Jellied Muscle of Swordfish, Xiphias gladius Linne, and Common Japanese Sea-Bass, Lateolabrax japonicus (TEMMINK et SCHLEGEL)",
+        "authors": [],
+        "year": 1954,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/20/6/20_6_469/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/20/6/20_6_469/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_11",
+        "source": "jstage",
+        "title": "How Do Fish Select Positions and Kinds of the Bags When Entering into &ldquo;Masu-Ami&rdquo; ?-II\n      桝網にはいる魚は嚢の位置・嚢の種類をどのように選択するか-II",
+        "authors": [],
+        "year": 1954,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/19/10/19_10_1032/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/19/10/19_10_1032/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1570572700500266880_23",
+        "source": "cinii",
+        "title": "On the two new myxosporidia, Chloromyxum musculoliquefaciens sp. nov. and Neochloromyxum cruciformum gen. et sp. nov., from the jellied muscle of swordfish, Xiphias gladius Linne, and common Japanese sea-bass, Lateolabrax japonicus (Temminck et Schlegel)",
+        "authors": [
+          "MATSUMOTO K."
+        ],
+        "year": 1954,
+        "journal": "Bull. Jap. Soc. Sci. Fish.",
+        "volume": "20",
+        "pages": "469-478",
+        "url": "https://cir.nii.ac.jp/crid/1570572700500266880",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390001206415686016_35",
+        "source": "cinii",
+        "title": "桝網にはいる魚は嚢の位置・嚢の種類をどのように選択するか-II",
+        "authors": [
+          "宮本 秀明",
+          "塩田 衛二"
+        ],
+        "year": 1954,
+        "journal": "日本水産学会誌",
+        "volume": "19",
+        "pages": "1032-1046",
+        "url": "https://cir.nii.ac.jp/crid/1390001206415686016",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1573387450325014016_12",
+        "source": "cinii",
+        "title": "On the egg development and larvae of a Japanese sea bass, Lateolabrax japonicus (Cuvier)",
+        "authors": [
+          "MITO S"
+        ],
+        "year": 1957,
+        "journal": "Sci Bull Fac Agric Kyushu Univ",
+        "volume": "16",
+        "pages": "115-124",
+        "url": "https://cir.nii.ac.jp/crid/1573387450325014016",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1572261549139536512_17",
+        "source": "cinii",
+        "title": "On the egg development and larvae of a Japanese sea bass, Lateolabrax japonicus(Cuvier)",
+        "authors": [
+          "MITO S."
+        ],
+        "year": 1957,
+        "journal": "Sci.Bull.Fac.Agri, Kyushu Univ.",
+        "volume": "16",
+        "pages": "115-124",
+        "url": "https://cir.nii.ac.jp/crid/1572261549139536512",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1390572174790900096_24",
+        "source": "cinii",
+        "title": "スズキの卵発生と幼期",
+        "authors": [
+          "水戸 敏"
+        ],
+        "year": 1957,
+        "journal": "九州大學農學部學藝雜誌",
+        "volume": "16",
+        "pages": "115-124",
+        "url": "https://cir.nii.ac.jp/crid/1390572174790900096",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_3",
+        "source": "jstage",
+        "title": "ECOLOGICAL STUDIES ON THE JAPANESE SEA-BASS, LATEOLABRAX JAPONICUS-II\n      スズキの生態学的研究-II",
+        "authors": [],
+        "year": 1962,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/28/9/28_9_857/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/28/9/28_9_857/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_4",
+        "source": "jstage",
+        "title": "ECOLOGICAL STUDIES ON THE JAPANESE SEA-BASS, LATEOLABRAX JAPONICUS-I\n      スズキの生態学的研究-I",
+        "authors": [],
+        "year": 1962,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/28/9/28_9_851/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/28/9/28_9_851/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_5",
+        "source": "jstage",
+        "title": "ECOLOGICAL STUDIES ON THE JAPANESE SEA-BASS, LATEOLABRAX JAPONICUS-III\n      スズキの生態学的研究-III",
+        "authors": [],
+        "year": 1962,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/28/10/28_10_949/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/28/10/28_10_949/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "cinii_1570291224304585600_32",
+        "source": "cinii",
+        "title": "Ecological studies on the Japanese sea-bass, Lateolabrax japonicus-II growth",
+        "authors": [
+          "HATANAKA M."
+        ],
+        "year": 1962,
+        "journal": "Nippon Suisan Gakkaishi",
+        "volume": "28",
+        "pages": "857-861",
+        "url": "https://cir.nii.ac.jp/crid/1570291224304585600",
+        "searchedName": "Lateolabrax japonicus",
+        "relevanceScore": 0.7,
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_8",
+        "source": "jstage",
+        "title": "STUDIES ON CHITINOLYTIC ENZYME IN DIGESTIVE TRACTS OF JAPANESE SEA-BASS, LATEOLABRAX JAPONICUS-I\n      スズキの消化管におけるキチン分解作用に関する研究-I",
+        "authors": [],
+        "year": 1964,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/30/3/30_3_262/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/30/3/30_3_262/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_9",
+        "source": "jstage",
+        "title": "STUDIES ON CHITINOLYTIC ENZYME PRESENT IN AQUATIC ANIMALS-II\n      水産動物のキチン分解酵素に関する研究-II",
+        "authors": [],
+        "year": 1964,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/30/6/30_6_490/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/30/6/30_6_490/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      },
+      {
+        "id": "jstage_1_12",
+        "source": "jstage",
+        "title": "STUDIES ON CHITIN-DECOMPOSING BACTERIA PRESENT IN THE DIGESTIVE TRACT OF AQUATIC ANIMALS-I\n      水産動物の消化管に存在するキチン分解細菌に関する研究-I",
+        "authors": [],
+        "year": 1964,
+        "journal": "NIPPON SUISAN GAKKAISHI\n      日本水産学会誌",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/30/11/30_11_926/_article\n      https://www.jstage.jst.go.jp/article/suisan1932/30/11/30_11_926/_article/-char/ja/",
+        "searchedName": "Lateolabrax japonicus",
+        "pdfDownloaded": false,
+        "analyzed": false
+      }
+    ],
+    "errors": []
+  },
+  "searchedAt": "2026-01-16T02:09:06.577Z"
+}

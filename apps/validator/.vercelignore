@@ -1,0 +1,6 @@
+electron-main.js
+build/
+dist/
+*.md
+!README.md
+project-templates/
