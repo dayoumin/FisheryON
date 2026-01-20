@@ -3,48 +3,24 @@
  *
  * POST /api/first-record/literature
  * - OpenAlex (영문 논문)
+ * - GBIF (표본 기록)
+ * - OBIS (해양생물 출현)
  * - RISS (한국 논문) - API Key 필요
  */
 
 import { NextRequest, NextResponse } from 'next/server';
-import { searchOpenAlexBySynonyms } from '@/app/services/first-record/openalex';
-import { searchRissBySynonyms } from '@/app/services/first-record/riss';
-
-interface SearchOptions {
-  yearFrom?: number;
-  yearTo?: number;
-  includeKoreaKeyword?: boolean;
-  maxResultsPerSource?: number;
-}
+import { searchLiterature, getAvailableSources } from '@/app/services/first-record/literature';
+import type { CollectorOptions } from '@/app/services/first-record/literature';
 
 interface RequestBody {
   synonyms: string[];
-  options?: SearchOptions;
-  rissApiKey?: string;
-}
-
-// 통합 문헌 아이템 타입
-interface LiteratureItem {
-  id: string;
-  source: 'openalex' | 'riss';
-  title: string;
-  titleEng?: string;
-  authors: string[];
-  year: number | null;
-  journal?: string;
-  abstract?: string;
-  abstractEng?: string;
-  url: string;
-  pdfUrl?: string;
-  doi?: string;
-  citedByCount?: number;
-  searchedName: string;
+  options?: CollectorOptions;
 }
 
 export async function POST(request: NextRequest) {
   try {
     const body: RequestBody = await request.json();
-    const { synonyms, options = {}, rissApiKey } = body;
+    const { synonyms, options = {} } = body;
 
     if (!synonyms || !Array.isArray(synonyms) || synonyms.length === 0) {
       return NextResponse.json(
@@ -53,96 +29,43 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { yearFrom, yearTo, includeKoreaKeyword = true, maxResultsPerSource = 10 } = options;
+    // 유효명 (첫번째)과 이명들 (나머지) 분리
+    const [validName, ...synonymList] = synonyms;
 
-    const results: LiteratureItem[] = [];
-    const errors: Array<{ source: string; error: string }> = [];
+    // 소스 선택 (기본: 사용 가능한 모든 소스)
+    const selectedSources = options.sources || getAvailableSources();
 
-    // 1. OpenAlex 검색 (영문 논문)
-    try {
-      console.log('[Literature API] Searching OpenAlex...');
-      const openAlexResults = await searchOpenAlexBySynonyms(synonyms, {
-        yearFrom,
-        yearTo,
-        includeKoreaKeyword,
-        maxResultsPerSynonym: Math.ceil(maxResultsPerSource / synonyms.length),
-      });
+    // Session ID 생성 (진행 상황 추적용)
+    const sessionId = crypto.randomUUID();
 
-      for (const item of openAlexResults) {
-        results.push({
-          id: item.id,
-          source: 'openalex',
-          title: item.title,
-          authors: item.authors,
-          year: item.year,
-          journal: item.journal,
-          abstract: item.abstract,
-          url: item.url,
-          pdfUrl: item.pdfUrl,
-          doi: item.doi,
-          citedByCount: item.citedByCount,
-          searchedName: item.searchedName,
-        });
-      }
+    console.log(`[Literature API] Searching: ${validName} with ${synonymList.length} synonyms`);
+    console.log(`[Literature API] Sources: ${selectedSources.join(', ')}`);
+    console.log(`[Literature API] Session ID: ${sessionId}`);
 
-      console.log(`[Literature API] OpenAlex: ${openAlexResults.length} results`);
-    } catch (error) {
-      const errorMsg = error instanceof Error ? error.message : 'OpenAlex 검색 실패';
-      console.error('[Literature API] OpenAlex error:', errorMsg);
-      errors.push({ source: 'openalex', error: errorMsg });
+    // 통합 검색
+    const { items, errors } = await searchLiterature(validName, synonymList, {
+      ...options,
+      sources: selectedSources,
+      sessionId,
+    });
+
+    // 소스별 결과 카운트
+    const sourceCounts: Record<string, number> = {};
+    for (const source of selectedSources) {
+      sourceCounts[source] = items.filter(item => item.source === source).length;
     }
 
-    // 2. RISS 검색 (한국 논문) - API Key가 있을 때만
-    if (rissApiKey) {
-      try {
-        console.log('[Literature API] Searching RISS...');
-        const rissResults = await searchRissBySynonyms(synonyms, {
-          apiKey: rissApiKey,
-          yearFrom,
-          yearTo,
-          maxResultsPerSynonym: Math.ceil(maxResultsPerSource / synonyms.length),
-        });
-
-        for (const item of rissResults) {
-          results.push({
-            id: item.id,
-            source: 'riss',
-            title: item.title,
-            titleEng: item.titleEng,
-            authors: item.authors,
-            year: item.year,
-            journal: item.journal,
-            abstract: item.abstract,
-            abstractEng: item.abstractEng,
-            url: item.url,
-            searchedName: item.searchedName,
-          });
-        }
-
-        console.log(`[Literature API] RISS: ${rissResults.length} results`);
-      } catch (error) {
-        const errorMsg = error instanceof Error ? error.message : 'RISS 검색 실패';
-        console.error('[Literature API] RISS error:', errorMsg);
-        errors.push({ source: 'riss', error: errorMsg });
-      }
-    } else {
-      console.log('[Literature API] RISS skipped (no API key)');
-    }
-
-    // 연도순 정렬 (오래된 것 먼저)
-    results.sort((a, b) => (a.year || 9999) - (b.year || 9999));
+    console.log(`[Literature API] Total results: ${items.length}`);
+    console.log(`[Literature API] Source counts:`, sourceCounts);
 
     return NextResponse.json({
       success: true,
-      totalFound: results.length,
-      items: results,
-      sources: {
-        openalex: results.filter(r => r.source === 'openalex').length,
-        riss: results.filter(r => r.source === 'riss').length,
-      },
+      sessionId, // 프론트엔드에서 진행 상황 조회용
+      totalFound: items.length,
+      items,
+      sources: sourceCounts,
       errors: errors.length > 0 ? errors : undefined,
     });
-
   } catch (error) {
     console.error('[Literature API] Error:', error);
 
@@ -158,4 +81,16 @@ export async function POST(request: NextRequest) {
       { status: 500 }
     );
   }
+}
+
+/**
+ * GET: 사용 가능한 문헌 소스 조회
+ */
+export async function GET() {
+  const availableSources = getAvailableSources();
+
+  return NextResponse.json({
+    success: true,
+    sources: availableSources,
+  });
 }

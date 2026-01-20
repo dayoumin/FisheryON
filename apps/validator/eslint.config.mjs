@@ -34,6 +34,12 @@ const eslintConfig = [
       'fix-transparent-bg.js',
       // Temporary analysis scripts
       'temp-*.js',
+      // Development/test scripts
+      'scripts/**/*',
+      // Test files
+      '__tests__/**/*',
+      // Next.js generated types (triple-slash reference)
+      'next-env.d.ts',
     ],
   },
   {

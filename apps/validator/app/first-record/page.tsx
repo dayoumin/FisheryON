@@ -1,657 +1,1142 @@
+/**
+ * 최초기록 페이지 - Ollama 통합 4단계 탭 UI
+ *
+ * Tab 1: 학명 입력 + 검색 전략 선택
+ * Tab 2: 문헌 검색 진행 + 결과
+ * Tab 3: AI 분석 진행 + 결과
+ * Tab 4: 최종 확인 + 다운로드
+ */
+
 'use client';
 
-import { useState, useCallback, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
-import { Textarea } from '@/components/ui/textarea';
 import { Badge } from '@/components/ui/badge';
 import { Checkbox } from '@/components/ui/checkbox';
+import { Label } from '@/components/ui/label';
+import { Progress } from '@/components/ui/progress';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
+import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from '@/components/ui/collapsible';
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@/components/ui/select';
+import type { Synonym } from '@/app/types/first-record';
 import {
   BookOpen,
   Search,
-  FileSpreadsheet,
+  Brain,
+  Loader2,
   ExternalLink,
   ChevronDown,
-  Loader2,
-  AlertCircle,
+  MapPin,
+  Calendar,
+  Download,
+  AlertTriangle,
   CheckCircle2,
-  Upload,
-  RotateCcw,
-  Copy,
-  Library,
-  FileText,
 } from 'lucide-react';
-import type { BatchItemWithLiterature, LiteratureItem } from '@/app/types/first-record';
+import type {
+  LiteratureItemWithAnalysis,
+  SearchProgress,
+  LiteratureAnalysisResult,
+} from '@/app/types/first-record';
+import {
+  buildAbstractAnalysisPrompt,
+  parseAnalysisResponse,
+  type AbstractAnalysisRequest,
+} from '@/app/services/first-record/llm';
 
-type BatchItemStatus = 'pending' | 'processing' | 'completed' | 'error';
-type LiteratureStatus = 'idle' | 'searching' | 'completed' | 'error';
+// (검색 전략 프리셋 제거 - 키워드 기반 검색으로 대체)
 
 export default function FirstRecordPage() {
-  // 상태 관리
-  const [items, setItems] = useState<BatchItemWithLiterature[]>([]);
-  const [status, setStatus] = useState<'idle' | 'running' | 'completed'>('idle');
-  const [manualInput, setManualInput] = useState('');
-  const [includeKoreaKeywords, setIncludeKoreaKeywords] = useState(true);
-  const [yearFrom, setYearFrom] = useState('');
-  const [yearTo, setYearTo] = useState('');
+  // 현재 탭 (4단계)
+  const [currentTab, setCurrentTab] = useState<'input' | 'search' | 'analysis' | 'confirm'>('input');
 
-  const fileInputRef = useRef<HTMLInputElement>(null);
-  const abortRef = useRef<AbortController | null>(null);
+  // Step 1: 학명 입력
+  const [scientificName, setScientificName] = useState('');
 
-  const completed = items.filter(i => i.status === 'completed').length;
-  const hasItems = items.length > 0;
+  // 이명 검색 옵션
+  const [skipSynonymSearch, setSkipSynonymSearch] = useState(false);
 
-  // 파일 업로드 핸들러
-  const handleFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
+  // 키워드 설정
+  const [keywords, setKeywords] = useState('');
+  const [keywordOperator, setKeywordOperator] = useState<'AND' | 'OR'>('OR');
+  const [excludeKeywords, setExcludeKeywords] = useState('');
 
-    const text = await file.text();
-    const lines = text.split('\n')
-      .map(line => line.split(',')[0]?.trim() || line.trim())
-      .filter(line => line && !line.toLowerCase().includes('scientific'));
+  // DB 및 검색 옵션
+  const [selectedDatabases, setSelectedDatabases] = useState({
+    openalex: true,
+    gbif: true,
+    obis: true,
+  });
+  const [yearFrom, setYearFrom] = useState<number | ''>('');
+  const [yearTo, setYearTo] = useState<number | ''>('');
+  const [maxResultsPerSource, setMaxResultsPerSource] = useState(200);
+  const [includeKoreaKeyword, setIncludeKoreaKeyword] = useState(true);
 
-    if (lines.length === 0) {
-      alert('파일에서 학명을 찾을 수 없습니다.');
+  // Step 2: 검색 & 분석
+  const [isSearching, setIsSearching] = useState(false);
+  const [searchResults, setSearchResults] = useState<LiteratureItemWithAnalysis[]>([]);
+  const [searchProgress, setSearchProgress] = useState<SearchProgress | null>(null);
+  const pollingIntervalRef = useRef<NodeJS.Timeout | null>(null);
+
+  // Ollama 상태
+  const [ollamaConnected, setOllamaConnected] = useState<boolean | null>(null);
+  const [ollamaModel, setOllamaModel] = useState('qwen2.5:7b');
+
+  // 분석 상태
+  const [isAnalyzing, setIsAnalyzing] = useState(false);
+  const [analyzedCount, setAnalyzedCount] = useState(0);
+  const [totalToAnalyze, setTotalToAnalyze] = useState(0);
+  const [analysisResults, setAnalysisResults] = useState<Map<string, LiteratureAnalysisResult>>(new Map());
+
+  // Ollama 연결 확인
+  useEffect(() => {
+    checkOllamaConnection();
+  }, []);
+
+  async function checkOllamaConnection() {
+    try {
+      const response = await fetch('http://localhost:11434/api/tags');
+      if (response.ok) {
+        const data = await response.json();
+        setOllamaConnected(true);
+        // 사용 가능한 모델 확인
+        const models = data.models || [];
+        const hasQwen = models.some((m: { name: string }) => m.name.includes('qwen2.5:7b'));
+        if (!hasQwen && models.length > 0) {
+          setOllamaModel(models[0].name);
+        }
+      } else {
+        setOllamaConnected(false);
+      }
+    } catch {
+      setOllamaConnected(false);
+    }
+  }
+
+  // 진행 상황 폴링
+  useEffect(() => {
+    if (pollingIntervalRef.current) {
+      clearInterval(pollingIntervalRef.current);
+      pollingIntervalRef.current = null;
+    }
+
+    if (!searchProgress?.sessionId || searchProgress.isComplete) {
       return;
     }
 
-    setItems(lines.map((name, i) => ({
-      id: `file-${i}-${Date.now()}`,
-      inputName: name,
-      status: 'pending' as BatchItemStatus,
-    })));
-    setStatus('idle');
-
-    if (fileInputRef.current) fileInputRef.current.value = '';
-  };
-
-  // 수동 입력 추가
-  const handleAdd = () => {
-    const names = manualInput.split('\n').map(n => n.trim()).filter(Boolean);
-    if (!names.length) return;
-
-    setItems(prev => [
-      ...prev,
-      ...names.map((name, i) => ({
-        id: `manual-${i}-${Date.now()}`,
-        inputName: name,
-        status: 'pending' as BatchItemStatus,
-      }))
-    ]);
-    setManualInput('');
-  };
-
-  // 검색 실행
-  const runSearch = useCallback(async () => {
-    if (!items.length) return;
-    abortRef.current = new AbortController();
-    setStatus('running');
-
-    for (const item of items.filter(i => i.status === 'pending')) {
-      if (abortRef.current.signal.aborted) break;
-
-      setItems(prev => prev.map(i =>
-        i.id === item.id ? { ...i, status: 'processing' as BatchItemStatus } : i
-      ));
-
+    pollingIntervalRef.current = setInterval(async () => {
       try {
-        const res = await fetch('/api/first-record/search', {
+        const response = await fetch(
+          `/api/first-record/literature/progress/${searchProgress.sessionId}`
+        );
+        if (response.ok) {
+          const data = await response.json();
+          if (data.success && data.progress) {
+            setSearchProgress(data.progress);
+            if (data.progress.isComplete && pollingIntervalRef.current) {
+              clearInterval(pollingIntervalRef.current);
+              pollingIntervalRef.current = null;
+            }
+          }
+        }
+      } catch (error) {
+        console.error('Progress polling error:', error);
+      }
+    }, 500);
+
+    return () => {
+      if (pollingIntervalRef.current) {
+        clearInterval(pollingIntervalRef.current);
+        pollingIntervalRef.current = null;
+      }
+    };
+  }, [searchProgress?.sessionId, searchProgress?.isComplete]);
+
+  // Tab 1 → Tab 2: 검색 시작
+  const handleSearch = async () => {
+    if (!scientificName.trim()) {
+      alert('학명을 입력하세요');
+      return;
+    }
+
+    const selectedSources = Object.entries(selectedDatabases)
+      .filter(([, enabled]) => enabled)
+      .map(([source]) => source);
+
+    if (selectedSources.length === 0) {
+      alert('최소 하나의 데이터베이스를 선택해주세요');
+      return;
+    }
+
+    // 탭 2로 이동
+    setCurrentTab('search');
+    setIsSearching(true);
+    setSearchResults([]);
+    setSearchProgress(null);
+    setAnalysisResults(new Map());
+
+    // 낙관적 UI: 즉시 가짜 진행 상황 표시
+    const optimisticProgress: SearchProgress = {
+      sessionId: 'optimistic',
+      sources: {},
+      totalResults: 0,
+      completedSources: 0,
+      totalSources: selectedSources.length,
+      isComplete: false,
+    };
+
+    selectedSources.forEach(source => {
+      optimisticProgress.sources[source] = {
+        status: 'pending',
+        resultCount: 0,
+        elapsed: 0,
+      };
+    });
+
+    setSearchProgress(optimisticProgress);
+
+    // 가짜 진행 애니메이션 (500ms마다 랜덤 소스 업데이트)
+    const animationTimer = setInterval(() => {
+      setSearchProgress(prev => {
+        if (!prev || prev.sessionId !== 'optimistic') {
+          clearInterval(animationTimer);
+          return prev;
+        }
+
+        // 랜덤 소스 선택
+        const sources = Object.keys(prev.sources);
+        const randomSource = sources[Math.floor(Math.random() * sources.length)];
+        const currentStatus = prev.sources[randomSource].status;
+
+        // pending → searching으로만 변경 (completed는 실제 결과에서만)
+        if (currentStatus === 'pending') {
+          return {
+            ...prev,
+            sources: {
+              ...prev.sources,
+              [randomSource]: {
+                status: 'searching',
+                resultCount: 0,
+                elapsed: 0,
+              },
+            },
+          };
+        }
+
+        return prev;
+      });
+    }, 500);
+
+    try {
+      let synonyms: string[] = [scientificName.trim()];
+
+      // Step 1: WoRMS 이명 검색 (선택적)
+      if (!skipSynonymSearch) {
+        const searchResponse = await fetch('/api/first-record/search', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            scientificName: item.inputName,
+            scientificName: scientificName.trim(),
             options: {
-              yearFrom: yearFrom ? parseInt(yearFrom) : undefined,
-              yearTo: yearTo ? parseInt(yearTo) : undefined,
-              includeKoreaKeywords,
-            }
+              yearFrom,
+              yearTo,
+              includeKoreaKeyword,
+            },
           }),
         });
 
-        if (res.status === 429) {
-          setItems(prev => prev.map(i =>
-            i.id === item.id ? {
-              ...i,
-              status: 'error' as BatchItemStatus,
-              error: '요청이 너무 많습니다. 잠시 후 다시 시도해주세요.'
-            } : i
-          ));
-          await new Promise(r => setTimeout(r, 3000));
-          continue;
+        if (!searchResponse.ok) {
+          const error = await searchResponse.json();
+          throw new Error(error.error || 'WoRMS 검색 실패');
         }
 
-        const data = await res.json();
+        const searchData = await searchResponse.json();
 
-        setItems(prev => prev.map(i =>
-          i.id === item.id ? {
-            ...i,
-            status: data.success ? 'completed' as BatchItemStatus : 'error' as BatchItemStatus,
-            acceptedName: data.acceptedName,
-            aphiaId: data.aphiaId,
-            synonymCount: data.synonyms?.length,
-            synonyms: data.synonyms,
-            searchUrls: data.searchUrls,
-            error: data.error,
-          } : i
-        ));
-      } catch {
-        setItems(prev => prev.map(i =>
-          i.id === item.id ? { ...i, status: 'error' as BatchItemStatus, error: '네트워크 오류' } : i
-        ));
+        if (!searchData.success) {
+          throw new Error(searchData.error || 'WoRMS에서 해당 학명을 찾을 수 없습니다.');
+        }
+
+        // 이명 목록 구성
+        synonyms = [
+          searchData.acceptedName,
+          ...(searchData.synonyms || []).map((s: Synonym) => s.name),
+        ];
       }
 
-      await new Promise(r => setTimeout(r, 500));
-    }
-    setStatus('completed');
-  }, [items, yearFrom, yearTo, includeKoreaKeywords]);
+      // Step 2: 문헌 검색
+      // 키워드 조합 처리
+      const keywordList = keywords
+        .split('\n')
+        .map(k => k.trim())
+        .filter(Boolean);
 
-  // 초기화
-  const reset = () => {
-    abortRef.current?.abort();
-    setItems([]);
-    setStatus('idle');
-  };
+      const excludeKeywordList = excludeKeywords
+        .split('\n')
+        .map(k => k.trim())
+        .filter(Boolean);
 
-  // 클립보드 복사
-  const copyToClipboard = async () => {
-    const completedItems = items.filter(i => i.status === 'completed');
-    if (!completedItems.length) return;
-
-    const text = completedItems.map(item => {
-      const synonymNames = item.synonyms?.map(s => s.name).join(', ') || '';
-      return `${item.inputName}\t${item.acceptedName || ''}\t${item.aphiaId || ''}\t${synonymNames}`;
-    }).join('\n');
-
-    const header = '입력학명\t유효학명\tAphiaID\t이명목록';
-    await navigator.clipboard.writeText(header + '\n' + text);
-    alert('클립보드에 복사되었습니다.');
-  };
-
-  // 문헌 검색
-  const searchLiterature = useCallback(async (itemId: string) => {
-    const item = items.find(i => i.id === itemId);
-    if (!item?.synonyms || item.synonyms.length === 0) return;
-
-    // 상태 업데이트: 검색 시작
-    setItems(prev => prev.map(i =>
-      i.id === itemId ? { ...i, literatureStatus: 'searching' as LiteratureStatus } : i
-    ));
-
-    try {
-      // 검색할 학명 목록 (유효명 + 이명)
-      const synonymNames = [
-        item.acceptedName || item.inputName,
-        ...item.synonyms.map(s => s.name)
-      ];
-
-      const res = await fetch('/api/first-record/literature', {
+      const literatureResponse = await fetch('/api/first-record/literature', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          synonyms: synonymNames,
+          synonyms,
           options: {
-            yearFrom: yearFrom ? parseInt(yearFrom) : undefined,
-            yearTo: yearTo ? parseInt(yearTo) : undefined,
-            includeKoreaKeyword: includeKoreaKeywords,
-            maxResultsPerSource: 20,
-          }
+            yearFrom,
+            yearTo,
+            includeKoreaKeyword,
+            sources: selectedSources,
+            maxResultsPerSource,
+            keywords: keywordList,
+            keywordOperator,
+            excludeKeywords: excludeKeywordList,
+          },
         }),
       });
 
-      const data = await res.json();
+      if (!literatureResponse.ok) {
+        throw new Error('문헌 검색 실패');
+      }
 
-      if (data.success) {
-        setItems(prev => prev.map(i =>
-          i.id === itemId ? {
-            ...i,
-            literatureStatus: 'completed' as LiteratureStatus,
-            literature: data.items,
-          } : i
-        ));
+      const literatureData = await literatureResponse.json();
+
+      if (!literatureData.success) {
+        throw new Error('문헌 검색 중 오류 발생');
+      }
+
+      // 애니메이션 중단
+      clearInterval(animationTimer);
+
+      // 최종 진행 상황 조회 (실제 결과로 교체)
+      if (literatureData.sessionId) {
+        try {
+          const progressResponse = await fetch(
+            `/api/first-record/literature/progress/${literatureData.sessionId}`
+          );
+          if (progressResponse.ok) {
+            const progressData = await progressResponse.json();
+            if (progressData.success && progressData.progress) {
+              setSearchProgress(progressData.progress);
+            }
+          }
+        } catch (error) {
+          console.error('Failed to fetch final progress:', error);
+        }
+      }
+
+      setSearchResults(literatureData.items || []);
+      setIsSearching(false);
+
+      if (literatureData.items.length === 0) {
+        alert('검색된 문헌이 없습니다. 검색 조건을 변경해보세요.');
+        setCurrentTab('input');
       } else {
-        throw new Error(data.error || '검색 실패');
+        // Tab 3 (분석)으로 이동
+        setCurrentTab('analysis');
+
+        // 검색 완료 후 자동으로 Ollama 분석 시작
+        if (ollamaConnected) {
+          await analyzeWithOllama(literatureData.items, synonyms);
+        } else {
+          alert('Ollama가 연결되지 않았습니다. 분석을 건너뜁니다.');
+        }
       }
     } catch (error) {
-      setItems(prev => prev.map(i =>
-        i.id === itemId ? {
-          ...i,
-          literatureStatus: 'error' as LiteratureStatus,
-          literatureError: error instanceof Error ? error.message : '검색 중 오류 발생',
-        } : i
-      ));
+      console.error('Search error:', error);
+      clearInterval(animationTimer);
+      setIsSearching(false);
+      setSearchProgress(null);
+      alert(error instanceof Error ? error.message : '검색 중 오류가 발생했습니다');
     }
-  }, [items, yearFrom, yearTo, includeKoreaKeywords]);
+  };
+
+  // Tab 2/3 → Tab 4: 분석 완료
+  async function analyzeWithOllama(
+    items: LiteratureItemWithAnalysis[],
+    synonyms: string[]
+  ) {
+    setIsAnalyzing(true);
+    setAnalyzedCount(0);
+    setTotalToAnalyze(items.length);
+
+    const results = new Map<string, LiteratureAnalysisResult>();
+
+    for (let i = 0; i < items.length; i++) {
+      const item = items[i];
+
+      try {
+        // 표본 데이터를 텍스트로 변환
+        const abstractText = convertItemToText(item);
+
+        const request: AbstractAnalysisRequest = {
+          title: item.title,
+          abstract: abstractText,
+          year: item.year,
+          scientificName: synonyms[0],
+          synonyms: synonyms.slice(1),
+        };
+
+        const prompt = buildAbstractAnalysisPrompt(request);
+
+        // Ollama API 호출
+        const response = await fetch('http://localhost:11434/api/generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            model: ollamaModel,
+            prompt: prompt,
+            stream: false,
+            options: {
+              temperature: 0.1,
+              num_predict: 2048,
+            },
+          }),
+        });
+
+        if (!response.ok) {
+          throw new Error(`Ollama API error: ${response.status}`);
+        }
+
+        const data = await response.json();
+        const llmResponse = data.response || '';
+
+        // 응답 파싱
+        const parsed = parseAnalysisResponse(llmResponse);
+
+        results.set(item.id, {
+          isCandidate: parsed.isCandidate,
+          confidence: parsed.confidence,
+          hasKoreaKeyword: parsed.hasKoreaKeyword,
+          hasFirstRecordKeyword: parsed.hasFirstRecordKeyword,
+          detectedLocality: parsed.detectedLocality ?? undefined,
+          relevantQuotes: parsed.relevantQuotes,
+          reasoning: parsed.reasoning,
+          processedAt: new Date(),
+          modelUsed: ollamaModel,
+        });
+
+        setAnalyzedCount(i + 1);
+        setAnalysisResults(new Map(results));
+
+        // Rate limit 방지 (500ms 대기)
+        if (i < items.length - 1) {
+          await delay(500);
+        }
+      } catch (error) {
+        console.error(`[Ollama] Analysis failed for item ${item.id}:`, error);
+        // 실패 시 기본 결과 추가
+        results.set(item.id, {
+          isCandidate: null,
+          confidence: 0,
+          hasKoreaKeyword: false,
+          hasFirstRecordKeyword: false,
+          relevantQuotes: [],
+          reasoning: error instanceof Error ? error.message : 'Analysis failed',
+          processedAt: new Date(),
+          modelUsed: ollamaModel,
+        });
+      }
+    }
+
+    setIsAnalyzing(false);
+    // 분석 완료 후 Tab 4로 이동
+    setCurrentTab('confirm');
+  }
+
+  function convertItemToText(item: LiteratureItemWithAnalysis): string {
+    if (item.source === 'gbif' || item.source === 'obis') {
+      return (
+        `Specimen record: ${item.title}. ` +
+        `Location: ${item.locality || 'Unknown'}. ` +
+        `Date: ${item.eventDate || 'Unknown'}. ` +
+        (item.coordinates
+          ? `Coordinates: ${item.coordinates.lat}, ${item.coordinates.lng}. `
+          : '') +
+        `Institution: ${item.institutionCode || 'Unknown'} ${item.catalogNumber || ''}`
+      );
+    }
+    return item.abstract || item.title;
+  }
+
+  function delay(ms: number): Promise<void> {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+  }
+
+  // 결과 다운로드
+  const handleDownload = () => {
+    const data = {
+      scientificName: scientificName.trim(),
+      searchOptions: {
+        skipSynonymSearch,
+        keywords: keywords.split('\n').filter(Boolean),
+        keywordOperator,
+        excludeKeywords: excludeKeywords.split('\n').filter(Boolean),
+        databases: selectedDatabases,
+        yearFrom,
+        yearTo,
+        maxResultsPerSource,
+        includeKoreaKeyword,
+      },
+      timestamp: new Date().toISOString(),
+      results: searchResults.map((item) => ({
+        ...item,
+        analysis: analysisResults.get(item.id),
+      })),
+    };
+
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `${scientificName.replace(/\s+/g, '_')}_analysis_${Date.now()}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  // 정렬된 결과 (후보 → 신뢰도 → 연도)
+  const sortedResults = [...searchResults].sort((a, b) => {
+    const aAnalysis = analysisResults.get(a.id);
+    const bAnalysis = analysisResults.get(b.id);
+
+    // 1. 후보 여부
+    const aCandidate = aAnalysis?.isCandidate === true ? 1 : 0;
+    const bCandidate = bAnalysis?.isCandidate === true ? 1 : 0;
+    if (bCandidate !== aCandidate) return bCandidate - aCandidate;
+
+    // 2. 신뢰도
+    const aConf = aAnalysis?.confidence ?? 0;
+    const bConf = bAnalysis?.confidence ?? 0;
+    if (Math.abs(bConf - aConf) > 0.05) return bConf - aConf;
+
+    // 3. 연도 (오래된 순)
+    return (a.year ?? 9999) - (b.year ?? 9999);
+  });
+
+  // 가장 오래된 후보
+  const candidates = sortedResults.filter(
+    (item) => analysisResults.get(item.id)?.isCandidate === true
+  );
+  const oldestCandidateYear =
+    candidates.length > 0 ? Math.min(...candidates.map((c) => c.year || 9999)) : null;
 
   return (
-    <div className="p-6 space-y-6 max-w-5xl mx-auto">
+    <div className="p-6 space-y-6 max-w-6xl mx-auto">
       {/* 헤더 */}
       <div>
         <h1 className="text-2xl font-bold flex items-center gap-2">
           <BookOpen className="h-6 w-6" />
-          최초기록
+          최초기록 문헌검색
         </h1>
         <p className="text-muted-foreground">
-          한국 최초 서식 기록 문헌 검색을 위한 이명 추출 및 검색 URL 생성
+          학명 입력 → 문헌 검색 → AI 분석 → 최종 확인
         </p>
       </div>
 
-      {/* 1. 입력 영역 */}
-      <Card>
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2 text-base">
-            <FileSpreadsheet className="h-5 w-5" />
-            학명 입력
-          </CardTitle>
-          <CardDescription>
-            파일을 업로드하거나 학명을 직접 입력하세요
-          </CardDescription>
-        </CardHeader>
-        <CardContent className="space-y-4">
-          {/* 파일 업로드 */}
-          <div>
-            <Label htmlFor="file-upload">파일 업로드 (CSV, TXT)</Label>
-            <div className="flex gap-2 mt-1">
-              <Input
-                id="file-upload"
-                type="file"
-                accept=".csv,.txt,.xlsx"
-                ref={fileInputRef}
-                onChange={handleFileUpload}
-                disabled={status === 'running'}
-                className="flex-1"
-              />
-            </div>
-          </div>
-
-          {/* 수동 입력 */}
-          <div>
-            <Label htmlFor="manual-input">직접 입력 (줄바꿈으로 구분)</Label>
-            <div className="flex gap-2 mt-1">
-              <Textarea
-                id="manual-input"
-                placeholder="Sebastes schlegelii&#10;Pagrus major&#10;..."
-                value={manualInput}
-                onChange={(e) => setManualInput(e.target.value)}
-                disabled={status === 'running'}
-                rows={3}
-                className="flex-1"
-              />
-              <Button
-                onClick={handleAdd}
-                disabled={!manualInput.trim() || status === 'running'}
-                variant="outline"
-              >
-                <Upload className="h-4 w-4 mr-2" />
-                추가
-              </Button>
-            </div>
-          </div>
-
-          {/* 검색 옵션 */}
-          <Collapsible>
-            <CollapsibleTrigger asChild>
-              <Button variant="ghost" size="sm" className="gap-2">
-                <ChevronDown className="h-4 w-4" />
-                검색 옵션
-              </Button>
-            </CollapsibleTrigger>
-            <CollapsibleContent className="pt-4 space-y-4">
-              <div className="flex items-center space-x-2">
-                <Checkbox
-                  id="korea-keywords"
-                  checked={includeKoreaKeywords}
-                  onCheckedChange={(checked) => setIncludeKoreaKeywords(!!checked)}
-                />
-                <Label htmlFor="korea-keywords" className="text-sm">
-                  한국 관련 키워드 포함 (Korea, 조선, 朝鮮, Busan, Jeju 등)
-                </Label>
-              </div>
-              <div className="flex gap-4">
-                <div className="flex-1">
-                  <Label htmlFor="year-from" className="text-sm">검색 시작 연도</Label>
-                  <Input
-                    id="year-from"
-                    type="number"
-                    placeholder="1800"
-                    value={yearFrom}
-                    onChange={(e) => setYearFrom(e.target.value)}
-                    className="mt-1"
-                  />
-                </div>
-                <div className="flex-1">
-                  <Label htmlFor="year-to" className="text-sm">검색 종료 연도</Label>
-                  <Input
-                    id="year-to"
-                    type="number"
-                    placeholder="2026"
-                    value={yearTo}
-                    onChange={(e) => setYearTo(e.target.value)}
-                    className="mt-1"
-                  />
-                </div>
-              </div>
-            </CollapsibleContent>
-          </Collapsible>
-        </CardContent>
-      </Card>
-
-      {/* 2. 학명 목록 및 검색 */}
-      {hasItems && (
-        <Card>
-          <CardHeader>
-            <CardTitle className="flex items-center justify-between text-base">
-              <span className="flex items-center gap-2">
-                <Search className="h-5 w-5" />
-                학명 목록 ({completed}/{items.length})
-              </span>
-              <div className="flex gap-2">
-                {status === 'idle' && (
-                  <Button onClick={runSearch} size="sm">
-                    <Search className="h-4 w-4 mr-2" />
-                    이명 검색 시작
-                  </Button>
-                )}
-                {status === 'running' && (
-                  <Button onClick={() => abortRef.current?.abort()} size="sm" variant="destructive">
-                    <Loader2 className="h-4 w-4 mr-2 animate-spin" />
-                    중단
-                  </Button>
-                )}
-                {status === 'completed' && (
-                  <>
-                    <Button onClick={copyToClipboard} size="sm" variant="outline">
-                      <Copy className="h-4 w-4 mr-2" />
-                      복사
-                    </Button>
-                    <Button onClick={reset} size="sm" variant="outline">
-                      <RotateCcw className="h-4 w-4 mr-2" />
-                      초기화
-                    </Button>
-                  </>
-                )}
-              </div>
-            </CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="space-y-2 max-h-[600px] overflow-y-auto">
-              {items.map((item) => (
-                <BatchItemCard
-                  key={item.id}
-                  item={item}
-                  onSearchLiterature={searchLiterature}
-                />
-              ))}
-            </div>
-          </CardContent>
-        </Card>
-      )}
-
-      {/* 3. 빈 상태 */}
-      {!hasItems && (
-        <Card>
-          <CardContent className="py-12 text-center text-muted-foreground">
-            <FileSpreadsheet className="h-12 w-12 mx-auto mb-4 opacity-50" />
-            <p className="font-medium">학명을 입력하세요</p>
-            <p className="text-sm mt-2">
-              파일을 업로드하거나 학명을 직접 입력하면<br />
-              WoRMS에서 이명을 추출하고 검색 URL을 생성합니다.
+      {/* Ollama 상태 */}
+      {ollamaConnected === false && (
+        <Alert variant="destructive">
+          <AlertTriangle className="h-4 w-4" />
+          <AlertTitle>Ollama가 연결되지 않았습니다</AlertTitle>
+          <AlertDescription>
+            <p className="mb-2">
+              로컬 AI 분석을 위해 Ollama를 설치하고 실행해주세요.
             </p>
-          </CardContent>
-        </Card>
+            <div className="space-y-1 text-sm">
+              <p>1. 설치: <code className="bg-muted px-1 py-0.5 rounded">winget install Ollama.Ollama</code></p>
+              <p>2. 모델 다운로드: <code className="bg-muted px-1 py-0.5 rounded">ollama pull qwen2.5:7b</code></p>
+              <p>3. 실행: Ollama 앱 시작</p>
+            </div>
+            <Button
+              variant="outline"
+              size="sm"
+              className="mt-2"
+              onClick={checkOllamaConnection}
+            >
+              다시 확인
+            </Button>
+          </AlertDescription>
+        </Alert>
       )}
-    </div>
-  );
-}
 
-// 배치 아이템 카드 컴포넌트
-function BatchItemCard({
-  item,
-  onSearchLiterature,
-}: {
-  item: BatchItemWithLiterature;
-  onSearchLiterature: (itemId: string) => void;
-}) {
-  const [isOpen, setIsOpen] = useState(false);
-  const [showLiterature, setShowLiterature] = useState(false);
+      {ollamaConnected === true && (
+        <Alert>
+          <Brain className="h-4 w-4" />
+          <AlertTitle>Ollama 연결됨</AlertTitle>
+          <AlertDescription>
+            로컬 AI 분석 준비 완료 (모델: {ollamaModel})
+          </AlertDescription>
+        </Alert>
+      )}
 
-  const statusIcon = {
-    pending: null,
-    processing: <Loader2 className="h-4 w-4 animate-spin text-primary" />,
-    completed: <CheckCircle2 className="h-4 w-4 text-green-500" />,
-    error: <AlertCircle className="h-4 w-4 text-destructive" />,
-  };
+      {/* 4단계 탭 */}
+      <Tabs value={currentTab} onValueChange={(v) => setCurrentTab(v as typeof currentTab)}>
+        <TabsList className="grid w-full grid-cols-4">
+          <TabsTrigger value="input" className="flex items-center gap-2">
+            <Search className="h-4 w-4" />
+            <span className="hidden sm:inline">1. 학명 입력</span>
+            <span className="sm:hidden">입력</span>
+          </TabsTrigger>
+          <TabsTrigger value="search" disabled={searchResults.length === 0 && !isSearching} className="flex items-center gap-2">
+            {isSearching ? (
+              <Loader2 className="h-4 w-4 animate-spin" />
+            ) : (
+              <BookOpen className="h-4 w-4" />
+            )}
+            <span className="hidden sm:inline">2. 문헌 검색</span>
+            <span className="sm:hidden">검색</span>
+          </TabsTrigger>
+          <TabsTrigger value="analysis" disabled={!isAnalyzing && analysisResults.size === 0} className="flex items-center gap-2">
+            {isAnalyzing ? (
+              <Brain className="h-4 w-4 animate-pulse" />
+            ) : (
+              <Brain className="h-4 w-4" />
+            )}
+            <span className="hidden sm:inline">3. AI 분석</span>
+            <span className="sm:hidden">분석</span>
+          </TabsTrigger>
+          <TabsTrigger value="confirm" disabled={analysisResults.size === 0 || isAnalyzing} className="flex items-center gap-2">
+            <CheckCircle2 className="h-4 w-4" />
+            <span className="hidden sm:inline">4. 최종 확인</span>
+            <span className="sm:hidden">확인</span>
+          </TabsTrigger>
+        </TabsList>
 
-  return (
-    <Collapsible open={isOpen} onOpenChange={setIsOpen}>
-      <div className="border rounded-lg p-3">
-        <CollapsibleTrigger asChild>
-          <button className="w-full flex items-center justify-between text-left">
-            <div className="flex items-center gap-3">
-              {statusIcon[item.status]}
-              <div>
-                <span className="font-medium">{item.inputName}</span>
-                {item.acceptedName && item.acceptedName !== item.inputName && (
-                  <span className="text-muted-foreground ml-2">
-                    → {item.acceptedName}
-                  </span>
-                )}
+        {/* Tab 1: 학명 입력 */}
+        <TabsContent value="input">
+          <Card>
+            <CardHeader>
+              <CardTitle>최초기록 문헌 검색</CardTitle>
+              <CardDescription>
+                학명과 키워드를 입력하여 최초기록 후보 문헌을 검색합니다
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-6">
+              {/* 1. 학명 입력 */}
+              <div className="space-y-2">
+                <Label>학명 (Scientific Name)</Label>
+                <Input
+                  placeholder="예: Sebastes schlegelii"
+                  value={scientificName}
+                  onChange={(e) => setScientificName(e.target.value)}
+                  onKeyDown={(e) => e.key === 'Enter' && handleSearch()}
+                />
+
+                {/* 이명 검색 건너뛰기 옵션 */}
+                <div className="flex items-center space-x-2">
+                  <Checkbox
+                    id="skip-synonym"
+                    checked={skipSynonymSearch}
+                    onCheckedChange={(checked) => setSkipSynonymSearch(!!checked)}
+                  />
+                  <label htmlFor="skip-synonym" className="text-sm cursor-pointer text-muted-foreground">
+                    이명 검색 건너뛰기 (학명만으로 검색)
+                  </label>
+                </div>
               </div>
-            </div>
-            <div className="flex items-center gap-2">
-              {item.synonymCount !== undefined && (
-                <Badge variant="secondary">{item.synonymCount} 이명</Badge>
-              )}
-              {item.literature && item.literature.length > 0 && (
-                <Badge variant="outline" className="bg-blue-50">
-                  {item.literature.length} 문헌
-                </Badge>
-              )}
-              {item.error && (
-                <Badge variant="destructive">오류</Badge>
-              )}
-              <ChevronDown className={`h-4 w-4 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
-            </div>
-          </button>
-        </CollapsibleTrigger>
 
-        <CollapsibleContent>
-          {item.error && (
-            <p className="mt-2 text-sm text-destructive">{item.error}</p>
-          )}
+              {/* 2. 키워드 조합 */}
+              <div className="space-y-3 p-4 border rounded-md bg-muted/30">
+                <Label className="text-base font-semibold">검색 키워드</Label>
 
-          {/* 문헌 검색 버튼 */}
-          {item.status === 'completed' && item.synonyms && item.synonyms.length > 0 && (
-            <div className="mt-4 flex items-center gap-2">
-              <Button
-                size="sm"
-                variant="outline"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  onSearchLiterature(item.id);
-                }}
-                disabled={item.literatureStatus === 'searching'}
-              >
-                {item.literatureStatus === 'searching' ? (
+                {/* 추가 키워드 */}
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between">
+                    <Label className="text-sm">추가 키워드 (줄바꿈으로 구분)</Label>
+                    <Select
+                      value={keywordOperator}
+                      onValueChange={(v) => setKeywordOperator(v as 'AND' | 'OR')}
+                    >
+                      <SelectTrigger className="w-24 h-8">
+                        <SelectValue />
+                      </SelectTrigger>
+                      <SelectContent>
+                        <SelectItem value="OR">OR</SelectItem>
+                        <SelectItem value="AND">AND</SelectItem>
+                      </SelectContent>
+                    </Select>
+                  </div>
+                  <textarea
+                    placeholder={'예:\nfirst record\ninvasive\nintroduced\nnon-native'}
+                    value={keywords}
+                    onChange={(e) => setKeywords(e.target.value)}
+                    className="w-full min-h-[100px] p-2 text-sm border rounded-md resize-none"
+                  />
+                  <p className="text-xs text-muted-foreground">
+                    {keywordOperator === 'OR'
+                      ? '키워드 중 하나라도 포함된 문헌을 검색합니다'
+                      : '모든 키워드가 포함된 문헌만 검색합니다'}
+                  </p>
+                </div>
+
+                {/* 제외 키워드 */}
+                <div className="space-y-2">
+                  <Label className="text-sm">제외 키워드 (NOT, 줄바꿈으로 구분)</Label>
+                  <textarea
+                    placeholder={'예:\nreview\nmeta-analysis'}
+                    value={excludeKeywords}
+                    onChange={(e) => setExcludeKeywords(e.target.value)}
+                    className="w-full min-h-[60px] p-2 text-sm border rounded-md resize-none"
+                  />
+                  <p className="text-xs text-muted-foreground">
+                    이 키워드가 포함된 문헌은 제외됩니다
+                  </p>
+                </div>
+
+                {/* 한국 키워드 */}
+                <div className="flex items-center space-x-2">
+                  <Checkbox
+                    id="korea-keywords"
+                    checked={includeKoreaKeyword}
+                    onCheckedChange={(checked) => setIncludeKoreaKeyword(!!checked)}
+                  />
+                  <label htmlFor="korea-keywords" className="text-sm cursor-pointer">
+                    한국 관련 키워드 자동 추가 (Korea, Korean, 한국 등)
+                  </label>
+                </div>
+              </div>
+
+              {/* 3. 데이터베이스 선택 */}
+              <div className="space-y-3 p-4 border rounded-md bg-muted/30">
+                <Label className="text-base font-semibold">검색 대상 데이터베이스</Label>
+                <div className="space-y-2">
+                  {Object.entries(selectedDatabases).map(([db, enabled]) => (
+                    <div key={db} className="flex items-center space-x-2">
+                      <Checkbox
+                        id={`db-${db}`}
+                        checked={enabled}
+                        onCheckedChange={(checked) =>
+                          setSelectedDatabases({
+                            ...selectedDatabases,
+                            [db]: !!checked,
+                          })
+                        }
+                      />
+                      <label htmlFor={`db-${db}`} className="text-sm cursor-pointer">
+                        <span className="font-mono uppercase">{db}</span>
+                        {db === 'openalex' && ' - 현대 논문 (2.5억+건, 초록 포함)'}
+                        {db === 'gbif' && ' - 표본 기록 (21억+건, 채집 날짜/위치)'}
+                        {db === 'obis' && ' - 해양 출현 기록 (1억+건)'}
+                      </label>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* 4. 검색 옵션 */}
+              <div className="space-y-3 p-4 border rounded-md bg-muted/30">
+                <Label className="text-base font-semibold">검색 옵션</Label>
+
+                {/* 연도 범위 */}
+                <div className="space-y-2">
+                  <Label className="text-sm">연도 범위</Label>
+                  <div className="flex gap-2 items-center">
+                    <Input
+                      type="number"
+                      placeholder="시작 연도"
+                      value={yearFrom}
+                      onChange={(e) =>
+                        setYearFrom(e.target.value ? parseInt(e.target.value) : '')
+                      }
+                      className="w-32"
+                    />
+                    <span>~</span>
+                    <Input
+                      type="number"
+                      placeholder="종료 연도"
+                      value={yearTo}
+                      onChange={(e) =>
+                        setYearTo(e.target.value ? parseInt(e.target.value) : '')
+                      }
+                      className="w-32"
+                    />
+                  </div>
+                </div>
+
+                {/* 최대 결과 수 */}
+                <div className="space-y-2">
+                  <Label className="text-sm">DB당 최대 결과 수</Label>
+                  <Input
+                    type="number"
+                    value={maxResultsPerSource}
+                    onChange={(e) =>
+                      setMaxResultsPerSource(parseInt(e.target.value) || 100)
+                    }
+                    className="w-32"
+                  />
+                </div>
+              </div>
+
+              <Button onClick={handleSearch} disabled={isSearching} className="w-full" size="lg">
+                {isSearching ? (
                   <>
                     <Loader2 className="h-4 w-4 mr-2 animate-spin" />
-                    문헌 검색 중...
+                    검색 중...
                   </>
                 ) : (
                   <>
-                    <Library className="h-4 w-4 mr-2" />
-                    OpenAlex 문헌 검색
+                    <Search className="h-4 w-4 mr-2" />
+                    검색 및 분석 시작
                   </>
                 )}
               </Button>
-              {item.literatureStatus === 'completed' && item.literature && (
-                <span className="text-sm text-muted-foreground">
-                  {item.literature.length}건 발견
-                </span>
-              )}
-            </div>
-          )}
+            </CardContent>
+          </Card>
+        </TabsContent>
 
-          {/* 문헌 검색 오류 */}
-          {item.literatureError && (
-            <p className="mt-2 text-sm text-destructive">{item.literatureError}</p>
-          )}
-
-          {/* 문헌 검색 결과 */}
-          {item.literature && item.literature.length > 0 && (
-            <div className="mt-4">
-              <Collapsible open={showLiterature} onOpenChange={setShowLiterature}>
-                <CollapsibleTrigger asChild>
-                  <Button variant="ghost" size="sm" className="gap-2 mb-2">
-                    <ChevronDown className={`h-4 w-4 transition-transform ${showLiterature ? 'rotate-180' : ''}`} />
-                    문헌 목록 ({item.literature.length}건)
-                  </Button>
-                </CollapsibleTrigger>
-                <CollapsibleContent>
-                  <div className="space-y-3 max-h-96 overflow-y-auto">
-                    {item.literature.map((lit) => (
-                      <LiteratureCard key={lit.id} item={lit} />
+        {/* Tab 2: 문헌 검색 */}
+        <TabsContent value="search">
+          {isSearching && searchProgress ? (
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <Loader2 className="h-5 w-5 animate-spin" />
+                  검색 진행 중
+                </CardTitle>
+                {searchProgress.sessionId === 'optimistic' && (
+                  <CardDescription className="text-xs">
+                    실시간 진행 상황 표시 • 완료 후 정확한 결과로 업데이트됩니다
+                  </CardDescription>
+                )}
+              </CardHeader>
+              <CardContent className="space-y-4">
+                {!searchProgress.isComplete && (
+                  <div className="space-y-2">
+                    <p className="text-sm font-medium">데이터베이스별 검색 진행:</p>
+                    {Object.entries(searchProgress.sources).map(([source, progress]) => (
+                      <div key={source} className="flex items-center gap-3">
+                        <div className="w-20 text-xs font-mono uppercase text-muted-foreground">
+                          {source}
+                        </div>
+                        <div className="flex-1">
+                          <Progress
+                            value={
+                              progress.status === 'completed'
+                                ? 100
+                                : progress.status === 'searching'
+                                ? 50
+                                : 0
+                            }
+                            className={`h-2 ${
+                              progress.status === 'searching' && searchProgress.sessionId === 'optimistic'
+                                ? 'animate-pulse'
+                                : ''
+                            }`}
+                          />
+                        </div>
+                        <div className="w-16 text-xs text-right">
+                          {progress.status === 'completed' && (
+                            <span className="text-green-600">{progress.resultCount}건</span>
+                          )}
+                          {progress.status === 'searching' && (
+                            <span className="text-blue-600">검색중</span>
+                          )}
+                          {progress.status === 'error' && (
+                            <span className="text-red-600">실패</span>
+                          )}
+                          {progress.status === 'pending' && (
+                            <span className="text-gray-400">대기</span>
+                          )}
+                        </div>
+                      </div>
                     ))}
+                    <p className="text-xs text-muted-foreground pt-2">
+                      {searchProgress.completedSources} / {searchProgress.totalSources} 완료
+                    </p>
                   </div>
-                </CollapsibleContent>
-              </Collapsible>
-            </div>
-          )}
+                )}
 
-          {item.status === 'completed' && item.searchUrls && (
-            <div className="mt-4 space-y-3">
-              <p className="text-sm font-medium">검색 URL (클릭하여 열기):</p>
-              <div className="space-y-2 max-h-60 overflow-y-auto">
-                {item.searchUrls.map((url, i) => (
-                  <div key={i} className="flex items-center gap-2 text-sm">
-                    <span className="w-48 truncate font-mono text-xs">{url.name}</span>
-                    <a
-                      href={url.scholar}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-primary hover:underline flex items-center gap-1"
-                    >
-                      Scholar <ExternalLink className="h-3 w-3" />
-                    </a>
-                    <a
-                      href={url.kci}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-primary hover:underline flex items-center gap-1"
-                    >
-                      KCI <ExternalLink className="h-3 w-3" />
-                    </a>
+                {searchProgress.isComplete && (
+                  <div className="p-4 bg-green-50 dark:bg-green-950 rounded-lg">
+                    <p className="text-sm font-medium text-green-900 dark:text-green-100 mb-2">
+                      ✓ 검색 완료!
+                    </p>
+                    <div className="space-y-1 text-xs text-green-800 dark:text-green-200">
+                      {Object.entries(searchProgress.sources).map(([source, progress]) => (
+                        <div key={source} className="flex justify-between">
+                          <span className="font-mono uppercase">{source}:</span>
+                          <span>
+                            {progress.status === 'error' ? (
+                              <span className="text-red-600">실패</span>
+                            ) : (
+                              <>
+                                {progress.resultCount}건 ({progress.elapsed.toFixed(2)}초)
+                              </>
+                            )}
+                          </span>
+                        </div>
+                      ))}
+                      <div className="flex justify-between pt-2 border-t border-green-200 dark:border-green-800 font-medium">
+                        <span>전체:</span>
+                        <span>{searchProgress.totalResults}건</span>
+                      </div>
+                    </div>
                   </div>
-                ))}
-              </div>
-            </div>
+                )}
+              </CardContent>
+            </Card>
+          ) : searchResults.length > 0 ? (
+            <Card>
+              <CardHeader>
+                <CardTitle>검색 완료</CardTitle>
+                <CardDescription>{searchResults.length}건의 문헌을 찾았습니다</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground">
+                  분석 탭으로 이동하여 AI 분석 결과를 확인하세요
+                </p>
+              </CardContent>
+            </Card>
+          ) : (
+            <Card>
+              <CardContent className="py-8 text-center text-muted-foreground">
+                검색을 시작하려면 학명 입력 탭으로 돌아가세요
+              </CardContent>
+            </Card>
           )}
+        </TabsContent>
 
-          {item.status === 'completed' && item.synonyms && item.synonyms.length > 0 && (
-            <div className="mt-4">
-              <p className="text-sm font-medium mb-2">이명 목록:</p>
-              <div className="flex flex-wrap gap-1">
-                {item.synonyms.map((syn, i) => (
-                  <Badge key={i} variant="outline" className="text-xs">
-                    {syn.name}
-                    {syn.year && <span className="ml-1 text-muted-foreground">{syn.year}</span>}
-                  </Badge>
-                ))}
-              </div>
-            </div>
+        {/* Tab 3: AI 분석 */}
+        <TabsContent value="analysis">
+          {isAnalyzing ? (
+            <Card>
+              <CardHeader>
+                <CardTitle>로컬 AI 분석 중</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="text-center py-8">
+                  <Brain className="h-12 w-12 animate-pulse mx-auto mb-4 text-primary" />
+                  <p className="text-sm font-medium mb-2">Ollama로 문헌 분석 중...</p>
+                  <Progress value={(analyzedCount / totalToAnalyze) * 100} className="w-64 mx-auto" />
+                  <p className="text-xs text-muted-foreground mt-2">
+                    {analyzedCount} / {totalToAnalyze} 완료
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
+          ) : analysisResults.size > 0 ? (
+            <Card>
+              <CardHeader>
+                <CardTitle>분석 완료</CardTitle>
+                <CardDescription>
+                  {candidates.length > 0 && `${candidates.length}건의 후보를 발견했습니다`}
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground">
+                  최종 확인 탭으로 이동하여 전체 결과를 확인하세요
+                </p>
+              </CardContent>
+            </Card>
+          ) : (
+            <Card>
+              <CardContent className="py-8 text-center text-muted-foreground">
+                분석을 시작하려면 먼저 문헌을 검색하세요
+              </CardContent>
+            </Card>
           )}
-        </CollapsibleContent>
-      </div>
-    </Collapsible>
-  );
-}
+        </TabsContent>
 
-// 문헌 카드 컴포넌트
-function LiteratureCard({ item }: { item: LiteratureItem }) {
-  const [showAbstract, setShowAbstract] = useState(false);
+        {/* Tab 4: 최종 확인 */}
+        <TabsContent value="confirm">
+          {searchResults.length > 0 && !isSearching && !isAnalyzing ? (
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center justify-between">
+                  <span>분석 결과</span>
+                  <div className="flex items-center gap-2">
+                    <Badge variant="secondary">{searchResults.length}건</Badge>
+                    {candidates.length > 0 && (
+                      <Badge className="bg-red-500 text-white">
+                        후보 {candidates.length}건
+                      </Badge>
+                    )}
+                    <Button variant="outline" size="sm" onClick={handleDownload}>
+                      <Download className="h-4 w-4 mr-2" />
+                      다운로드
+                    </Button>
+                  </div>
+                </CardTitle>
+                <CardDescription>
+                  최초기록 후보가 먼저 표시됩니다
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="space-y-2 max-h-[600px] overflow-y-auto">
+                {sortedResults.map((item) => {
+                  const analysis = analysisResults.get(item.id);
+                  const isCandidate = analysis?.isCandidate === true;
+                  const isOldestCandidate =
+                    isCandidate && item.year === oldestCandidateYear;
 
-  return (
-    <div className="border rounded-lg p-3 bg-muted/30">
-      <div className="flex items-start justify-between gap-2">
-        <div className="flex-1 min-w-0">
-          <a
-            href={item.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm font-medium text-primary hover:underline line-clamp-2"
-          >
-            {item.title}
-          </a>
-          <div className="flex items-center gap-2 mt-1 text-xs text-muted-foreground">
-            {item.year && <span>{item.year}년</span>}
-            {item.journal && (
-              <>
-                <span>·</span>
-                <span className="truncate max-w-[200px]">{item.journal}</span>
-              </>
-            )}
-            {item.citedByCount !== undefined && item.citedByCount > 0 && (
-              <>
-                <span>·</span>
-                <span>인용 {item.citedByCount}</span>
-              </>
-            )}
-          </div>
-          {item.authors.length > 0 && (
-            <p className="text-xs text-muted-foreground mt-1 truncate">
-              {item.authors.slice(0, 3).join(', ')}
-              {item.authors.length > 3 && ` 외 ${item.authors.length - 3}명`}
-            </p>
+                  return (
+                    <Collapsible key={item.id} className="rounded-md border">
+                      <div className="p-3 space-y-2">
+                        {/* 제목 및 기본 정보 */}
+                        <div className="flex items-start gap-2">
+                          <div className="flex-1 min-w-0">
+                            <p className="font-medium line-clamp-2">{item.title}</p>
+                            <div className="flex gap-2 mt-1 text-sm text-muted-foreground flex-wrap">
+                              <Badge variant="outline" className="text-xs">
+                                {item.source.toUpperCase()}
+                              </Badge>
+                              {item.year && <span>{item.year}</span>}
+                              {item.citedByCount !== undefined && (
+                                <span>인용 {item.citedByCount}회</span>
+                              )}
+                            </div>
+                          </div>
+                          {isOldestCandidate && (
+                            <Badge className="bg-red-500 text-white flex-shrink-0">
+                              ⭐ 유력 최초기록
+                            </Badge>
+                          )}
+                          {isCandidate && !isOldestCandidate && (
+                            <Badge variant="destructive" className="flex-shrink-0">
+                              후보
+                            </Badge>
+                          )}
+                        </div>
+
+                        {/* 분석 결과 */}
+                        {analysis && (
+                          <div className="p-2 bg-muted/50 rounded text-xs space-y-1">
+                            <div className="flex items-center justify-between">
+                              <span className="font-medium">AI 분석:</span>
+                              <span className="text-muted-foreground">
+                                신뢰도 {(analysis.confidence * 100).toFixed(0)}%
+                              </span>
+                            </div>
+                            <p className="text-muted-foreground">{analysis.reasoning}</p>
+                            {analysis.relevantQuotes.length > 0 && (
+                              <p className="italic text-muted-foreground">
+                                "{analysis.relevantQuotes[0]}"
+                              </p>
+                            )}
+                            {analysis.detectedLocality && (
+                              <p className="text-muted-foreground">
+                                📍 {analysis.detectedLocality}
+                              </p>
+                            )}
+                          </div>
+                        )}
+
+                        {/* 상세 정보 토글 */}
+                        <div className="flex gap-2">
+                          {item.url && (
+                            <a
+                              href={item.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-xs text-primary hover:underline inline-flex items-center gap-1"
+                            >
+                              원문 보기
+                              <ExternalLink className="h-3 w-3" />
+                            </a>
+                          )}
+
+                          {(item.abstract ||
+                            item.locality ||
+                            item.coordinates ||
+                            item.eventDate ||
+                            item.authors?.length > 0) && (
+                            <CollapsibleTrigger className="text-xs text-muted-foreground hover:text-foreground inline-flex items-center gap-1">
+                              상세 정보
+                              <ChevronDown className="h-3 w-3" />
+                            </CollapsibleTrigger>
+                          )}
+                        </div>
+
+                        {/* Collapsible 상세 정보 */}
+                        <CollapsibleContent className="pt-3 border-t space-y-2 text-sm">
+                          {item.authors && item.authors.length > 0 && (
+                            <div className="space-y-1">
+                              <p className="font-medium text-xs">저자</p>
+                              <p className="text-muted-foreground text-xs">
+                                {item.authors.slice(0, 5).join(', ')}
+                                {item.authors.length > 5 &&
+                                  ` 외 ${item.authors.length - 5}명`}
+                              </p>
+                            </div>
+                          )}
+
+                          {item.source === 'openalex' && item.abstract && (
+                            <div className="space-y-1">
+                              <p className="font-medium text-xs">초록</p>
+                              <p className="text-muted-foreground text-xs line-clamp-3">
+                                {item.abstract}
+                              </p>
+                            </div>
+                          )}
+
+                          {(item.source === 'gbif' || item.source === 'obis') && (
+                            <>
+                              {item.locality && (
+                                <div className="flex items-start gap-2">
+                                  <MapPin className="h-4 w-4 text-muted-foreground flex-shrink-0 mt-0.5" />
+                                  <div className="space-y-1 flex-1">
+                                    <p className="font-medium text-xs">채집지</p>
+                                    <p className="text-muted-foreground text-xs">
+                                      {item.locality}
+                                    </p>
+                                  </div>
+                                </div>
+                              )}
+
+                              {item.coordinates && (
+                                <div className="space-y-1">
+                                  <p className="font-medium text-xs">좌표</p>
+                                  <p className="text-muted-foreground text-xs">
+                                    {item.coordinates.lat.toFixed(4)},{' '}
+                                    {item.coordinates.lng.toFixed(4)}
+                                  </p>
+                                </div>
+                              )}
+
+                              {item.eventDate && (
+                                <div className="flex items-start gap-2">
+                                  <Calendar className="h-4 w-4 text-muted-foreground flex-shrink-0 mt-0.5" />
+                                  <div className="space-y-1 flex-1">
+                                    <p className="font-medium text-xs">채집 날짜</p>
+                                    <p className="text-muted-foreground text-xs">
+                                      {item.eventDate}
+                                    </p>
+                                  </div>
+                                </div>
+                              )}
+
+                              {item.institutionCode && (
+                                <div className="space-y-1">
+                                  <p className="font-medium text-xs">소장 기관</p>
+                                  <p className="text-muted-foreground text-xs">
+                                    {item.institutionCode}
+                                    {item.catalogNumber && ` - ${item.catalogNumber}`}
+                                  </p>
+                                </div>
+                              )}
+                            </>
+                          )}
+                        </CollapsibleContent>
+                      </div>
+                    </Collapsible>
+                  );
+                })}
+              </CardContent>
+            </Card>
+          ) : (
+            <Card>
+              <CardContent className="py-8 text-center text-muted-foreground">
+                분석을 완료하면 결과가 여기에 표시됩니다
+              </CardContent>
+            </Card>
           )}
-        </div>
-        <div className="flex items-center gap-1">
-          <Badge variant="outline" className="text-xs shrink-0">
-            {item.source === 'openalex' ? 'OpenAlex' : 'RISS'}
-          </Badge>
-          <a
-            href={item.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-1 hover:bg-muted rounded"
-          >
-            <ExternalLink className="h-3 w-3" />
-          </a>
-        </div>
-      </div>
-
-      {/* 초록 */}
-      {item.abstract && (
-        <div className="mt-2">
-          <button
-            onClick={() => setShowAbstract(!showAbstract)}
-            className="text-xs text-primary hover:underline flex items-center gap-1"
-          >
-            <FileText className="h-3 w-3" />
-            {showAbstract ? '초록 접기' : '초록 보기'}
-          </button>
-          {showAbstract && (
-            <p className="mt-2 text-xs text-muted-foreground leading-relaxed bg-background p-2 rounded border">
-              {item.abstract.length > 500
-                ? item.abstract.substring(0, 500) + '...'
-                : item.abstract}
-            </p>
-          )}
-        </div>
-      )}
-
-      {/* 검색된 학명 */}
-      <div className="mt-2">
-        <span className="text-xs text-muted-foreground">
-          검색어: <span className="font-mono">{item.searchedName}</span>
-        </span>
-      </div>
+        </TabsContent>
+      </Tabs>
     </div>
   );
 }
