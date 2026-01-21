@@ -18,6 +18,9 @@
     "test:api": "node scripts/pre-deploy-test.js",
     "test:col-workflow": "node scripts/__tests__/col-workflow-validation.js",
     "pre-deploy": "pnpm lint && pnpm test:api && pnpm build",
+    "pages:build": "npx @cloudflare/next-on-pages",
+    "pages:preview": "pnpm pages:build && wrangler pages dev",
+    "pages:deploy": "pnpm pages:build && wrangler pages deploy",
     "tauri": "tauri",
     "tauri:dev": "tauri dev",
     "tauri:build": "tauri build",
@@ -27,12 +30,17 @@
     "build-storybook": "storybook build",
     "upload-nibr": "ts-node scripts/nibr/uploadToSupabase.js",
     "update-legal-status": "ts-node scripts/legal/updateLegalStatusFromAPI.ts",
-    "clean": "rm -rf .next .turbo node_modules"
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "clean": "rm -rf .next .turbo node_modules .vercel"
   },
   "dependencies": {
     "@ducanh2912/next-pwa": "^10.2.9",
     "@eslint/eslintrc": "^3.3.1",
     "@hookform/resolvers": "^3.9.1",
+    "@libsql/client": "^0.17.0",
     "@octokit/rest": "^22.0.1",
     "@radix-ui/react-accordion": "1.2.2",
     "@radix-ui/react-alert-dialog": "1.1.4",
@@ -74,6 +82,7 @@
     "cmdk": "1.0.4",
     "date-fns": "^3.6.0",
     "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.45.1",
     "embla-carousel-react": "8.5.1",
     "iconv-lite": "^0.6.3",
     "input-otp": "1.4.1",
@@ -99,6 +108,7 @@
     "zod": "^3.24.1"
   },
   "devDependencies": {
+    "@cloudflare/next-on-pages": "^1",
     "@fisheryON/tsconfig": "workspace:*",
     "@playwright/test": "^1.56.1",
     "@storybook/addon-essentials": "^8.6.14",
@@ -118,6 +128,7 @@
     "@types/react-dom": "^19",
     "concurrently": "^9.2.0",
     "cross-env": "^7.0.3",
+    "drizzle-kit": "^0.31.8",
     "eslint": "^9.31.0",
     "eslint-config-next": "^15.3.5",
     "identity-obj-proxy": "^3.0.0",
@@ -135,7 +146,8 @@
     "ts-node": "^10.9.2",
     "typescript": "^5",
     "wait-on": "^8.0.3",
-    "whatwg-fetch": "^3.6.20"
+    "whatwg-fetch": "^3.6.20",
+    "wrangler": "^4"
   },
   "optionalDependencies": {
     "better-sqlite3": "^12.2.0"

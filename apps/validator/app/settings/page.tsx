@@ -16,22 +16,140 @@ import {
   X,
   Construction,
 } from 'lucide-react';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
+import type { Keyword } from '@/app/db';
+import type {
+  GetKeywordsResponse,
+  PostKeywordResponse,
+  DeleteKeywordResponse,
+  PatchKeywordResponse,
+} from '@/app/types/api';
 
 export default function SettingsPage() {
-  const [keywords, setKeywords] = useState<string[]>(['어류분류', '해양생태']);
+  const [keywords, setKeywords] = useState<Keyword[]>([]);
   const [newKeyword, setNewKeyword] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [loadingIds, setLoadingIds] = useState<Set<string>>(new Set());
+  const [error, setError] = useState<string | null>(null);
 
-  const addKeyword = () => {
-    if (newKeyword.trim() && !keywords.includes(newKeyword.trim())) {
-      setKeywords([...keywords, newKeyword.trim()]);
-      setNewKeyword('');
+  // 키워드 목록 로드
+  useEffect(() => {
+    loadKeywords();
+  }, []);
+
+  // 에러 메시지 5초 후 자동 사라짐
+  useEffect(() => {
+    if (error) {
+      const timer = setTimeout(() => setError(null), 5000);
+      return () => clearTimeout(timer);
     }
-  };
+  }, [error]);
 
-  const removeKeyword = (keyword: string) => {
-    setKeywords(keywords.filter((k) => k !== keyword));
-  };
+  async function loadKeywords() {
+    try {
+      const response = await fetch('/api/keywords');
+      const data = (await response.json()) as GetKeywordsResponse;
+
+      if ('error' in data) {
+        throw new Error(data.error);
+      }
+
+      // 최신순 정렬
+      const sorted = data.keywords.sort(
+        (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
+      );
+      setKeywords(sorted);
+    } catch (err) {
+      console.error('Failed to load keywords:', err);
+      setError('키워드를 불러오는데 실패했습니다');
+    }
+  }
+
+  async function addKeyword() {
+    if (!newKeyword.trim()) return;
+
+    setLoading(true);
+    setError(null);
+
+    try {
+      const response = await fetch('/api/keywords', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ keyword: newKeyword.trim() }),
+      });
+
+      const data = (await response.json()) as PostKeywordResponse;
+
+      if ('error' in data) {
+        throw new Error(data.error);
+      }
+
+      setKeywords([...keywords, data.keyword]);
+      setNewKeyword('');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '키워드 추가 실패');
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function removeKeyword(id: string) {
+    setLoading(true);
+    setError(null);
+
+    try {
+      const response = await fetch(`/api/keywords/${id}`, {
+        method: 'DELETE',
+      });
+
+      const data = (await response.json()) as DeleteKeywordResponse;
+
+      if ('error' in data) {
+        throw new Error(data.error);
+      }
+
+      setKeywords(keywords.filter((k) => k.id !== id));
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '키워드 삭제 실패');
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function toggleKeyword(id: string, enabled: boolean) {
+    setLoadingIds((prev) => new Set(prev).add(id));
+    setError(null);
+
+    try {
+      const response = await fetch(`/api/keywords/${id}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ enabled }),
+      });
+
+      const data = (await response.json()) as PatchKeywordResponse;
+
+      if ('error' in data) {
+        throw new Error(data.error);
+      }
+
+      setKeywords(keywords.map((k) => (k.id === id ? data.keyword : k)));
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '키워드 수정 실패');
+    } finally {
+      setLoadingIds((prev) => {
+        const next = new Set(prev);
+        next.delete(id);
+        return next;
+      });
+    }
+  }
+
+  async function addRecommendedKeyword(kw: string) {
+    setNewKeyword(kw);
+    // 약간의 지연 후 자동 추가 (UX 개선)
+    setTimeout(() => addKeyword(), 100);
+  }
 
   return (
     <div className="p-6 space-y-6 max-w-4xl mx-auto">
@@ -73,35 +191,60 @@ export default function SettingsPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-4">
+              {/* 에러 표시 */}
+              {error && (
+                <div className="bg-destructive/10 text-destructive px-4 py-2 rounded-md text-sm">
+                  {error}
+                </div>
+              )}
+
               {/* 키워드 입력 */}
               <div className="flex gap-2">
                 <Input
-                  placeholder="키워드 입력..."
+                  placeholder="키워드 입력 (예: AI aquaculture, 참돔 양식)..."
                   value={newKeyword}
                   onChange={(e) => setNewKeyword(e.target.value)}
                   onKeyDown={(e) => e.key === 'Enter' && addKeyword()}
+                  disabled={loading}
                 />
-                <Button onClick={addKeyword}>
+                <Button onClick={addKeyword} disabled={loading}>
                   <Plus className="h-4 w-4 mr-2" />
                   추가
                 </Button>
               </div>
 
               {/* 키워드 목록 */}
-              <div className="flex flex-wrap gap-2">
+              <div className="space-y-2">
                 {keywords.map((keyword) => (
-                  <Badge key={keyword} variant="secondary" className="gap-1 pr-1">
-                    {keyword}
-                    <button
-                      onClick={() => removeKeyword(keyword)}
-                      className="ml-1 hover:bg-muted rounded-full p-0.5"
+                  <div
+                    key={keyword.id}
+                    className="flex items-center justify-between p-2 rounded-md border bg-card"
+                  >
+                    <div className="flex items-center gap-2">
+                      <Switch
+                        checked={keyword.enabled}
+                        onCheckedChange={(checked) => toggleKeyword(keyword.id, checked)}
+                        disabled={loadingIds.has(keyword.id) || loading}
+                      />
+                      <span className={keyword.enabled ? '' : 'text-muted-foreground'}>
+                        {keyword.keyword}
+                      </span>
+                      {loadingIds.has(keyword.id) && (
+                        <span className="text-xs text-muted-foreground">처리 중...</span>
+                      )}
+                    </div>
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      onClick={() => removeKeyword(keyword.id)}
+                      disabled={loading}
                     >
-                      <X className="h-3 w-3" />
-                    </button>
-                  </Badge>
+                      <X className="h-4 w-4" />
+                    </Button>
+                  </div>
                 ))}
                 {keywords.length === 0 && (
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-sm text-muted-foreground text-center py-4">
                     추가된 키워드가 없습니다
                   </p>
                 )}
@@ -111,20 +254,18 @@ export default function SettingsPage() {
               <div>
                 <Label className="text-sm text-muted-foreground">추천 키워드</Label>
                 <div className="flex flex-wrap gap-2 mt-2">
-                  {['AI 양식', '기후변화', 'eDNA', '신종', '해양보호구역'].map((kw) => (
-                    <Badge
-                      key={kw}
-                      variant="outline"
-                      className="cursor-pointer hover:bg-accent"
-                      onClick={() => {
-                        if (!keywords.includes(kw)) {
-                          setKeywords([...keywords, kw]);
-                        }
-                      }}
-                    >
-                      + {kw}
-                    </Badge>
-                  ))}
+                  {['AI aquaculture', 'eDNA fish', '기후변화 수산업', '해양보호구역', '참돔 양식'].map(
+                    (kw) => (
+                      <Badge
+                        key={kw}
+                        variant="outline"
+                        className="cursor-pointer hover:bg-accent"
+                        onClick={() => addRecommendedKeyword(kw)}
+                      >
+                        + {kw}
+                      </Badge>
+                    )
+                  )}
                 </div>
               </div>
             </CardContent>

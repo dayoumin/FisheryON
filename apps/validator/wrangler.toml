@@ -1,0 +1,21 @@
+# Cloudflare Pages + Next.js 설정
+# https://developers.cloudflare.com/pages/framework-guides/nextjs/
+
+name = "fisheryon-validator"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Pages 프로젝트 설정
+pages_build_output_dir = ".vercel/output/static"
+
+# 환경변수 (민감 정보는 Cloudflare Dashboard에서 설정)
+[vars]
+NEXT_PUBLIC_APP_NAME = "FisheryON"
+
+# 프로덕션 환경
+[env.production]
+name = "fisheryon-validator"
+
+# 프리뷰/스테이징 환경
+[env.preview]
+name = "fisheryon-validator-preview"

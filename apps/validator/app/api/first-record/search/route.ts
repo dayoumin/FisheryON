@@ -5,7 +5,7 @@ interface SearchOptions {
   customKeywords?: string;
   yearFrom?: number;
   yearTo?: number;
-  includeKoreaKeywords?: boolean;
+  includeKoreaKeyword?: boolean;
 }
 
 export async function POST(request: NextRequest) {
@@ -39,7 +39,7 @@ export async function POST(request: NextRequest) {
       yearFrom: options.yearFrom,
       yearTo: options.yearTo,
       customKeywords: options.customKeywords,
-      includeKoreaKeywords: options.includeKoreaKeywords ?? true
+      includeKoreaKeyword: options.includeKoreaKeyword ?? true
     });
 
     return NextResponse.json({

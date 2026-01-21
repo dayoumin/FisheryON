@@ -44,7 +44,7 @@ fisheryON/
 | 언어 | TypeScript (strict) |
 | 스타일 | Tailwind CSS 3, shadcn/ui |
 | DB | Supabase |
-| 배포 | Vercel |
+| 배포 | Cloudflare Pages |
 | 패키지 매니저 | pnpm |
 | 모노레포 | Turborepo |
 

@@ -11,10 +11,9 @@
     "pnpm": ">=9.0.0"
   },
   "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev",
+    "build": "turbo run build --filter=@fisheryON/validator",
+    "dev": "turbo run dev --filter=@fisheryON/validator",
     "dev:validator": "turbo run dev --filter=@fisheryON/validator",
-    "dev:first-record": "turbo run dev --filter=@fisheryON/first-record",
     "lint": "turbo run lint",
     "lint:fix": "turbo run lint:fix",
     "type-check": "turbo run type-check",

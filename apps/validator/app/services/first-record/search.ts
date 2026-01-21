@@ -29,7 +29,7 @@ interface SearchOptions {
   yearFrom?: number;
   yearTo?: number;
   customKeywords?: string;
-  includeKoreaKeywords?: boolean;
+  includeKoreaKeyword?: boolean;
 }
 
 export interface SearchUrl {
@@ -77,12 +77,12 @@ export function generateSearchUrls(
 ): SearchUrl[] {
   if (!synonymResult.success) return [];
 
-  const { yearFrom, yearTo, customKeywords, includeKoreaKeywords = true } = options;
+  const { yearFrom, yearTo, customKeywords, includeKoreaKeyword = true } = options;
 
   return synonymResult.synonyms.map(syn => {
     let searchTerm = `"${syn.name}"`;
 
-    if (includeKoreaKeywords) {
+    if (includeKoreaKeyword) {
       searchTerm += ' (Korea OR Korean OR Corea OR 한국 OR 조선 OR 朝鮮 OR Chosen OR "Korean waters" OR "East Sea" OR Busan OR Fuzan OR Jeju OR Quelpart)';
     }
 

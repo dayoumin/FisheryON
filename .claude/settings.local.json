@@ -4,7 +4,11 @@
       "Bash(npx tsc:*)",
       "Bash(1 --project /d/Projects/fisheryON/apps/validator)",
       "Bash(pnpm type-check:*)",
-      "Bash(pnpm build:*)"
+      "Bash(pnpm build:*)",
+      "Bash(npx kill-port:*)",
+      "Bash(code:*)",
+      "Bash(pnpm lint:*)",
+      "Bash(git add:*)"
     ]
   }
 }
