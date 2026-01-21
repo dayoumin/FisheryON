@@ -61,14 +61,9 @@ export const API_RATE_LIMIT = {
   BACKOFF_MULTIPLIER: 1.5,
 }
 
-export const API_ENDPOINTS = {
-  CHECK_DB_STATUS: '/api/check-database-status',
-  VALIDATE_NAMES: '/api/validate-names',
-  PARSE_FILE: '/api/parse',
-  VALIDATE_NAMES_FILE: '/api/validate-names-file',
-  DOWNLOAD_EXCEL: '/api/download-excel',
-  ENTERPRISE_NETWORK_DIAGNOSIS: '/api/enterprise-network-diagnosis',
-};
+// API 엔드포인트는 api-config.ts에서 중앙 관리
+// import { API_ENDPOINTS, getApiEndpoint } from '@/app/lib/api-config';
+export { API_ENDPOINTS } from '@/app/lib/api-config';
 
 // 기관 네트워크 기본 설정
 export const ENTERPRISE_NETWORK_CONFIG = {

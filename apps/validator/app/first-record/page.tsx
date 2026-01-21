@@ -51,6 +51,7 @@ import {
   parseAnalysisResponse,
   type AbstractAnalysisRequest,
 } from '@/app/services/first-record/llm';
+import { delay } from '@/app/utils/batchProcessing';
 
 // (검색 전략 프리셋 제거 - 키워드 기반 검색으로 대체)
 
@@ -483,10 +484,6 @@ export default function FirstRecordPage() {
       );
     }
     return item.abstract || item.title;
-  }
-
-  function delay(ms: number): Promise<void> {
-    return new Promise((resolve) => setTimeout(resolve, ms));
   }
 
   // 결과 다운로드

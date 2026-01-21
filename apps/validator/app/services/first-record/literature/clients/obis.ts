@@ -8,6 +8,7 @@
 
 import type { ILiteratureClient, LiteratureItem, SearchOptions } from '../types';
 import { applyKeywordFilters, specimenTextExtractor } from '../keyword-filter';
+import { delay } from '@/app/utils/batchProcessing';
 
 const OBIS_API_BASE = 'https://api.obis.org/v3';
 
@@ -78,13 +79,6 @@ interface OBISTaxon {
   taxonRank: string;
   kingdom: string;
   records: number;
-}
-
-/**
- * 딜레이 유틸리티
- */
-function delay(ms: number): Promise<void> {
-  return new Promise(resolve => setTimeout(resolve, ms));
 }
 
 /**

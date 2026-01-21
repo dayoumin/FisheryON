@@ -8,6 +8,7 @@
 
 import type { ILiteratureClient, LiteratureItem, SearchOptions } from '../types';
 import { applyKeywordFilters, specimenTextExtractor } from '../keyword-filter';
+import { delay } from '@/app/utils/batchProcessing';
 
 const GBIF_API_BASE = 'https://api.gbif.org/v1';
 
@@ -69,13 +70,6 @@ interface GBIFSpecies {
   scientificName: string;
   canonicalName: string;
   rank: string;
-}
-
-/**
- * 딜레이 유틸리티
- */
-function delay(ms: number): Promise<void> {
-  return new Promise(resolve => setTimeout(resolve, ms));
 }
 
 /**

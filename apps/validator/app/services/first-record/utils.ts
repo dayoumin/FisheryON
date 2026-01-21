@@ -74,9 +74,8 @@ export async function fetchWithRetry(
   throw lastError || new Error('요청에 실패했습니다');
 }
 
-export function delay(ms: number): Promise<void> {
-  return new Promise(resolve => setTimeout(resolve, ms));
-}
+// delay 함수는 batchProcessing에서 re-export (중복 방지)
+export { delay } from '@/app/utils/batchProcessing';
 
 // 학명 입력 검증
 export interface ValidationResult {

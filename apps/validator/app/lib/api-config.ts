@@ -21,8 +21,8 @@ export function getApiEndpoint(endpoint: string): string {
   return endpoint;
 }
 
-// API 엔드포인트 정의
-export const API_ROUTES = {
+// API 엔드포인트 정의 (중앙 관리)
+export const API_ENDPOINTS = {
   CHECK_DB_STATUS: '/api/check-database-status',
   VALIDATE_NAMES: '/api/validate-names',
   PARSE_FILE: '/api/parse',
@@ -30,3 +30,6 @@ export const API_ROUTES = {
   DOWNLOAD_EXCEL: '/api/download-excel',
   ENTERPRISE_NETWORK_DIAGNOSIS: '/api/enterprise-network-diagnosis',
 } as const;
+
+// 하위 호환성을 위한 별칭 (deprecated - API_ENDPOINTS 사용 권장)
+export const API_ROUTES = API_ENDPOINTS;
