@@ -16,16 +16,33 @@ export const KOREA_FILTER_KEYWORDS = [
   'korean waters',
   'korean peninsula',
   'south korea',
-  // 해역
+  'republic of korea',
+
+  // 해역 (영문)
   'east sea',
+  'sea of japan', // 동해의 일본식 명칭 (일본 문헌에서 한국 기록 찾기 위함)
   'yellow sea',
   'korea strait',
+  'tsushima strait',
+  'jeju strait',
+
   // 주요 지역 (영문)
   'jeju',
+  'cheju',
   'busan',
+  'pusan',
   'incheon',
+  'ulsan',
+  'pohang',
+  'sokcho',
+  'yeosu',
+  'mokpo',
   'dokdo',
+  'takeshima', // 독도의 일본식 명칭 (일본 문헌 검색용)
   'ulleungdo',
+  'ullungdo',
+  'dagelet',
+
   // 한글 표기
   '한국',
   '동해',
@@ -33,12 +50,44 @@ export const KOREA_FILTER_KEYWORDS = [
   '남해',
   '제주',
   '부산',
-  // 역사적 표기
+  '인천',
+  '울산',
+  '포항',
+  '속초',
+  '여수',
+  '목포',
+  '독도',
+  '울릉도',
+
+  // 역사적 표기 (영문)
   'corea',
   'chosen',
   'tyosen',
+  'chosun',
+  'daehan',
+  'dai-han',
+
+  // 역사적 표기 (한자/일본어)
   '조선',
   '朝鮮',
+  '대한',
+  '大韓',
+
+  // 일본 문헌에서 사용하는 지역명
+  'tsushima', // 대마도 (한국 해역 인접)
+  'goto', // 고토열도 (한국 해역 인접)
+
+  // 과거 지명 (구한말~일제강점기)
+  'keijo', // 경성 (서울)
+  'kyungsung',
+  'fusan', // 부산의 일본식 표기
+  'jinsen', // 인천의 일본식 표기
+  'saishu', // 제주의 일본식 표기
+
+  // 생물지리학적 표기
+  'korean biogeographic region',
+  'korean marine province',
+  'temperate northwest pacific',
 ] as const;
 
 export const FIRST_RECORD_CONFIG = {

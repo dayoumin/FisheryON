@@ -12,7 +12,8 @@
       "Bash(npx ts-node:*)",
       "Bash(pnpm add:*)",
       "Bash(npx tsx:*)",
-      "Bash(cat:*)"
+      "Bash(cat:*)",
+      "Bash(find:*)"
     ]
   }
 }
