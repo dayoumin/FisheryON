@@ -10,84 +10,46 @@ import type { LiteratureSource } from '@/app/services/first-record/literature';
  * - 역사적 표기 포함
  */
 export const KOREA_FILTER_KEYWORDS = [
-  // 영문 표기
+  // 국가명 (영문)
   'korea',
   'korean',
-  'korean waters',
-  'korean peninsula',
   'south korea',
   'republic of korea',
 
-  // 해역 (영문)
-  'east sea',
-  'sea of japan', // 동해의 일본식 명칭 (일본 문헌에서 한국 기록 찾기 위함)
-  'yellow sea',
-  'korea strait',
-  'tsushima strait',
-  'jeju strait',
-
-  // 주요 지역 (영문)
-  'jeju',
-  'cheju',
-  'busan',
-  'pusan',
-  'incheon',
-  'ulsan',
-  'pohang',
-  'sokcho',
-  'yeosu',
-  'mokpo',
-  'dokdo',
-  'takeshima', // 독도의 일본식 명칭 (일본 문헌 검색용)
-  'ulleungdo',
-  'ullungdo',
-  'dagelet',
-
-  // 한글 표기
-  '한국',
-  '동해',
-  '서해',
-  '남해',
-  '제주',
-  '부산',
-  '인천',
-  '울산',
-  '포항',
-  '속초',
-  '여수',
-  '목포',
-  '독도',
-  '울릉도',
-
-  // 역사적 표기 (영문)
-  'corea',
-  'chosen',
-  'tyosen',
+  // 국가명 (역사적 표기)
+  'corea',        // 19세기 서양 문헌
+  'chosen',       // 일제강점기 일본 문헌
+  'tyosen',       // 일제강점기 로마자 표기
   'chosun',
-  'daehan',
-  'dai-han',
 
-  // 역사적 표기 (한자/일본어)
+  // 국가명 (한글/한자)
+  '한국',
   '조선',
   '朝鮮',
   '대한',
   '大韓',
 
-  // 일본 문헌에서 사용하는 지역명
-  'tsushima', // 대마도 (한국 해역 인접)
-  'goto', // 고토열도 (한국 해역 인접)
+  // 해역 (핵심만)
+  'korean waters',
+  'korean peninsula',
+  'east sea',
+  'sea of japan',  // 일본 문헌에서 동해 표기 (중요!)
+  'yellow sea',
+  'korea strait',
 
-  // 과거 지명 (구한말~일제강점기)
-  'keijo', // 경성 (서울)
-  'kyungsung',
-  'fusan', // 부산의 일본식 표기
-  'jinsen', // 인천의 일본식 표기
-  'saishu', // 제주의 일본식 표기
+  // 주요 섬 (명확한 한국 영토)
+  'jeju',
+  'cheju',        // 제주 옛 표기
+  'ulleungdo',
+  'ullungdo',
+  'dagelet',      // 울릉도 서양 표기
+  'dokdo',
 
-  // 생물지리학적 표기
-  'korean biogeographic region',
-  'korean marine province',
-  'temperate northwest pacific',
+  // 한글 해역/지역
+  '동해',
+  '서해',
+  '남해',
+  '제주',
 ] as const;
 
 export const FIRST_RECORD_CONFIG = {
