@@ -8,10 +8,15 @@ export type TrendType = 'paper' | 'preprint' | 'dataset' | 'news';
 // 동향 소스
 export type TrendSource =
   | 'OpenAlex'
+  | 'NANET'
+  | 'PubMed'
+  | 'GBIF'
+  | 'OBIS'
   | 'ArXiv'
   | 'Google Scholar'
   | 'RISS'
   | 'NDSL'
+  | 'Multiple' // 다중 소스 통합
   | 'Custom';
 
 // 동향 아이템
@@ -33,8 +38,8 @@ export interface TrendItem {
   // 출판 정보
   journal?: string;
   publisher?: string;
-  publicationDate: string;
-  publicationYear: number;
+  publicationDate?: string;
+  publicationYear?: number;
 
   // 메트릭
   citationCount?: number;

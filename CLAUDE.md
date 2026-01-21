@@ -43,7 +43,7 @@ fisheryON/
 | 프레임워크 | Next.js 15, React 19 |
 | 언어 | TypeScript (strict) |
 | 스타일 | Tailwind CSS 3, shadcn/ui |
-| DB | Supabase |
+| DB | Turso (libSQL) + Drizzle ORM |
 | 배포 | Cloudflare Pages |
 | 패키지 매니저 | pnpm |
 | 모노레포 | Turborepo |

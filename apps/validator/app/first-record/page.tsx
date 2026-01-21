@@ -74,6 +74,8 @@ export default function FirstRecordPage() {
     openalex: true,
     gbif: true,
     obis: true,
+    nanet: true,  // 한국 논문
+    pubmed: true, // 국제 생물의학 논문
   });
   const [yearFrom, setYearFrom] = useState<number | ''>('');
   const [yearTo, setYearTo] = useState<number | ''>('');
@@ -90,16 +92,34 @@ export default function FirstRecordPage() {
   const [ollamaConnected, setOllamaConnected] = useState<boolean | null>(null);
   const [ollamaModel, setOllamaModel] = useState('qwen2.5:7b');
 
+  // 사용 가능한 소스 목록
+  const [availableSources, setAvailableSources] = useState<string[]>([]);
+
   // 분석 상태
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [analyzedCount, setAnalyzedCount] = useState(0);
   const [totalToAnalyze, setTotalToAnalyze] = useState(0);
   const [analysisResults, setAnalysisResults] = useState<Map<string, LiteratureAnalysisResult>>(new Map());
 
-  // Ollama 연결 확인
+  // 초기화: Ollama + 사용 가능한 소스 확인
   useEffect(() => {
     checkOllamaConnection();
+    checkAvailableSources();
   }, []);
+
+  async function checkAvailableSources() {
+    try {
+      const response = await fetch('/api/first-record/literature');
+      if (response.ok) {
+        const data = await response.json();
+        if (data.success && data.sources) {
+          setAvailableSources(data.sources);
+        }
+      }
+    } catch (error) {
+      console.error('Failed to fetch available sources:', error);
+    }
+  }
 
   async function checkOllamaConnection() {
     try {
@@ -706,26 +726,42 @@ export default function FirstRecordPage() {
               <div className="space-y-3 p-4 border rounded-md bg-muted/30">
                 <Label className="text-base font-semibold">검색 대상 데이터베이스</Label>
                 <div className="space-y-2">
-                  {Object.entries(selectedDatabases).map(([db, enabled]) => (
-                    <div key={db} className="flex items-center space-x-2">
-                      <Checkbox
-                        id={`db-${db}`}
-                        checked={enabled}
-                        onCheckedChange={(checked) =>
-                          setSelectedDatabases({
-                            ...selectedDatabases,
-                            [db]: !!checked,
-                          })
-                        }
-                      />
-                      <label htmlFor={`db-${db}`} className="text-sm cursor-pointer">
-                        <span className="font-mono uppercase">{db}</span>
-                        {db === 'openalex' && ' - 현대 논문 (2.5억+건, 초록 포함)'}
-                        {db === 'gbif' && ' - 표본 기록 (21억+건, 채집 날짜/위치)'}
-                        {db === 'obis' && ' - 해양 출현 기록 (1억+건)'}
-                      </label>
-                    </div>
-                  ))}
+                  {Object.entries(selectedDatabases).map(([db, enabled]) => {
+                    const isAvailable = availableSources.length === 0 || availableSources.includes(db);
+                    const isDisabled = !isAvailable;
+
+                    return (
+                      <div key={db} className="flex items-center space-x-2">
+                        <Checkbox
+                          id={`db-${db}`}
+                          checked={enabled}
+                          disabled={isDisabled}
+                          onCheckedChange={(checked) =>
+                            setSelectedDatabases({
+                              ...selectedDatabases,
+                              [db]: !!checked,
+                            })
+                          }
+                        />
+                        <label
+                          htmlFor={`db-${db}`}
+                          className={`text-sm ${
+                            isDisabled ? 'cursor-not-allowed text-muted-foreground' : 'cursor-pointer'
+                          }`}
+                        >
+                          <span className="font-mono uppercase">{db}</span>
+                          {db === 'openalex' && ' - 현대 논문 (2.5억+건, 초록 포함)'}
+                          {db === 'gbif' && ' - 표본 기록 (21억+건, 채집 날짜/위치)'}
+                          {db === 'obis' && ' - 해양 출현 기록 (1억+건)'}
+                          {db === 'nanet' && ' - 한국 국회도서관 논문 (학위논문, 학술지)'}
+                          {db === 'pubmed' && ' - 생물의학 논문 (NCBI, 초록 포함)'}
+                          {isDisabled && (
+                            <span className="ml-2 text-xs text-red-500">(API Key 필요)</span>
+                          )}
+                        </label>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
 
@@ -982,7 +1018,16 @@ export default function FirstRecordPage() {
                           <div className="flex-1 min-w-0">
                             <p className="font-medium line-clamp-2">{item.title}</p>
                             <div className="flex gap-2 mt-1 text-sm text-muted-foreground flex-wrap">
-                              <Badge variant="outline" className="text-xs">
+                              <Badge
+                                variant="outline"
+                                className={`text-xs ${
+                                  item.source === 'nanet'
+                                    ? 'border-blue-500 text-blue-700 dark:text-blue-400'
+                                    : item.source === 'pubmed'
+                                    ? 'border-green-500 text-green-700 dark:text-green-400'
+                                    : ''
+                                }`}
+                              >
                                 {item.source.toUpperCase()}
                               </Badge>
                               {item.year && <span>{item.year}</span>}

@@ -15,8 +15,10 @@ import {
   Plus,
   X,
   Construction,
+  Mail,
 } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import type { Keyword } from '@/app/db';
 import type {
   GetKeywordsResponse,
@@ -24,6 +26,7 @@ import type {
   DeleteKeywordResponse,
   PatchKeywordResponse,
 } from '@/app/types/api';
+import type { EmailSubscription } from '@/app/db/schema';
 
 export default function SettingsPage() {
   const [keywords, setKeywords] = useState<Keyword[]>([]);
@@ -32,9 +35,16 @@ export default function SettingsPage() {
   const [loadingIds, setLoadingIds] = useState<Set<string>>(new Set());
   const [error, setError] = useState<string | null>(null);
 
-  // 키워드 목록 로드
+  // Email subscription state
+  const [emailSubscription, setEmailSubscription] = useState<EmailSubscription | null>(null);
+  const [subscriptionEmail, setSubscriptionEmail] = useState('');
+  const [subscriptionFrequency, setSubscriptionFrequency] = useState<'daily' | 'weekly'>('weekly');
+  const [subscriptionLoading, setSubscriptionLoading] = useState(false);
+
+  // 키워드 및 구독 정보 로드
   useEffect(() => {
     loadKeywords();
+    loadSubscription();
   }, []);
 
   // 에러 메시지 5초 후 자동 사라짐
@@ -149,6 +159,92 @@ export default function SettingsPage() {
     setNewKeyword(kw);
     // 약간의 지연 후 자동 추가 (UX 개선)
     setTimeout(() => addKeyword(), 100);
+  }
+
+  // 이메일 구독 관리
+  async function loadSubscription() {
+    try {
+      // TODO: userId를 실제 인증에서 가져오기
+      const userId = 'temp-user-id';
+      const response = await fetch(`/api/subscriptions?userId=${userId}`);
+      const data = await response.json();
+
+      if (data.success && data.subscriptions.length > 0) {
+        const sub = data.subscriptions[0];
+        setEmailSubscription(sub);
+        setSubscriptionEmail(sub.email);
+        setSubscriptionFrequency(sub.frequency as 'daily' | 'weekly');
+      }
+    } catch (err) {
+      console.error('Failed to load subscription:', err);
+    }
+  }
+
+  async function saveSubscription() {
+    setSubscriptionLoading(true);
+    setError(null);
+
+    try {
+      // TODO: userId를 실제 인증에서 가져오기
+      const userId = 'temp-user-id';
+
+      const enabledKeywords = keywords.filter((k) => k.enabled).map((k) => k.keyword);
+
+      const response = await fetch('/api/subscriptions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          userId,
+          email: subscriptionEmail,
+          frequency: subscriptionFrequency,
+          customKeywords: enabledKeywords,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        setEmailSubscription(data.subscription);
+        setError(null);
+        alert('구독이 설정되었습니다!');
+      } else {
+        throw new Error(data.error || 'Failed to save subscription');
+      }
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '구독 설정 실패');
+    } finally {
+      setSubscriptionLoading(false);
+    }
+  }
+
+  async function cancelSubscription() {
+    if (!confirm('이메일 구독을 취소하시겠습니까?')) return;
+
+    setSubscriptionLoading(true);
+    setError(null);
+
+    try {
+      // TODO: userId를 실제 인증에서 가져오기
+      const userId = 'temp-user-id';
+
+      const response = await fetch(`/api/subscriptions?userId=${userId}`, {
+        method: 'DELETE',
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        setEmailSubscription(null);
+        setSubscriptionEmail('');
+        alert('구독이 취소되었습니다');
+      } else {
+        throw new Error(data.error || 'Failed to cancel subscription');
+      }
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '구독 취소 실패');
+    } finally {
+      setSubscriptionLoading(false);
+    }
   }
 
   return (
@@ -295,23 +391,114 @@ export default function SettingsPage() {
 
         {/* 알림 설정 */}
         <TabsContent value="notifications" className="space-y-4">
+          {/* 이메일 구독 */}
           <Card>
             <CardHeader>
-              <CardTitle>알림 설정</CardTitle>
+              <CardTitle className="flex items-center gap-2">
+                <Mail className="h-5 w-5" />
+                이메일 구독
+              </CardTitle>
               <CardDescription>
-                알림 수신 방법과 주기를 설정하세요
+                관심 키워드의 최신 연구 동향을 이메일로 받아보세요
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-4">
+              {/* 이메일 입력 */}
+              <div className="space-y-2">
+                <Label htmlFor="subscription-email">이메일 주소</Label>
+                <Input
+                  id="subscription-email"
+                  type="email"
+                  placeholder="your.email@example.com"
+                  value={subscriptionEmail}
+                  onChange={(e) => setSubscriptionEmail(e.target.value)}
+                />
+              </div>
+
+              {/* 주기 선택 */}
+              <div className="space-y-2">
+                <Label>발송 주기</Label>
+                <RadioGroup value={subscriptionFrequency} onValueChange={(v) => setSubscriptionFrequency(v as 'daily' | 'weekly')}>
+                  <div className="flex items-center space-x-2">
+                    <RadioGroupItem value="daily" id="daily" />
+                    <Label htmlFor="daily" className="font-normal cursor-pointer">
+                      매일 (오전 9시)
+                    </Label>
+                  </div>
+                  <div className="flex items-center space-x-2">
+                    <RadioGroupItem value="weekly" id="weekly" />
+                    <Label htmlFor="weekly" className="font-normal cursor-pointer">
+                      주간 (매주 월요일 오전 9시)
+                    </Label>
+                  </div>
+                </RadioGroup>
+              </div>
+
+              {/* 키워드 미리보기 */}
+              <div className="space-y-2">
+                <Label>구독 키워드</Label>
+                <div className="flex flex-wrap gap-2">
+                  {keywords.filter((k) => k.enabled).length === 0 ? (
+                    <p className="text-sm text-muted-foreground">
+                      활성화된 관심 키워드가 없습니다. 관심 키워드 탭에서 추가하세요.
+                    </p>
+                  ) : (
+                    keywords
+                      .filter((k) => k.enabled)
+                      .map((k) => (
+                        <Badge key={k.id} variant="secondary">
+                          {k.keyword}
+                        </Badge>
+                      ))
+                  )}
+                </div>
+              </div>
+
+              {/* 구독 상태 */}
+              {emailSubscription && emailSubscription.enabled && (
+                <div className="bg-emerald-50 dark:bg-emerald-950 border border-emerald-200 dark:border-emerald-800 rounded-md p-3">
+                  <p className="text-sm text-emerald-800 dark:text-emerald-200">
+                    ✓ 구독 중: {emailSubscription.email} ({emailSubscription.frequency === 'daily' ? '매일' : '주간'})
+                  </p>
+                  {emailSubscription.lastSentAt && (
+                    <p className="text-xs text-emerald-600 dark:text-emerald-400 mt-1">
+                      마지막 발송: {new Date(emailSubscription.lastSentAt).toLocaleString('ko-KR')}
+                    </p>
+                  )}
+                </div>
+              )}
+
+              {/* 버튼 */}
+              <div className="flex gap-2">
+                <Button
+                  onClick={saveSubscription}
+                  disabled={subscriptionLoading || !subscriptionEmail}
+                  className="flex-1"
+                >
+                  {subscriptionLoading ? '저장 중...' : emailSubscription ? '구독 수정' : '구독하기'}
+                </Button>
+                {emailSubscription && emailSubscription.enabled && (
+                  <Button
+                    onClick={cancelSubscription}
+                    disabled={subscriptionLoading}
+                    variant="outline"
+                  >
+                    구독 취소
+                  </Button>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* 앱 내 알림 */}
+          <Card>
+            <CardHeader>
+              <CardTitle>앱 내 알림</CardTitle>
+              <CardDescription>
+                앱에서 받을 알림을 설정하세요
               </CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
-              <div className="flex items-center justify-between">
-                <div className="space-y-0.5">
-                  <Label>위클리 브리핑</Label>
-                  <p className="text-sm text-muted-foreground">
-                    매주 월요일 연구 동향 요약
-                  </p>
-                </div>
-                <Switch defaultChecked />
-              </div>
               <div className="flex items-center justify-between">
                 <div className="space-y-0.5">
                   <Label>팔로잉 알림</Label>

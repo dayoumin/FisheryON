@@ -19,6 +19,8 @@ export {
 export { OpenAlexClient } from './clients/openalex';
 export { GBIFClient } from './clients/gbif';
 export { OBISClient } from './clients/obis';
+export { NanetAdapter, isNanetAvailable } from './clients/nanet-adapter';
+export { PubMedAdapter, isPubMedAvailable } from './clients/pubmed-adapter';
 
 // 통합 수집기 export
 export { searchLiterature, getAvailableSources } from './collector';

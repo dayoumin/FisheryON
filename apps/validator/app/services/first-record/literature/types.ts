@@ -3,7 +3,7 @@
  */
 
 // 실제 문헌 소스 (검색 가능한 외부 API)
-export type LiteratureSource = 'openalex' | 'gbif' | 'obis';
+export type LiteratureSource = 'openalex' | 'gbif' | 'obis' | 'nanet' | 'pubmed';
 
 // 내부 에러 소스 (validator 자체 검증 에러용)
 export type InternalErrorSource = 'validator';

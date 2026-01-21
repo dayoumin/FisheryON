@@ -8,7 +8,11 @@
       "Bash(npx kill-port:*)",
       "Bash(code:*)",
       "Bash(pnpm lint:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(npx ts-node:*)",
+      "Bash(pnpm add:*)",
+      "Bash(npx tsx:*)",
+      "Bash(cat:*)"
     ]
   }
 }

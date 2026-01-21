@@ -7,6 +7,8 @@
 import { OpenAlexClient } from './clients/openalex';
 import { GBIFClient } from './clients/gbif';
 import { OBISClient } from './clients/obis';
+import { NanetAdapter, isNanetAvailable } from './clients/nanet-adapter';
+import { PubMedAdapter, isPubMedAvailable } from './clients/pubmed-adapter';
 import { progressStore } from './progress-store';
 import type { ILiteratureClient, LiteratureItem, LiteratureSource, CollectorOptions, SourceError, SourceProgress } from './types';
 
@@ -30,16 +32,32 @@ export async function searchLiterature(
     };
   }
 
-  const targetSources = options?.sources || ['openalex', 'gbif', 'obis'];
+  // 기본 소스: 기존 3개 + NANET (한국 논문) + PubMed (국제 논문)
+  const defaultSources: LiteratureSource[] = ['openalex', 'gbif', 'obis'];
+  if (isNanetAvailable()) defaultSources.push('nanet');
+  if (isPubMedAvailable()) defaultSources.push('pubmed');
+
+  const targetSources = options?.sources || defaultSources;
   const maxResultsPerSource = options?.maxResultsPerSource || 10;
   const sessionId = options?.sessionId;
 
   // 클라이언트 초기화
-  const clients: Record<LiteratureSource, ILiteratureClient> = {
+  const allClients: Partial<Record<LiteratureSource, ILiteratureClient>> = {
     openalex: new OpenAlexClient(),
     gbif: new GBIFClient(),
     obis: new OBISClient(),
+    nanet: isNanetAvailable() ? new NanetAdapter() : undefined,
+    pubmed: isPubMedAvailable() ? new PubMedAdapter() : undefined,
   };
+
+  // 실제 사용 가능한 클라이언트만 필터링
+  const clients: Record<string, ILiteratureClient> = {};
+  for (const source of targetSources) {
+    const client = allClients[source];
+    if (client) {
+      clients[source] = client;
+    }
+  }
 
   const results: LiteratureItem[] = [];
   const errors: SourceError[] = [];
@@ -223,5 +241,8 @@ function addUniqueItems(target: LiteratureItem[], items: LiteratureItem[]): void
  * 소스별 사용 가능 여부 확인
  */
 export function getAvailableSources(): LiteratureSource[] {
-  return ['openalex', 'gbif', 'obis'];
+  const sources: LiteratureSource[] = ['openalex', 'gbif', 'obis'];
+  if (isNanetAvailable()) sources.push('nanet');
+  if (isPubMedAvailable()) sources.push('pubmed');
+  return sources;
 }

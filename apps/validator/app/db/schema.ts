@@ -25,7 +25,7 @@ export const users = sqliteTable('users', {
 
 /**
  * Keywords 테이블
- * 개인 사용자의 관심 키워드
+ * 개인 사용자의 관심 키워드 (최초기록 알림용)
  */
 export const keywords = sqliteTable(
   'keywords',
@@ -45,6 +45,61 @@ export const keywords = sqliteTable(
     userIdIdx: index('keywords_user_id_idx').on(table.userId),
     // userId + keyword 복합 unique 인덱스 (중복 방지)
     userKeywordIdx: uniqueIndex('keywords_user_keyword_idx').on(
+      table.userId,
+      table.keyword
+    ),
+  })
+);
+
+/**
+ * OrganizationKeywords 테이블
+ * 관리자가 설정하는 글로벌 연구동향 키워드
+ * 예: AI, aquaculture, climate change, ocean acidification
+ */
+export const organizationKeywords = sqliteTable(
+  'organization_keywords',
+  {
+    id: text('id').primaryKey(), // UUID
+    keyword: text('keyword').notNull().unique(), // 전역 고유
+    category: text('category'), // 'technology', 'environment', 'species' 등 (선택)
+    description: text('description'), // 키워드 설명
+    enabled: integer('enabled', { mode: 'boolean' }).notNull().default(true),
+    createdBy: text('created_by').references(() => users.id), // 생성한 관리자
+    createdAt: text('created_at')
+      .notNull()
+      .default(sql`CURRENT_TIMESTAMP`),
+    updatedAt: text('updated_at')
+      .notNull()
+      .default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => ({
+    // enabled 인덱스 (활성화된 키워드만 조회)
+    enabledIdx: index('org_keywords_enabled_idx').on(table.enabled),
+  })
+);
+
+/**
+ * TrendKeywords 테이블
+ * 사용자 개인의 연구동향 팔로잉 키워드
+ */
+export const trendKeywords = sqliteTable(
+  'trend_keywords',
+  {
+    id: text('id').primaryKey(), // UUID
+    userId: text('user_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    keyword: text('keyword').notNull(),
+    enabled: integer('enabled', { mode: 'boolean' }).notNull().default(true),
+    createdAt: text('created_at')
+      .notNull()
+      .default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => ({
+    // userId 인덱스
+    userIdIdx: index('trend_keywords_user_id_idx').on(table.userId),
+    // userId + keyword 복합 unique 인덱스 (중복 방지)
+    userKeywordIdx: uniqueIndex('trend_keywords_user_keyword_idx').on(
       table.userId,
       table.keyword
     ),
@@ -150,12 +205,51 @@ export const notifications = sqliteTable('notifications', {
     .default(sql`CURRENT_TIMESTAMP`),
 });
 
+/**
+ * Email Subscriptions 테이블
+ * 이메일 구독 관리
+ */
+export const emailSubscriptions = sqliteTable(
+  'email_subscriptions',
+  {
+    id: text('id').primaryKey(), // UUID
+    userId: text('user_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+
+    email: text('email').notNull(),
+    frequency: text('frequency').notNull().default('weekly'), // 'daily' | 'weekly'
+    enabled: integer('enabled', { mode: 'boolean' }).notNull().default(true),
+
+    // JSON string array: ["keyword1", "keyword2"]
+    customKeywords: text('custom_keywords'),
+
+    lastSentAt: text('last_sent_at'),
+    createdAt: text('created_at')
+      .notNull()
+      .default(sql`CURRENT_TIMESTAMP`),
+    updatedAt: text('updated_at')
+      .notNull()
+      .default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => ({
+    userIdIdx: index('email_subs_user_id_idx').on(table.userId),
+    emailIdx: uniqueIndex('email_subs_email_idx').on(table.email),
+  })
+);
+
 // Type exports
 export type User = typeof users.$inferSelect;
 export type NewUser = typeof users.$inferInsert;
 
 export type Keyword = typeof keywords.$inferSelect;
 export type NewKeyword = typeof keywords.$inferInsert;
+
+export type OrganizationKeyword = typeof organizationKeywords.$inferSelect;
+export type NewOrganizationKeyword = typeof organizationKeywords.$inferInsert;
+
+export type TrendKeyword = typeof trendKeywords.$inferSelect;
+export type NewTrendKeyword = typeof trendKeywords.$inferInsert;
 
 export type Trend = typeof trends.$inferSelect;
 export type NewTrend = typeof trends.$inferInsert;
@@ -165,3 +259,6 @@ export type NewUserTrend = typeof userTrends.$inferInsert;
 
 export type Notification = typeof notifications.$inferSelect;
 export type NewNotification = typeof notifications.$inferInsert;
+
+export type EmailSubscription = typeof emailSubscriptions.$inferSelect;
+export type NewEmailSubscription = typeof emailSubscriptions.$inferInsert;

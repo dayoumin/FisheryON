@@ -5,11 +5,36 @@
  */
 
 import { NextRequest, NextResponse } from 'next/server';
-import { collectBatch } from '@/app/services/trends/openalex-collector';
+import { collectBatch } from '@/app/services/trends/multi-source-collector';
 import type { CollectRequest } from '@/app/types/trends';
+import { checkRateLimit } from '@/app/lib/rate-limit';
 
 export async function POST(request: NextRequest) {
   try {
+    // Rate Limiting (IP 기반)
+    const ip = request.headers.get('x-forwarded-for') || 'unknown';
+    const rateLimit = checkRateLimit(ip, 5, 60000); // 1분에 5회
+
+    if (!rateLimit.allowed) {
+      const resetInSeconds = Math.ceil((rateLimit.resetAt - Date.now()) / 1000);
+      return NextResponse.json(
+        {
+          error: '요청 횟수 제한을 초과했습니다',
+          message: `${resetInSeconds}초 후 다시 시도해주세요`,
+          resetAt: rateLimit.resetAt,
+        },
+        {
+          status: 429,
+          headers: {
+            'Retry-After': resetInSeconds.toString(),
+            'X-RateLimit-Limit': '5',
+            'X-RateLimit-Remaining': '0',
+            'X-RateLimit-Reset': rateLimit.resetAt.toString(),
+          },
+        }
+      );
+    }
+
     const body = (await request.json()) as CollectRequest;
 
     const { keywords, fromDate, limit = 25 } = body;
@@ -42,15 +67,24 @@ export async function POST(request: NextRequest) {
       console.error(`[Trends] ${errors.length} errors:`, errors);
     }
 
-    return NextResponse.json({
-      success: true,
-      results,
-      stats: {
-        totalKeywords: keywords.length,
-        totalTrends,
-        errors: errors.length,
+    return NextResponse.json(
+      {
+        success: true,
+        results,
+        stats: {
+          totalKeywords: keywords.length,
+          totalTrends,
+          errors: errors.length,
+        },
       },
-    });
+      {
+        headers: {
+          'X-RateLimit-Limit': '5',
+          'X-RateLimit-Remaining': rateLimit.remaining.toString(),
+          'X-RateLimit-Reset': rateLimit.resetAt.toString(),
+        },
+      }
+    );
   } catch (error) {
     console.error('[Trends] Collection error:', error);
 
