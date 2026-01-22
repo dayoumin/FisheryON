@@ -41,3 +41,7 @@ coverage/
 # Tauri
 src-tauri/target/
 MyCoding_Book
+
+# Backup files
+*.tar.gz
+*_backup_*.tar.gz
