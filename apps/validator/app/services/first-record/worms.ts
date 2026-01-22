@@ -3,8 +3,7 @@
  */
 
 import { fetchWithRetry, delay, InputValidator } from './utils';
-
-const WORMS_BASE_URL = 'https://www.marinespecies.org/rest';
+import { WORMS_API } from '@/app/config/external-apis';
 
 // WoRMS API 응답 타입
 interface WormsApiRecord {
@@ -41,7 +40,7 @@ export interface SynonymExtractionResult {
 
 async function fetchWormsRecord(scientificName: string): Promise<WormsApiRecord | null> {
   const encodedName = encodeURIComponent(scientificName);
-  const url = `${WORMS_BASE_URL}/AphiaRecordsByMatchNames?scientificnames[]=${encodedName}&marine_only=false`;
+  const url = `${WORMS_API.BASE_URL}/AphiaRecordsByMatchNames?scientificnames[]=${encodedName}&marine_only=false`;
 
   try {
     const response = await fetchWithRetry(url, {
@@ -71,7 +70,7 @@ async function fetchWormsRecord(scientificName: string): Promise<WormsApiRecord 
 }
 
 async function fetchSynonyms(aphiaId: number): Promise<WormsSynonymApiRecord[]> {
-  const url = `${WORMS_BASE_URL}/AphiaSynonymsByAphiaID/${aphiaId}`;
+  const url = `${WORMS_API.BASE_URL}/AphiaSynonymsByAphiaID/${aphiaId}`;
 
   try {
     const response = await fetchWithRetry(url, {
@@ -92,7 +91,7 @@ async function fetchSynonyms(aphiaId: number): Promise<WormsSynonymApiRecord[]> 
 }
 
 async function fetchRecordById(aphiaId: number): Promise<WormsApiRecord | null> {
-  const url = `${WORMS_BASE_URL}/AphiaRecordByAphiaID/${aphiaId}`;
+  const url = `${WORMS_API.BASE_URL}/AphiaRecordByAphiaID/${aphiaId}`;
 
   try {
     const response = await fetchWithRetry(url, {

@@ -7,6 +7,7 @@
  */
 
 import { fetchWithRetry } from './utils';
+import { OPENALEX_API } from '@/app/config/external-apis';
 
 // OpenAlex 논문 타입
 export interface OpenAlexWork {
@@ -133,7 +134,7 @@ export async function searchOpenAlex(
     params.append('filter', `publication_year:${from}-${to}`);
   }
 
-  const url = `https://api.openalex.org/works?${params.toString()}`;
+  const url = `${OPENALEX_API.BASE_URL}/works?${params.toString()}`;
 
   try {
     const response = await fetchWithRetry(url, {

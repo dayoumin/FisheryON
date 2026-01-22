@@ -9,6 +9,7 @@
 import { fetchWithRetry } from '../../utils';
 import type { ILiteratureClient, LiteratureItem, SearchOptions } from '../types';
 import { applyKeywordFilters, openAlexTextExtractor } from '../keyword-filter';
+import { OPENALEX_API } from '@/app/config/external-apis';
 
 // OpenAlex 논문 타입
 export interface OpenAlexWork {
@@ -141,7 +142,7 @@ export class OpenAlexClient implements ILiteratureClient {
       params.append('filter', filters.join(','));
     }
 
-    const url = `https://api.openalex.org/works?${params.toString()}`;
+    const url = `${OPENALEX_API.BASE_URL}/works?${params.toString()}`;
 
     try {
       const response = await fetchWithRetry(url, {

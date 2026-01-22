@@ -16,6 +16,8 @@
  * - PUBMED_API_KEY: (선택) API 키 - 없어도 동작하지만 느림
  */
 
+import { PUBMED_API } from '@/app/config/external-apis';
+
 export interface PubMedSearchOptions {
   yearFrom?: number;
   yearTo?: number;
@@ -96,7 +98,7 @@ interface EFetchResponse {
 export class PubMedClient {
   readonly source = 'pubmed' as const;
   private readonly apiKey: string;
-  private readonly baseUrl = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils';
+  private readonly baseUrl = PUBMED_API.BASE_URL;
   private lastRequestTime = 0;
   private readonly apiDelay: number;
   private retryCount = 0;

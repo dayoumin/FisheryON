@@ -2,16 +2,11 @@
 
 당장 할 일 (1~3일)
 
-## 오늘 할 일
-
-### 1. 공유 패키지 검토
-
-- [ ] packages/ui 필요 여부 결정
-- [ ] packages/shared 필요 여부 결정
-
----
-
 ## 완료됨
+
+### 공유 패키지 검토 (완료)
+- [x] packages/ui 필요 여부 결정 → **불필요** (first-record가 별도 앱이 아닌 validator 내 탭)
+- [x] packages/shared 필요 여부 결정 → **불필요** (design-tokens가 이미 중앙화됨)
 
 ### 연구동향 시스템 (완료)
 - [x] OpenAlex, NANET, PubMed 통합 검색

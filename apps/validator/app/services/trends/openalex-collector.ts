@@ -11,6 +11,7 @@ import type {
   CollectRequest,
   CollectResult,
 } from '@/app/types/trends';
+import { OPENALEX_API } from '@/app/config/external-apis';
 
 /**
  * Abstract inverted index를 일반 텍스트로 변환
@@ -87,7 +88,7 @@ async function searchOpenAlex(
 ): Promise<OpenAlexResponse> {
   const { fromDate, limit = 25 } = options;
 
-  const baseUrl = 'https://api.openalex.org/works';
+  const baseUrl = `${OPENALEX_API.BASE_URL}/works`;
 
   // 필터 구성
   const filters: string[] = [];

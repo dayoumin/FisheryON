@@ -9,8 +9,7 @@
 import type { ILiteratureClient, LiteratureItem, SearchOptions } from '../types';
 import { applyKeywordFilters, specimenTextExtractor } from '../keyword-filter';
 import { delay } from '@/app/utils/batchProcessing';
-
-const GBIF_API_BASE = 'https://api.gbif.org/v1';
+import { GBIF_API } from '@/app/config/external-apis';
 
 // API 호출 간격 (ms)
 const API_DELAY = 300;
@@ -140,7 +139,7 @@ export class GBIFClient implements ILiteratureClient {
       limit: '5', // 여러 결과 중 nubKey가 있는 것 찾기
     });
 
-    const url = `${GBIF_API_BASE}/species/search?${params}`;
+    const url = `${GBIF_API.BASE_URL}/species/search?${params}`;
 
     const response = await fetch(url);
     if (!response.ok) {
@@ -192,7 +191,7 @@ export class GBIFClient implements ILiteratureClient {
       params.append('year', `1700,${options.yearTo}`);
     }
 
-    const url = `${GBIF_API_BASE}/occurrence/search?${params}`;
+    const url = `${GBIF_API.BASE_URL}/occurrence/search?${params}`;
 
     const response = await fetch(url);
     if (!response.ok) {

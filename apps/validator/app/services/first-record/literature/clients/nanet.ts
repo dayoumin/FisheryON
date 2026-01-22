@@ -11,6 +11,8 @@
  * - OPENALEX_EMAIL: (선택) OpenAlex polite pool 사용
  */
 
+import { OPENALEX_API } from '@/app/config/external-apis';
+
 export interface NanetSearchOptions {
   yearFrom?: number;
   yearTo?: number;
@@ -249,7 +251,7 @@ export class NanetClient {
   private async searchOpenAlex(doi: string): Promise<OpenAlexEnrichment | null> {
     try {
       const cleanDOI = doi.replace(/^https?:\/\/doi\.org\//, '');
-      const url = `https://api.openalex.org/works/doi:${cleanDOI}`;
+      const url = `${OPENALEX_API.BASE_URL}/works/doi:${cleanDOI}`;
 
       const headers: Record<string, string> = {
         'User-Agent': 'FisheryON-Validator/1.0 (https://github.com/your-repo)',

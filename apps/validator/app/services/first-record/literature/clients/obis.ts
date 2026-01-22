@@ -9,8 +9,7 @@
 import type { ILiteratureClient, LiteratureItem, SearchOptions } from '../types';
 import { applyKeywordFilters, specimenTextExtractor } from '../keyword-filter';
 import { delay } from '@/app/utils/batchProcessing';
-
-const OBIS_API_BASE = 'https://api.obis.org/v3';
+import { OBIS_API } from '@/app/config/external-apis';
 
 // API 호출 간격 (ms)
 const API_DELAY = 500;
@@ -147,7 +146,7 @@ export class OBISClient implements ILiteratureClient {
       scientificname: scientificName,
     });
 
-    const url = `${OBIS_API_BASE}/taxon?${params}`;
+    const url = `${OBIS_API.BASE_URL}/taxon?${params}`;
 
     const response = await fetch(url);
     if (!response.ok) {
@@ -199,7 +198,7 @@ export class OBISClient implements ILiteratureClient {
       params.append('enddate', `${options.yearTo}-12-31`);
     }
 
-    const url = `${OBIS_API_BASE}/occurrence?${params}`;
+    const url = `${OBIS_API.BASE_URL}/occurrence?${params}`;
 
     const response = await fetch(url);
     if (!response.ok) {

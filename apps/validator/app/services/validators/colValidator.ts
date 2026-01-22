@@ -10,6 +10,11 @@ import {
   getUserFriendlyErrorMessage
 } from "./utils";
 import { globalAPILimiter } from "@/lib/global-api-limiter";
+import { COL_API } from "@/app/config/external-apis";
+
+// CoL API/웹사이트 URL 헬퍼
+const getColApiUrl = (path: string) => `${COL_API.BASE_URL}/dataset/${COL_API.DATASET_ID}${path}`;
+const getColWebUrl = (taxonId: string) => `https://www.catalogueoflife.org/data/taxon/${taxonId}`;
 
 interface COLApiResponse {
   result: COLSearchResult[];
@@ -102,7 +107,7 @@ export class COLValidator implements Validator {
   }
 
   private async searchCOL(scientificName: string): Promise<COLSearchResult | null> {
-    const url = `https://api.catalogueoflife.org/dataset/3LR/nameusage/search`;
+    const url = getColApiUrl('/nameusage/search');
     const params = new URLSearchParams({
       q: scientificName,
       limit: '20'
@@ -413,7 +418,7 @@ export class COLValidator implements Validator {
   }
 
   private async fetchAcceptedNameDetails(acceptedId: string): Promise<COLSearchResult | null> {
-    const url = `https://api.catalogueoflife.org/dataset/3LR/taxon/${acceptedId}`;
+    const url = getColApiUrl(`/taxon/${acceptedId}`);
 
     console.log('[DEBUG] Fetching accepted name from:', url);
 
@@ -449,7 +454,7 @@ export class COLValidator implements Validator {
 
   private async fetchSynonyms(result: Partial<ValidationResult>, taxonId: string): Promise<void> {
     try {
-      const url = `https://api.catalogueoflife.org/dataset/3LR/taxon/${taxonId}/synonyms`;
+      const url = getColApiUrl(`/taxon/${taxonId}/synonyms`);
       
       console.log('[DEBUG] Fetching CoL synonyms from:', url);
       
@@ -479,7 +484,7 @@ export class COLValidator implements Validator {
             
             synonyms.push({
               name: authorship ? `${scientificName} ${authorship}` : scientificName,
-              link: `https://www.catalogueoflife.org/data/taxon/${syn.id}`
+              link: getColWebUrl(syn.id)
             });
           });
         }
@@ -492,7 +497,7 @@ export class COLValidator implements Validator {
             
             synonyms.push({
               name: authorship ? `${scientificName} ${authorship}` : scientificName,
-              link: `https://www.catalogueoflife.org/data/taxon/${syn.id}`
+              link: getColWebUrl(syn.id)
             });
           });
         }
@@ -508,7 +513,7 @@ export class COLValidator implements Validator {
             
             synonyms.push({
               name: authorship ? `${scientificName} ${authorship}` : scientificName,
-              link: `https://www.catalogueoflife.org/data/taxon/${syn.id}`
+              link: getColWebUrl(syn.id)
             });
           });
         }
@@ -525,7 +530,7 @@ export class COLValidator implements Validator {
     const usage = colData.usage;
     
     // CoL 페이지 링크는 항상 포함
-    const colUrl = `https://www.catalogueoflife.org/data/taxon/${colData.id}`;
+    const colUrl = getColWebUrl(colData.id);
     
     // 원본 소스 링크 (있는 경우)
     const sourceUrl = usage?.link;
