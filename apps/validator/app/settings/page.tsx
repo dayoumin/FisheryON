@@ -508,15 +508,6 @@ export default function SettingsPage() {
                 </div>
                 <Switch defaultChecked />
               </div>
-              <div className="flex items-center justify-between">
-                <div className="space-y-0.5">
-                  <Label>신종 등록 알림</Label>
-                  <p className="text-sm text-muted-foreground">
-                    WoRMS에 새로운 종이 등록될 때
-                  </p>
-                </div>
-                <Switch />
-              </div>
             </CardContent>
           </Card>
         </TabsContent>

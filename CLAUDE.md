@@ -11,7 +11,7 @@ This file provides guidance to Claude Code when working with this monorepo.
 ### 핵심 가치 (vs ChatGPT)
 
 ChatGPT가 **못하는 것**에 집중:
-- 실시간 데이터 (WoRMS 오늘 등록된 신종)
+- 실시간 데이터 (최신 논문, 연구 동향)
 - 전문 DB 연동 (학명 검증, 이명 추적)
 - 한국 특화 (국내 논문, 수과원 자료, 법령)
 - 지속 추적 (팔로우 + 알림)
