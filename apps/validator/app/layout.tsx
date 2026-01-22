@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import { Toaster } from '@/components/ui/toaster'
+import { Toaster as SonnerToaster } from 'sonner'
 import ErrorBoundary from '@/app/components/common/ErrorBoundary'
 import { SettingsProvider } from '@/app/hooks/useSettings'
 import { AppShell } from '@/app/components/layout'
@@ -44,6 +45,7 @@ export default function RootLayout({
             <AppShell>
               {children}
               <Toaster />
+              <SonnerToaster position="top-center" richColors />
             </AppShell>
           </SettingsProvider>
         </ErrorBoundary>

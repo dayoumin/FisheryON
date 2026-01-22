@@ -109,6 +109,26 @@ export const FIRST_RECORD_CONFIG = {
 } as const;
 
 /**
+ * Ollama 설정 (로컬 AI)
+ */
+export const OLLAMA_CONFIG = {
+  // Ollama 서버 URL
+  baseUrl: process.env.NEXT_PUBLIC_OLLAMA_URL || 'http://localhost:11434',
+
+  // 기본 모델
+  defaultModel: process.env.NEXT_PUBLIC_OLLAMA_MODEL || 'qwen2.5:7b',
+
+  // API 요청 간 대기 시간 (ms)
+  requestDelay: 500,
+
+  // 생성 옵션
+  generateOptions: {
+    temperature: 0.1,
+    num_predict: 2048,
+  },
+} as const;
+
+/**
  * 환경 변수 (필요시 .env에서 override)
  */
 export const ENV = {

@@ -4,40 +4,21 @@
 
 ## 오늘 할 일
 
-### 1. first-record 기능 통합
-
-- [ ] validator에 최초기록 UI 구현
-  - 참고: `.claude/code-review.md` (통합 코드 리뷰)
-
----
-
-## 내일 할 일
-
-### 2. 통합 코드 이전
-
-- [ ] src/literature/ 통합 (문헌 수집 클라이언트 11개)
-- [ ] src/worms/ 통합 (이명 추출)
-- [ ] API 라우트 통합 (/api/literature, /api/search, /api/export)
-- [ ] 컴포넌트 통합 (LiteratureCard, SpeciesInput)
-
-### 3. 공유 패키지 검토
+### 1. 공유 패키지 검토
 
 - [ ] packages/ui 필요 여부 결정
 - [ ] packages/shared 필요 여부 결정
 
 ---
 
-## 이번 주 내
-
-### 4. 연구동향 서비스 설계
-
-- [ ] 데이터 소스 정리 (WoRMS, OpenAlex 등)
-- [ ] API 설계
-- [ ] UI 설계
-
----
-
 ## 완료됨
+
+### 연구동향 시스템 (완료)
+- [x] OpenAlex, NANET, PubMed 통합 검색
+- [x] 키워드 관리 (조직/사용자)
+- [x] 동향 페이지 UI
+- [x] 이메일 구독 시스템 (배포 시 활성화)
+- [x] 한국 키워드 필터링 최적화 및 테스트
 
 - [x] 모노레포 초기 구조 생성
 - [x] validator 앱 이전
@@ -55,10 +36,25 @@
 - [x] 컬러 팔레트 통일 (primary: cyan)
 - [x] 데스크탑 관련 코드 삭제 (AppWrapper, PlatformProvider, desktop/)
 - [x] first-record 코드 분석 완료 (`.claude/code-review.md`)
-- [x] PDF/LLM 기능 제외 결정 (엑셀/클립보드 복사로 대체)
+- [x] PDF/LLM 기능 유지 결정 (Ollama 기반 AI 분석)
 - [x] 중복 문서 정리 (first-record/docs 세션 파일, validator/temp.md 등)
 - [x] apps/validator/CLAUDE.md 간소화
 
+### first-record 통합 (완료)
+- [x] validator에 최초기록 UI 구현 (`/first-record` 페이지)
+- [x] src/literature/ 통합 (OpenAlex, GBIF, OBIS, NANET, PubMed)
+- [x] src/worms/ 통합 (이명 추출)
+- [x] API 라우트 통합 (/api/first-record/*)
+- [x] 타입 정의 완료 (types/first-record.ts)
+- [x] 설정 파일 구성 (config/first-record.ts)
+- [x] Korea 키워드 최적화 (28개, False Positive 방지)
+- [x] first-record/page.tsx 코드 리뷰 완료
+
+### first-record 코드 개선 (완료)
+- [x] alert() → toast 교체 (sonner 사용)
+- [x] Ollama URL 환경변수화 (OLLAMA_CONFIG)
+- [x] console.log → logger 교체
+
 ---
 
-**Updated**: 2026-01-19
+**Updated**: 2026-01-22

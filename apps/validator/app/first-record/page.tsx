@@ -52,6 +52,9 @@ import {
   type AbstractAnalysisRequest,
 } from '@/app/services/first-record/llm';
 import { delay } from '@/app/utils/batchProcessing';
+import { logger } from '@/app/utils/logger';
+import { toast } from 'sonner';
+import { OLLAMA_CONFIG } from '@/app/config/first-record';
 
 // (검색 전략 프리셋 제거 - 키워드 기반 검색으로 대체)
 
@@ -91,7 +94,7 @@ export default function FirstRecordPage() {
 
   // Ollama 상태
   const [ollamaConnected, setOllamaConnected] = useState<boolean | null>(null);
-  const [ollamaModel, setOllamaModel] = useState('qwen2.5:7b');
+  const [ollamaModel, setOllamaModel] = useState(OLLAMA_CONFIG.defaultModel);
 
   // 사용 가능한 소스 목록
   const [availableSources, setAvailableSources] = useState<string[]>([]);
@@ -118,20 +121,22 @@ export default function FirstRecordPage() {
         }
       }
     } catch (error) {
-      console.error('Failed to fetch available sources:', error);
+      logger.error('Failed to fetch available sources:', error);
     }
   }
 
   async function checkOllamaConnection() {
     try {
-      const response = await fetch('http://localhost:11434/api/tags');
+      const response = await fetch(`${OLLAMA_CONFIG.baseUrl}/api/tags`);
       if (response.ok) {
         const data = await response.json();
         setOllamaConnected(true);
         // 사용 가능한 모델 확인
         const models = data.models || [];
-        const hasQwen = models.some((m: { name: string }) => m.name.includes('qwen2.5:7b'));
-        if (!hasQwen && models.length > 0) {
+        const hasDefaultModel = models.some((m: { name: string }) =>
+          m.name.includes(OLLAMA_CONFIG.defaultModel)
+        );
+        if (!hasDefaultModel && models.length > 0) {
           setOllamaModel(models[0].name);
         }
       } else {
@@ -169,7 +174,7 @@ export default function FirstRecordPage() {
           }
         }
       } catch (error) {
-        console.error('Progress polling error:', error);
+        logger.error('Progress polling error:', error);
       }
     }, 500);
 
@@ -184,7 +189,7 @@ export default function FirstRecordPage() {
   // Tab 1 → Tab 2: 검색 시작
   const handleSearch = async () => {
     if (!scientificName.trim()) {
-      alert('학명을 입력하세요');
+      toast.warning('학명을 입력하세요');
       return;
     }
 
@@ -193,7 +198,7 @@ export default function FirstRecordPage() {
       .map(([source]) => source);
 
     if (selectedSources.length === 0) {
-      alert('최소 하나의 데이터베이스를 선택해주세요');
+      toast.warning('최소 하나의 데이터베이스를 선택해주세요');
       return;
     }
 
@@ -348,7 +353,7 @@ export default function FirstRecordPage() {
             }
           }
         } catch (error) {
-          console.error('Failed to fetch final progress:', error);
+          logger.error('Failed to fetch final progress:', error);
         }
       }
 
@@ -356,7 +361,7 @@ export default function FirstRecordPage() {
       setIsSearching(false);
 
       if (literatureData.items.length === 0) {
-        alert('검색된 문헌이 없습니다. 검색 조건을 변경해보세요.');
+        toast.info('검색된 문헌이 없습니다. 검색 조건을 변경해보세요.');
         setCurrentTab('input');
       } else {
         // Tab 3 (분석)으로 이동
@@ -366,15 +371,15 @@ export default function FirstRecordPage() {
         if (ollamaConnected) {
           await analyzeWithOllama(literatureData.items, synonyms);
         } else {
-          alert('Ollama가 연결되지 않았습니다. 분석을 건너뜁니다.');
+          toast.warning('Ollama가 연결되지 않았습니다. 분석을 건너뜁니다.');
         }
       }
     } catch (error) {
-      console.error('Search error:', error);
+      logger.error('Search error:', error);
       clearInterval(animationTimer);
       setIsSearching(false);
       setSearchProgress(null);
-      alert(error instanceof Error ? error.message : '검색 중 오류가 발생했습니다');
+      toast.error(error instanceof Error ? error.message : '검색 중 오류가 발생했습니다');
     }
   };
 
@@ -407,17 +412,14 @@ export default function FirstRecordPage() {
         const prompt = buildAbstractAnalysisPrompt(request);
 
         // Ollama API 호출
-        const response = await fetch('http://localhost:11434/api/generate', {
+        const response = await fetch(`${OLLAMA_CONFIG.baseUrl}/api/generate`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             model: ollamaModel,
             prompt: prompt,
             stream: false,
-            options: {
-              temperature: 0.1,
-              num_predict: 2048,
-            },
+            options: OLLAMA_CONFIG.generateOptions,
           }),
         });
 
@@ -446,12 +448,12 @@ export default function FirstRecordPage() {
         setAnalyzedCount(i + 1);
         setAnalysisResults(new Map(results));
 
-        // Rate limit 방지 (500ms 대기)
+        // Rate limit 방지
         if (i < items.length - 1) {
-          await delay(500);
+          await delay(OLLAMA_CONFIG.requestDelay);
         }
       } catch (error) {
-        console.error(`[Ollama] Analysis failed for item ${item.id}:`, error);
+        logger.error(`[Ollama] Analysis failed for item ${item.id}:`, error);
         // 실패 시 기본 결과 추가
         results.set(item.id, {
           isCandidate: null,
