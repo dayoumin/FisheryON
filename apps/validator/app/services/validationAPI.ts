@@ -37,16 +37,16 @@ export async function validateNamesAPI(names: string[], databases: string[]) {
     }
 
     if (cachedResult) {
-      console.log('[DEBUG] Cache hit for:', names[0], databases[0]);
+      // [DEBUG] Cache hit for:', names[0], databases[0]);
 
       // 기존 캐시에 authority가 없으면 캐시 무효화
       const result = cachedResult as ValidationResult;
       if (databases[0] === 'col' && !result.authority) {
-        console.log('[DEBUG] Invalidating cache due to missing authority');
+        // [DEBUG] Invalidating cache due to missing authority');
         sessionCache.remove(names[0], databases[0]);
         sessionCache.remove(processedNames[0], databases[0]);
       } else {
-        console.log('[DEBUG] Using cached result');
+        // [DEBUG] Using cached result');
         return [result];
       }
     }
@@ -103,12 +103,12 @@ export async function validateNamesAPI(names: string[], databases: string[]) {
     // 웹 환경에서 세션 캐시에 저장 (성공한 결과만)
     // 원본 이름과 전처리된 이름 모두 캐시 저장 (E. coli / Escherichia coli 모두 캐시)
     if (names.length === 1 && databases.length === 1 && result.results && result.results.length > 0) {
-      console.log('[DEBUG] API response for:', names[0], databases[0]);
+      // [DEBUG] API response for:', names[0], databases[0]);
       const apiResult = result.results[0];
 
       // authority가 있는 경우에만 캐시 저장
       if (apiResult.authority || apiResult.status === '결과 없음') {
-        console.log('[DEBUG] Saving to cache with authority:', apiResult.authority);
+        // [DEBUG] Saving to cache with authority:', apiResult.authority);
         // 원본 이름으로 캐시
         sessionCache.set(names[0], databases[0], apiResult);
         // 전처리된 이름이 다르면 추가 캐시
@@ -116,7 +116,7 @@ export async function validateNamesAPI(names: string[], databases: string[]) {
           sessionCache.set(processedNames[0], databases[0], apiResult);
         }
       } else {
-        console.log('[DEBUG] Not caching result without authority');
+        // [DEBUG] Not caching result without authority');
       }
     }
 

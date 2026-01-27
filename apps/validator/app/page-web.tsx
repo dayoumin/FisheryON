@@ -75,10 +75,6 @@ function ValidatorPage() {
       }
       mediaQuery.addEventListener('change', handleSystemThemeChange)
 
-      // 디버깅
-      console.log('🎯 Desktop Mode:', electronDetected, window.electron)
-      console.log('🎨 Theme:', theme, 'Dark mode:', document.documentElement.classList.contains('dark'))
-
       return () => {
         window.removeEventListener('resize', checkMobile)
         mediaQuery.removeEventListener('change', handleSystemThemeChange)
@@ -328,65 +324,12 @@ function ValidatorPage() {
     }
   };
 
-
-  // 오타 제안 수락 함수 (현재 미사용 - 실시간 방식으로 변경됨)
-  // const handleAcceptSuggestion = (originalName: string, suggestedName: string) => {
-  //   // 입력 텍스트에서 원본 이름을 제안된 이름으로 교체
-  //   const updatedInput = manualInput.replace(
-  //     new RegExp(`\\b${originalName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'g'),
-  //     suggestedName
-  //   );
-
-  //   dispatch({ type: 'SET_MANUAL_INPUT', payload: updatedInput });
-
-  //   // 해당 오타 제안 제거
-  //   setTypoSuggestions(prev => prev.filter(item => item.originalName !== originalName));
-
-  //   // 모든 제안이 처리되면 검증 진행
-  //   if (typoSuggestions.length === 1) {
-  //     setTypoSuggestions([]);
-  //     // 잠시 후 자동 검증 실행
-  //     setTimeout(() => {
-  //       handleManualValidation();
-  //     }, 500);
-  //   }
-  // };
-
-  // 오타 제안 거부 함수 (개별) (현재 미사용 - 실시간 방식으로 변경됨)
-  // const handleRejectSuggestion = (originalName: string) => {
-  //   setTypoSuggestions(prev => prev.filter(item => item.originalName !== originalName));
-
-  //   // 모든 제안이 처리되면 검증 진행
-  //   if (typoSuggestions.length === 1) {
-  //     setTypoSuggestions([]);
-  //     // 수정되지 않은 원본으로 검증 실행
-  //     setTimeout(() => {
-  //       handleManualValidation();
-  //     }, 500);
-  //   }
-  // };
-
-  // 모든 오타 제안 거부 함수 (현재 미사용 - 실시간 방식으로 변경됨)
-  // const handleRejectAllSuggestions = () => {
-  //   setTypoSuggestions([]);
-  //   // 수정되지 않은 원본으로 검증 실행
-  //   setTimeout(() => {
-  //     handleManualValidation();
-  //   }, 500);
-  // };
-
   const validateWithTruncatedNames = async (names: string[]) => {
 
     dispatch({ type: 'SET_ERROR', payload: null });
     dispatch({ type: 'SET_LOADING', payload: true });
     // 기존 결과 유지 - 새로운 검증 결과를 추가
     const existingResults = state.results[selectedDatabase] || [];
-    console.log('🔍 [DEBUG] 검증 시작:', {
-      selectedDatabase,
-      existingResultsCount: existingResults.length,
-      newNames: names,
-      existingResults: existingResults.map(r => r.original)
-    });
     dispatch({ type: 'RESET_PROGRESS' });
     setIsCancelled(false);
     setHasSearched(true);
@@ -422,29 +365,12 @@ function ValidatorPage() {
         }
       }
 
-      // 루프 완료 후 모든 결과 처리
-      console.log('🔍 [DEBUG] 루프 완료:', {
-        newResultsCount: newResults.length,
-        newResults: newResults.map(r => r.original)
-      });
-
       if (newResults.length > 0) {
         // 기존 결과와 새로운 결과 합치기 (중복 제거)
         const combinedResults = [...existingResults, ...newResults];
-        console.log('🔍 [DEBUG] 결과 합치기:', {
-          existingCount: existingResults.length,
-          newCount: newResults.length,
-          combinedCount: combinedResults.length
-        });
-
         const uniqueResults = combinedResults.filter((result, index, arr) =>
           arr.findIndex(r => r.original === result.original) === index
         );
-
-        console.log('🔍 [DEBUG] 중복 제거 후:', {
-          uniqueCount: uniqueResults.length,
-          finalResults: uniqueResults.map(r => r.original)
-        });
 
         dispatch({ type: 'SET_RESULTS', payload: { database: selectedDatabase, results: uniqueResults } });
 

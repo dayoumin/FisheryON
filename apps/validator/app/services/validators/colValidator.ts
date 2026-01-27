@@ -255,7 +255,7 @@ export class COLValidator implements Validator {
         
         // accepted 필드에서 직접 authorship 가져오기
         const acceptedAuthorship = usage.accepted.name?.authorship;
-        console.log('[DEBUG] Synonym detected, accepted authorship from response:', acceptedAuthorship);
+        // [DEBUG] Synonym detected, accepted authorship from response:', acceptedAuthorship);
         
         if (acceptedAuthorship) {
           result.authority = { 
@@ -271,16 +271,16 @@ export class COLValidator implements Validator {
         // 추가 정보가 필요한 경우에만 상세 API 호출
         const acceptedId = usage.acceptedName?.id || usage.accepted?.id;
         if (acceptedId && !acceptedAuthorship) {
-          console.log('[DEBUG] Fetching additional details for accepted ID:', acceptedId);
+          // [DEBUG] Fetching additional details for accepted ID:', acceptedId);
           
           const acceptedDetails = await this.fetchAcceptedNameDetails(acceptedId);
-          console.log('[DEBUG] Accepted name details:', JSON.stringify(acceptedDetails, null, 2));
+          // [DEBUG] Accepted name details:', JSON.stringify(acceptedDetails, null, 2));
           
           if (acceptedDetails && acceptedDetails.usage) {
             // authorship이 없었다면 상세 정보에서 가져오기
             if (!acceptedAuthorship) {
               const authorship = acceptedDetails.usage.name?.authorship || '';
-              console.log('[DEBUG] Accepted name authorship from details:', authorship);
+              // [DEBUG] Accepted name authorship from details:', authorship);
               
               result.authority = { 
                 name: authorship ? authorship.replace(/^[(]|[)]$/g, '').trim() : '-'
@@ -308,7 +308,7 @@ export class COLValidator implements Validator {
         if (acceptedId) {
           await this.fetchSynonyms(result, acceptedId);
         } else {
-          console.log('[DEBUG] No accepted ID found for fetching synonyms');
+          // [DEBUG] No accepted ID found for fetching synonyms');
         }
       } else {
         result.status = 'Accepted';
@@ -420,7 +420,7 @@ export class COLValidator implements Validator {
   private async fetchAcceptedNameDetails(acceptedId: string): Promise<COLSearchResult | null> {
     const url = getColApiUrl(`/taxon/${acceptedId}`);
 
-    console.log('[DEBUG] Fetching accepted name from:', url);
+    // [DEBUG] Fetching accepted name from:', url);
 
     try {
       // 서버사이드에서만 실행
@@ -437,7 +437,7 @@ export class COLValidator implements Validator {
         timeout: 10000
       });
 
-      console.log('[DEBUG] Accepted name API response:', JSON.stringify(data, null, 2));
+      // [DEBUG] Accepted name API response:', JSON.stringify(data, null, 2));
 
       if (!data) return null;
 
@@ -456,7 +456,7 @@ export class COLValidator implements Validator {
     try {
       const url = getColApiUrl(`/taxon/${taxonId}/synonyms`);
       
-      console.log('[DEBUG] Fetching CoL synonyms from:', url);
+      // [DEBUG] Fetching CoL synonyms from:', url);
       
       // 서버사이드에서만 실행
       if (typeof window !== 'undefined') {
@@ -471,7 +471,7 @@ export class COLValidator implements Validator {
         timeout: 10000
       });
       
-      console.log('[DEBUG] CoL synonyms response:', JSON.stringify(synonymsData, null, 2));
+      // [DEBUG] CoL synonyms response:', JSON.stringify(synonymsData, null, 2));
       
       if (synonymsData) {
         const synonyms: Array<{ name: string; link: string }> = [];
@@ -521,7 +521,7 @@ export class COLValidator implements Validator {
         if (result.col) {
           result.col.synonyms = synonyms;
         }
-        console.log('[DEBUG] Total synonyms found:', synonyms.length);
+        // [DEBUG] Total synonyms found:', synonyms.length);
       }
     } catch (error) {
       console.error('CoL synonyms 가져오기 실패:', error);
