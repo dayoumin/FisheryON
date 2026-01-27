@@ -63,17 +63,18 @@ export class SQLiteValidationHistory implements ValidationHistoryDatabase {
     }
   }
 
-  private ensureInitialized(): void {
+  private ensureInitialized(): SQLiteDatabase {
     if (!this.initialized || !this.db) {
       throw new Error('SQLite validation history not initialized');
     }
+    return this.db;
   }
 
   async addEntry(entry: Omit<ValidationHistoryEntry, 'id'>): Promise<void> {
     try {
-      this.ensureInitialized();
-      
-      this.db!.prepare(`
+      const db = this.ensureInitialized();
+
+      db.prepare(`
         INSERT INTO validation_history (
           scientific_name, validated_name, korean_name, english_name,
           is_valid, status, validation_date,
@@ -108,9 +109,9 @@ export class SQLiteValidationHistory implements ValidationHistoryDatabase {
 
   async getEntry(scientificName: string): Promise<ValidationHistoryEntry | null> {
     try {
-      this.ensureInitialized();
-      
-      const row = this.db!.prepare(`
+      const db = this.ensureInitialized();
+
+      const row = db.prepare(`
         SELECT * FROM validation_history
         WHERE scientific_name = ?
         ORDER BY validation_date DESC
@@ -128,9 +129,9 @@ export class SQLiteValidationHistory implements ValidationHistoryDatabase {
 
   async getAllEntries(): Promise<ValidationHistoryEntry[]> {
     try {
-      this.ensureInitialized();
-      
-      const rows = this.db!.prepare(`
+      const db = this.ensureInitialized();
+
+      const rows = db.prepare(`
         SELECT * FROM validation_history
         ORDER BY validation_date DESC
       `).all() as any[];
@@ -144,9 +145,9 @@ export class SQLiteValidationHistory implements ValidationHistoryDatabase {
 
   async getEntriesByDateRange(startDate: Date, endDate: Date): Promise<ValidationHistoryEntry[]> {
     try {
-      this.ensureInitialized();
-      
-      const rows = this.db!.prepare(`
+      const db = this.ensureInitialized();
+
+      const rows = db.prepare(`
         SELECT * FROM validation_history
         WHERE validation_date BETWEEN ? AND ?
         ORDER BY validation_date DESC
@@ -161,10 +162,10 @@ export class SQLiteValidationHistory implements ValidationHistoryDatabase {
 
   async getStats(): Promise<ValidationHistoryStats> {
     try {
-      this.ensureInitialized();
-      
-      const stats = this.db!.prepare(`
-        SELECT 
+      const db = this.ensureInitialized();
+
+      const stats = db.prepare(`
+        SELECT
           COUNT(*) as total_validations,
           COUNT(DISTINCT scientific_name) as unique_species,
           SUM(CASE WHEN is_valid = 1 THEN 1 ELSE 0 END) as valid_species,
@@ -172,8 +173,8 @@ export class SQLiteValidationHistory implements ValidationHistoryDatabase {
           MAX(validation_date) as last_validation_date
         FROM validation_history
       `).get() as any;
-      
-      const frequentlyValidated = this.db!.prepare(`
+
+      const frequentlyValidated = db.prepare(`
         SELECT scientific_name, COUNT(*) as count
         FROM validation_history
         GROUP BY scientific_name
@@ -207,8 +208,8 @@ export class SQLiteValidationHistory implements ValidationHistoryDatabase {
 
   async clear(): Promise<void> {
     try {
-      this.ensureInitialized();
-      this.db!.prepare('DELETE FROM validation_history').run();
+      const db = this.ensureInitialized();
+      db.prepare('DELETE FROM validation_history').run();
     } catch (error) {
       console.error('Failed to clear validation history:', error);
     }

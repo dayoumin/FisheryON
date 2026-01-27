@@ -518,7 +518,9 @@ export class COLValidator implements Validator {
           });
         }
         
-        result.col!.synonyms = synonyms;
+        if (result.col) {
+          result.col.synonyms = synonyms;
+        }
         console.log('[DEBUG] Total synonyms found:', synonyms.length);
       }
     } catch (error) {
@@ -527,15 +529,17 @@ export class COLValidator implements Validator {
   }
 
   private setUrlAndSource(result: Partial<ValidationResult>, colData: COLSearchResult): void {
+    if (!result.col) return;
+
     const usage = colData.usage;
-    
+
     // CoL 페이지 링크는 항상 포함
     const colUrl = getColWebUrl(colData.id);
-    
+
     // 원본 소스 링크 (있는 경우)
     const sourceUrl = usage?.link;
     let linkSource = 'COL';
-    
+
     if (sourceUrl) {
       if (sourceUrl.includes('marinespecies.org')) {
         linkSource = 'WoRMS';
@@ -555,23 +559,24 @@ export class COLValidator implements Validator {
         linkSource = 'LPSN';
       }
     }
-    
+
     // 기존 호환성 유지하면서 새 필드 추가
-    result.col!.link = colUrl;              // 메인 링크는 CoL 페이지
-    result.col!.url = sourceUrl || colUrl;  // 기존 코드 호환성
-    result.col!.colUrl = colUrl;            // CoL 직접 링크 추가
-    result.col!.sourceUrl = sourceUrl;      // 원본 DB 링크
-    result.col!.linkSource = linkSource;
+    result.col.link = colUrl;              // 메인 링크는 CoL 페이지
+    result.col.url = sourceUrl || colUrl;  // 기존 코드 호환성
+    result.col.colUrl = colUrl;            // CoL 직접 링크 추가
+    result.col.sourceUrl = sourceUrl;      // 원본 DB 링크
+    result.col.linkSource = linkSource;
   }
 
   private setClassification(result: Partial<ValidationResult>, classification?: Array<{ name: string; rank: string }>): void {
+    if (!result.col) return;
     if (!classification || !Array.isArray(classification)) return;
 
     const findBestRank = (rank: string): string | undefined => {
       const candidates = classification.filter(c => c.rank === rank);
       if (candidates.length === 0) return undefined;
       if (candidates.length === 1) return candidates[0].name;
-      
+
       // 여러 개인 경우 우선순위 지정
       const preferred = candidates.find(c => {
         const name = c.name;
@@ -583,30 +588,32 @@ export class COLValidator implements Validator {
           rank === 'family' && name === 'Hominidae'
         );
       });
-      
+
       return preferred ? preferred.name : candidates[candidates.length - 1].name;
     };
-    
-    result.col!.kingdom = findBestRank('kingdom');
-    result.col!.phylum = findBestRank('phylum');
-    result.col!.class = findBestRank('class');
-    result.col!.order = findBestRank('order');
-    result.col!.family = findBestRank('family');
-    result.col!.genus = findBestRank('genus');
+
+    result.col.kingdom = findBestRank('kingdom');
+    result.col.phylum = findBestRank('phylum');
+    result.col.class = findBestRank('class');
+    result.col.order = findBestRank('order');
+    result.col.family = findBestRank('family');
+    result.col.genus = findBestRank('genus');
 
     // 공통 필드에도 설정
-    result.kingdom = result.col!.kingdom;
-    result.phylum = result.col!.phylum;
-    result.class = result.col!.class;
-    result.order = result.col!.order;
-    result.family = result.col!.family;
-    result.genus = result.col!.genus;
+    result.kingdom = result.col.kingdom;
+    result.phylum = result.col.phylum;
+    result.class = result.col.class;
+    result.order = result.col.order;
+    result.family = result.col.family;
+    result.genus = result.col.genus;
   }
 
   private setUpdateDate(result: Partial<ValidationResult>, usage: COLUsage): void {
+    if (!result.col) return;
+
     let updatedAt = null;
     let dateSource = null;
-    
+
     // 우선순위대로 날짜 확인
     if (usage.scrutinizerDate) {
       updatedAt = usage.scrutinizerDate;
@@ -618,20 +625,20 @@ export class COLValidator implements Validator {
       updatedAt = usage.created;
       dateSource = "생성일";
     }
-    
+
     if (updatedAt) {
       // ISO 날짜 형식 처리
       if (typeof updatedAt === 'string' && updatedAt.match(/^\d{4}-\d{2}-\d{2}$/)) {
-        result.col!.updatedAt = validateAndFormatDate(updatedAt + 'T00:00:00');
+        result.col.updatedAt = validateAndFormatDate(updatedAt + 'T00:00:00');
       } else {
-        result.col!.updatedAt = validateAndFormatDate(updatedAt);
-      }
-      
-      if (dateSource) {
-        result.col!.dateSource = dateSource;
+        result.col.updatedAt = validateAndFormatDate(updatedAt);
       }
 
-      result.lastModified = result.col!.updatedAt;
+      if (dateSource) {
+        result.col.dateSource = dateSource;
+      }
+
+      result.lastModified = result.col.updatedAt;
     }
   }
 

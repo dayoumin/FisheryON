@@ -198,8 +198,9 @@ export class AutoMonitor {
   // 특정 학명의 주기 가져오기
   static getNameInterval(name: string): MonitoringInterval {
     // 캐시 확인
-    if (this.intervalCache.has(name)) {
-      return this.intervalCache.get(name)!;
+    const cached = this.intervalCache.get(name);
+    if (cached !== undefined) {
+      return cached;
     }
 
     const config = this.getConfig();
@@ -220,8 +221,9 @@ export class AutoMonitor {
   // 특정 학명의 DB 목록 가져오기
   static getNameDatabases(name: string): DatabaseType[] {
     // 캐시 확인
-    if (this.dbCache.has(name)) {
-      return this.dbCache.get(name)!;
+    const cached = this.dbCache.get(name);
+    if (cached !== undefined) {
+      return cached;
     }
 
     const config = this.getConfig();

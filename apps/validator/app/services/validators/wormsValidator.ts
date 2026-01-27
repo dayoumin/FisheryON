@@ -237,13 +237,14 @@ export class WoRMSValidator implements Validator {
       }
 
       const synonymsData = JSON.parse(text);
-      if (Array.isArray(synonymsData)) {
+      const wormsResult = result.worms;
+      if (Array.isArray(synonymsData) && wormsResult) {
         synonymsData.forEach((syn: { AphiaID: number; scientificname: string; status: string }) => {
           const synonymLink = `https://www.marinespecies.org/aphia.php?p=taxdetails&id=${syn.AphiaID}`;
           if (syn.status === 'basionym') {
-            result.worms!.basionym = { name: syn.scientificname, link: synonymLink };
+            wormsResult.basionym = { name: syn.scientificname, link: synonymLink };
           } else {
-            result.worms!.synonyms!.push({ name: syn.scientificname, link: synonymLink });
+            wormsResult.synonyms?.push({ name: syn.scientificname, link: synonymLink });
           }
         });
       }

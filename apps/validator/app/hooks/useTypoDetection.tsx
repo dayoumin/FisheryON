@@ -642,7 +642,7 @@ export function useTypoDetection() {
       }
       genus3KeysCache.current.set(g3, keys);
     }
-    return genus3KeysCache.current.get(g3)!;
+    return genus3KeysCache.current.get(g3) ?? [];
   }, [indexData]);
 
   const ensureGenus3SpeciesFirst3 = useCallback((genusExact: string, spFirst3: string): string[] => {
@@ -671,18 +671,19 @@ export function useTypoDetection() {
       }
       genus3SpeciesFirst3Cache.current.set(cacheKey, names);
     }
-    return genus3SpeciesFirst3Cache.current.get(cacheKey)!;
+    return genus3SpeciesFirst3Cache.current.get(cacheKey) ?? [];
   }, [indexData, ensureGenus3Keys, getNamesFromBucket]);
 
   const collectCandidatesBy2x2 = useCallback((genus: string, species: string): string[] => {
     if (!indexData) return [];
+    const currentIndex = indexData.index;
     const gp2 = genus.substring(0, 2).toLowerCase();
     const ss2 = species.substring(species.length - 2).toLowerCase();
     const result = new Set<string>();
 
     const tryAddFromKeys = (keys: string[]) => {
       for (const key of keys) {
-        const bucket = indexData!.index[key];
+        const bucket = currentIndex[key];
         if (!bucket) continue;
 
         // v2: flat/nested 버킷에서 전체 학명 추출
@@ -695,25 +696,25 @@ export function useTypoDetection() {
     const ensurePrefix2 = () => {
       if (!prefix2Cache.current.has(gp2)) {
         const keys: string[] = [];
-        for (const key of Object.keys(indexData!.index)) {
+        for (const key of Object.keys(currentIndex)) {
           if (key.startsWith(gp2)) keys.push(key);
           if (keys.length >= PREFIX2_KEYS_MAX) break;
         }
         prefix2Cache.current.set(gp2, keys);
       }
-      return prefix2Cache.current.get(gp2)!;
+      return prefix2Cache.current.get(gp2) ?? [];
     };
 
     const ensureSuffix2 = () => {
       if (!suffix2Cache.current.has(ss2)) {
         const keys: string[] = [];
-        for (const key of Object.keys(indexData!.index)) {
+        for (const key of Object.keys(currentIndex)) {
           if (key.endsWith(ss2)) keys.push(key);
           if (keys.length >= PREFIX2_KEYS_MAX) break;
         }
         suffix2Cache.current.set(ss2, keys);
       }
-      return suffix2Cache.current.get(ss2)!;
+      return suffix2Cache.current.get(ss2) ?? [];
     };
 
     const pKeys = ensurePrefix2();

@@ -56,6 +56,32 @@ interface OpenAlexEnrichment {
   pdfUrl?: string;
 }
 
+// NANET API 응답 타입
+interface NanetApiAuthor {
+  name?: string;
+}
+
+interface NanetApiJournal {
+  title?: string;
+}
+
+interface NanetApiSearchItem {
+  lodID: string;
+  divFlag: string;
+  title: string;
+  authorList?: NanetApiAuthor[];
+  pubYear?: string;
+  journal?: NanetApiJournal;
+  publisher?: string;
+}
+
+interface NanetApiDetailResponse {
+  abst?: string;
+  keyword?: string;
+  doi?: string;
+  docUrl?: string;
+}
+
 /**
  * 국회도서관 API 클라이언트
  *
@@ -146,12 +172,12 @@ export class NanetClient {
       console.log(`[NANET] Found ${searchList.length} results`);
 
       // 기본 정보 파싱
-      const articles: NanetArticle[] = searchList.map((item: any) => ({
+      const articles: NanetArticle[] = (searchList as NanetApiSearchItem[]).map((item) => ({
         id: item.lodID,
         lodID: item.lodID,
         divFlag: item.divFlag,
         title: item.title,
-        authors: item.authorList?.map((a: any) => a.name) || [],
+        authors: item.authorList?.map((a) => a.name).filter((name): name is string => !!name) || [],
         year: item.pubYear ? parseInt(item.pubYear) : null,
         journal: item.journal?.title,
         publisher: item.publisher,
@@ -204,10 +230,10 @@ export class NanetClient {
           pdfUrl: openAlexData?.pdfUrl || detail?.docUrl || undefined,
           citationCount: openAlexData?.citationCount,
           openAccessUrl: openAlexData?.openAccessUrl,
-          externalSearchLinks: {
-            ...article.externalSearchLinks!,
+          externalSearchLinks: article.externalSearchLinks ? {
+            ...article.externalSearchLinks,
             doiUrl: detail?.doi || openAlexData?.doi || undefined,
-          },
+          } : undefined,
         });
       } catch (error) {
         console.error(`[NANET] Failed to enrich article ${article.lodID}:`, error);
@@ -221,7 +247,7 @@ export class NanetClient {
   /**
    * 상세 정보 가져오기
    */
-  private async fetchDetail(lodID: string, divFlag: string): Promise<any> {
+  private async fetchDetail(lodID: string, divFlag: string): Promise<NanetApiDetailResponse | null> {
     const body = new URLSearchParams({
       authKey: this.apiKey,
       lodID,
@@ -303,7 +329,7 @@ export class NanetClient {
   /**
    * 외부 검색 링크 생성
    */
-  private generateExternalLinks(item: any): NanetArticle['externalSearchLinks'] {
+  private generateExternalLinks(item: NanetApiSearchItem): NanetArticle['externalSearchLinks'] {
     const encodedTitle = encodeURIComponent(item.title);
 
     return {

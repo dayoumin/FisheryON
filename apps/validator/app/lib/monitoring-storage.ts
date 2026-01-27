@@ -57,7 +57,7 @@ export class MonitoringStorage {
 
     // DB 변경 여부 확인: initialValidationResult가 없으면 pending 상태로 시작
     const hasPendingValidation = !request.initialValidationResult;
-    const isPendingStatus = hasPendingValidation ? 'pending' : request.initialValidationResult!.status;
+    const isPendingStatus = request.initialValidationResult?.status ?? 'pending';
 
     // WoRMS/CoL pending 항목은 즉시 재검증되도록 nextCheckAt을 현재 시간으로 설정
     const needsImmediateRevalidation = hasPendingValidation &&

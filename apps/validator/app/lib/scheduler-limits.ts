@@ -470,8 +470,8 @@ export class SchedulerLimitManager {
 
     // 연간 실행 횟수 확인
     const yearlyCheck = this.canExecuteYearly();
-    if (!yearlyCheck.allowed) {
-      errors.push(yearlyCheck.message!);
+    if (!yearlyCheck.allowed && yearlyCheck.message) {
+      errors.push(yearlyCheck.message);
     } else if (yearlyCheck.remaining <= 2) {
       // 남은 횟수가 2회 이하일 때 경고
       const suffix = yearlyCheck.remaining === 1 ? ' (마지막)' : '';
@@ -480,14 +480,14 @@ export class SchedulerLimitManager {
 
     // 일일 할당량 검증
     const quotaCheck = this.validateDailyQuota(dailyQuota);
-    if (!quotaCheck.valid) {
-      errors.push(quotaCheck.message!);
+    if (!quotaCheck.valid && quotaCheck.message) {
+      errors.push(quotaCheck.message);
     }
 
     // 작업 기간 검증
     const durationCheck = this.validateJobDuration(durationDays);
-    if (!durationCheck.valid) {
-      errors.push(durationCheck.message!);
+    if (!durationCheck.valid && durationCheck.message) {
+      errors.push(durationCheck.message);
     }
 
     return {

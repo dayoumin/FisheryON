@@ -80,8 +80,9 @@ export class DesktopNotifications {
 
       // 클릭 이벤트 핸들러
       if (options.onClick) {
+        const clickHandler = options.onClick;
         notification.onclick = () => {
-          options.onClick!();
+          clickHandler();
           notification.close();
         };
       }

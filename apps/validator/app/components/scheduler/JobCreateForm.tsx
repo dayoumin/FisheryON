@@ -188,8 +188,11 @@ export default function JobCreateForm({ onJobCreated }: JobCreateFormProps) {
       // 작업 생성
       const now = new Date().toISOString();
       // scheduleCalculation은 이미 검증되었으므로 customDailyQuota 직접 사용
-      const effectiveDailyQuota = scheduleCalculation!.customDailyQuota;
-      const durationDays = scheduleCalculation!.customDays;
+      if (!scheduleCalculation) {
+        throw new Error('스케줄 계산 정보가 없습니다.');
+      }
+      const effectiveDailyQuota = scheduleCalculation.customDailyQuota;
+      const durationDays = scheduleCalculation.customDays;
 
       const job: ValidationJob = {
         id: crypto.randomUUID(),

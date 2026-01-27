@@ -1,13 +1,23 @@
-import { createClient } from '@supabase/supabase-js';
+import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
-const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? '';
+const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? '';
 
-if (!supabaseUrl || !supabaseKey) {
-    console.error('Supabase 환경 변수가 설정되지 않았습니다.');
+let supabaseInstance: SupabaseClient | null = null;
+
+if (supabaseUrl && supabaseKey) {
+  supabaseInstance = createClient(supabaseUrl, supabaseKey);
+} else {
+  console.error('Supabase 환경 변수가 설정되지 않았습니다.');
 }
 
-const supabase = createClient(supabaseUrl, supabaseKey);
+// Supabase 클라이언트 반환 (null인 경우 에러 반환 가능)
+function getSupabase(): SupabaseClient {
+  if (!supabaseInstance) {
+    throw new Error('Supabase 클라이언트가 초기화되지 않았습니다.');
+  }
+  return supabaseInstance;
+}
 
 export interface NibrSpecies {
     id: number;
@@ -87,7 +97,7 @@ export class NibrValidator {
     async searchByKoreanName(koreanName: string): Promise<NibrSearchResult> {
         try {
             // 1차: 정확 매칭 (초고속)
-            const exactResult = await supabase
+            const exactResult = await getSupabase()
                 .from('nibr_species')
                 .select('*', { count: 'exact' })
                 .eq('korean_name', koreanName)
@@ -99,7 +109,7 @@ export class NibrValidator {
 
             // 정확 매칭이 있으면 관련 항목만 소수 추가
             if (exactResult.data && exactResult.data.length > 0) {
-                const relatedResult = await supabase
+                const relatedResult = await getSupabase()
                     .from('nibr_species')
                     .select('*')
                     .ilike('korean_name', `%${koreanName}%`)
@@ -116,7 +126,7 @@ export class NibrValidator {
             }
 
             // 2차: 부분 매칭만 (1차 실패 시)
-            const partialResult = await supabase
+            const partialResult = await getSupabase()
                 .from('nibr_species')
                 .select('*', { count: 'exact' })
                 .ilike('korean_name', `%${koreanName}%`)
@@ -144,14 +154,14 @@ export class NibrValidator {
     async searchByScientificName(scientificName: string): Promise<NibrSearchResult> {
         try {
             // 정확한 매칭 우선
-            let { data, error, count } = await supabase
+            let { data, error, count } = await getSupabase()
                 .from('nibr_species')
                 .select('*', { count: 'exact' })
                 .eq('scientific_name', scientificName);
 
             // 정확한 매칭이 없으면 부분 매칭
             if (!data || data.length === 0) {
-                const partialResult = await supabase
+                const partialResult = await getSupabase()
                     .from('nibr_species')
                     .select('*', { count: 'exact' })
                     .ilike('scientific_name', `%${scientificName}%`)
@@ -185,7 +195,7 @@ export class NibrValidator {
     async searchByEnglishName(englishName: string): Promise<NibrSearchResult> {
         try {
             // 1차: 정확 매칭 (초고속)
-            const exactResult = await supabase
+            const exactResult = await getSupabase()
                 .from('nibr_species')
                 .select('*', { count: 'exact' })
                 .eq('english_name', englishName)
@@ -197,7 +207,7 @@ export class NibrValidator {
 
             // 정확 매칭이 있으면 관련 항목만 소수 추가
             if (exactResult.data && exactResult.data.length > 0) {
-                const relatedResult = await supabase
+                const relatedResult = await getSupabase()
                     .from('nibr_species')
                     .select('*')
                     .ilike('english_name', `%${englishName}%`)
@@ -214,7 +224,7 @@ export class NibrValidator {
             }
 
             // 2차: 부분 매칭만 (1차 실패 시)
-            const partialResult = await supabase
+            const partialResult = await getSupabase()
                 .from('nibr_species')
                 .select('*', { count: 'exact' })
                 .ilike('english_name', `%${englishName}%`)
@@ -241,7 +251,7 @@ export class NibrValidator {
      */
     async searchByGenus(genus: string): Promise<NibrSearchResult> {
         try {
-            const { data, error, count } = await supabase
+            const { data, error, count } = await getSupabase()
                 .from('nibr_species')
                 .select('*', { count: 'exact' })
                 .eq('genus', genus)
@@ -320,7 +330,7 @@ export class NibrValidator {
      */
     private async searchAllFields(query: string): Promise<NibrSearchResult> {
         try {
-            const { data, error, count } = await supabase
+            const { data, error, count } = await getSupabase()
                 .from('nibr_species')
                 .select('*', { count: 'exact' })
                 .or(`korean_name.ilike.%${query}%,scientific_name.ilike.%${query}%,english_name.ilike.%${query}%`)
@@ -347,7 +357,7 @@ export class NibrValidator {
      */
     async searchByStatus(status: 'endemic' | 'protected' | 'invasive'): Promise<NibrSearchResult> {
         try {
-            const { data, error, count } = await supabase
+            const { data, error, count } = await getSupabase()
                 .from('nibr_species')
                 .select('*', { count: 'exact' })
                 .eq(status, true)

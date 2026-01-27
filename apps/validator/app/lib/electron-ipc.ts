@@ -61,7 +61,11 @@ export async function callElectronAPI<T>(
   }
   
   try {
-    const api = window.electronAPI![method] as (...args: unknown[]) => Promise<T>;
+    const electronAPI = window.electronAPI;
+    if (!electronAPI) {
+      return null;
+    }
+    const api = electronAPI[method] as (...args: unknown[]) => Promise<T>;
     return await api(...args);
   } catch (error) {
     console.error(`Electron API call failed: ${method}`, error);

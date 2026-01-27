@@ -207,8 +207,9 @@ export class DesktopHistory {
     
     recentHistory.forEach(h => {
       const key = `${h.scientificName}|${h.database}`;
-      if (nameCount.has(key)) {
-        nameCount.get(key)!.count++;
+      const existing = nameCount.get(key);
+      if (existing) {
+        existing.count++;
       } else {
         nameCount.set(key, {count: 1, database: h.database});
       }

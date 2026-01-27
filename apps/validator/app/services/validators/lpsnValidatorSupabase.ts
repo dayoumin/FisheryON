@@ -95,7 +95,9 @@ export class LPSNValidatorSupabase implements Validator {
       if (result1.error) {
         console.error('Supabase 조회 오류:', result1.error);
         result.status = 'Error';
-        result.lpsn!.error = 'LPSN 데이터베이스 조회 실패';
+        if (result.lpsn) {
+          result.lpsn.error = 'LPSN 데이터베이스 조회 실패';
+        }
         return result;
       }
 
@@ -112,7 +114,9 @@ export class LPSNValidatorSupabase implements Validator {
         if (acceptedResult.error) {
           console.error('Supabase accepted_name 조회 오류:', acceptedResult.error);
           result.status = 'Error';
-          result.lpsn!.error = 'LPSN 데이터베이스 조회 실패';
+          if (result.lpsn) {
+            result.lpsn.error = 'LPSN 데이터베이스 조회 실패';
+          }
           return result;
         }
 
@@ -121,8 +125,10 @@ export class LPSNValidatorSupabase implements Validator {
 
       if (!data || data.length === 0) {
         result.status = 'Not Found';
-        result.lpsn!.valid = false;
-        result.lpsn!.link = `https://lpsn.dsmz.de/search?word=${encodeURIComponent(scientificName)}`;
+        if (result.lpsn) {
+          result.lpsn.valid = false;
+          result.lpsn.link = `https://lpsn.dsmz.de/search?word=${encodeURIComponent(scientificName)}`;
+        }
         return result;
       }
 

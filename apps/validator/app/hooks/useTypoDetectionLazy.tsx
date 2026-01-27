@@ -138,14 +138,16 @@ export function useTypoDetectionLazy() {
     letter = letter.toLowerCase();
 
     // 이미 로드됨
-    if (alphabetCache.has(letter)) {
-      return alphabetCache.get(letter)!;
+    const cached = alphabetCache.get(letter);
+    if (cached !== undefined) {
+      return cached;
     }
 
     // 로딩 중 - return existing promise instead of busy-wait
-    if (loadingPromises.current.has(letter)) {
+    const existingPromise = loadingPromises.current.get(letter);
+    if (existingPromise) {
       console.log(`⏳ 알파벳 ${letter.toUpperCase()} 로딩 대기 중...`);
-      return loadingPromises.current.get(letter)!;
+      return existingPromise;
     }
 
     if (!manifest) {

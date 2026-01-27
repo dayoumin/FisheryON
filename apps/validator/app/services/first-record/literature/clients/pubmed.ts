@@ -71,10 +71,9 @@ interface ESummaryResponse {
   };
 }
 
-interface EFetchResponse {
-  // XML 파싱 결과
-  [key: string]: any;
-}
+// EFetch XML 응답 구조는 동적이므로 Record<string, unknown> 사용
+// PubMed EFetch XML 응답은 복잡한 중첩 구조를 가지며, 필드가 선택적
+type EFetchResponse = Record<string, unknown>;
 
 /**
  * PubMed API 클라이언트
