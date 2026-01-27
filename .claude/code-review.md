@@ -62,9 +62,37 @@ private async rateLimit(): Promise<void> {
 
 ---
 
-## 3. src/llm/ - LLM 클라이언트 (제외)
+## 3. Ollama LLM 분석 (유지)
 
-> **결정**: PDF 분석 기능 제외로 LLM 모듈 불필요
+### 전체 평가: 우수 (Good)
+
+> **결정**: PDF 분석 제외, **Ollama 기반 AI 분석 유지**
+
+#### 구현 현황
+
+| 파일 | 역할 |
+|------|------|
+| `config/first-record.ts` | OLLAMA_CONFIG (URL, 모델, 옵션) |
+| `services/first-record/llm/` | 프롬프트 빌더, 응답 파서 |
+| `first-record/page.tsx` | Ollama API 호출 |
+
+#### 설정
+
+```typescript
+// config/first-record.ts
+export const OLLAMA_CONFIG = {
+  baseUrl: process.env.NEXT_PUBLIC_OLLAMA_URL || 'http://localhost:11434',
+  defaultModel: 'qwen2.5:7b',
+  requestDelay: 500,
+  generateOptions: { temperature: 0.1, num_predict: 2048 },
+};
+```
+
+#### 사용처
+
+- 문헌 초록 분석 (최초기록 후보 판별)
+- 한국 관련 키워드 탐지
+- 신뢰도 점수 계산
 
 ---
 
@@ -223,4 +251,4 @@ OLLAMA_MODEL=llama4
 ---
 
 **작성일**: 2026-01-19
-**업데이트**: PDF/LLM 모듈 제외 반영
+**업데이트**: 2026-01-22 - Ollama LLM 분석 유지 반영, 코드 개선 완료

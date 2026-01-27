@@ -488,8 +488,8 @@ export default function FirstRecordPage() {
     return item.abstract || item.title;
   }
 
-  // 결과 다운로드
-  const handleDownload = () => {
+  // 결과 다운로드 (JSON)
+  const handleDownloadJson = () => {
     const data = {
       scientificName: scientificName.trim(),
       searchOptions: {
@@ -517,6 +517,38 @@ export default function FirstRecordPage() {
     a.download = `${scientificName.replace(/\s+/g, '_')}_analysis_${Date.now()}.json`;
     a.click();
     URL.revokeObjectURL(url);
+  };
+
+  // 결과 다운로드 (Excel)
+  const handleDownloadExcel = async () => {
+    try {
+      const response = await fetch('/api/first-record/export', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          scientificName: scientificName.trim(),
+          results: searchResults.map((item) => ({
+            ...item,
+            analysis: analysisResults.get(item.id),
+          })),
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Excel 생성 실패');
+      }
+
+      const blob = await response.blob();
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${scientificName.replace(/\s+/g, '_')}_first_record_${new Date().toISOString().split('T')[0]}.xlsx`;
+      a.click();
+      URL.revokeObjectURL(url);
+    } catch (error) {
+      logger.error('Excel download error:', error);
+      toast.error('Excel 다운로드 중 오류가 발생했습니다');
+    }
   };
 
   // 정렬된 결과 (후보 → 신뢰도 → 연도)
@@ -992,9 +1024,12 @@ export default function FirstRecordPage() {
                         후보 {candidates.length}건
                       </Badge>
                     )}
-                    <Button variant="outline" size="sm" onClick={handleDownload}>
+                    <Button variant="outline" size="sm" onClick={handleDownloadExcel}>
                       <Download className="h-4 w-4 mr-2" />
-                      다운로드
+                      Excel
+                    </Button>
+                    <Button variant="ghost" size="sm" onClick={handleDownloadJson}>
+                      JSON
                     </Button>
                   </div>
                 </CardTitle>
